@@ -1,0 +1,91 @@
+{
+  "version": "378625086",
+  "gpu": {
+    "python": "3.13.16",
+    "gpu": {
+      "code": 0,
+      "output": "Tesla T4, 580.178.04, 7.5, 15360 MiB\nTesla T4, 580.178.04, 7.5, 15360 MiB"
+    },
+    "cuda_home": "/usr/local/cuda",
+    "cuda_paths": [
+      "/usr/local/cuda-13.0",
+      "/usr/local/cuda-13",
+      "/usr/local/cuda"
+    ],
+    "nvcc": {
+      "/usr/local/cuda-13.0/bin/nvcc": {
+        "code": 0,
+        "output": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0"
+      },
+      "/usr/local/cuda-13/bin/nvcc": {
+        "code": 0,
+        "output": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0"
+      },
+      "/usr/local/cuda/bin/nvcc": {
+        "code": 0,
+        "output": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0"
+      }
+    },
+    "tools": {
+      "gcc": {
+        "code": 0,
+        "output": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+      },
+      "g++": {
+        "code": 0,
+        "output": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+      },
+      "gcc-11": {
+        "error": "FileNotFoundError"
+      },
+      "g++-11": {
+        "error": "FileNotFoundError"
+      },
+      "gcc-10": {
+        "error": "FileNotFoundError"
+      },
+      "g++-10": {
+        "error": "FileNotFoundError"
+      },
+      "cmake": {
+        "code": 0,
+        "output": "cmake version 3.31.10\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake)."
+      },
+      "ninja": {
+        "code": 0,
+        "output": "1.13.2.git.kitware.jobserver-pipe-1"
+      },
+      "conda": {
+        "error": "FileNotFoundError"
+      },
+      "mamba": {
+        "code": 0,
+        "output": "0.11.3\n/usr/local/lib/python3.13/dist-packages/clint/textui/colored.py:118: SyntaxWarning: invalid escape sequence '\\$'\n  strip = re.compile(\"([^-_a-zA-Z0-9!@#%&=,/'\\\";:~`\\$\\^\\*\\(\\)\\+\\[\\]\\.\\{\\}\\|\\?\\<\\>\\\\]+|[^\\s]+)\")\n/usr/local/lib/python3.13/dist-packages/clint/packages/colorama/ansitowin32.py:43: SyntaxWarning: invalid escape sequence '\\['\n  ANSI_RE = re.compile('\\033\\[((?:\\d|;)*)([a-zA-Z])')\n/usr/local/lib/python3.13/dist-packages/clint/textui/prompt.py:68: SyntaxWarning: \"is not\" with 'str' literal. Did you mean \"!=\"?\n  if prompt[-1] is not ' ':"
+      },
+      "micromamba": {
+        "error": "FileNotFoundError"
+      }
+    },
+    "mamba_help": {
+      "code": 0,
+      "output": "usage: mamba [-h] [--version] [--slow SLOW] [--enable-coverage]\n             [--coverage-file COVERAGE_FILE] [--format FORMAT] [--no-color]\n             [--tags TAGS]\n             [specs ...]\n\npositional arguments:\n  specs                 paths to specs to run or directories with specs to run\n                        (default: ['./spec', './specs'])\n\noptions:\n  -h, --help            show this help message and exit\n  --version, -v         display the version\n  --slow, -s SLOW       slow test threshold in seconds (default: 0.075)\n  --enable-coverage     enable code coverage measurement (default: False)\n  --coverage-file COVERAGE_FILE\n                        name of coverage data file (default: .coverage)\n  --format, -f FORMAT   output format (default: progress)\n  --no-color            turn off all output coloring (default: False)\n  --tags, -t TAGS       run examples with specified tags (example: -t\n                        unit,integration)"
+    },
+    "disk": {
+      "/kaggle/working": {
+        "free": 20940554240,
+        "device": 1794
+      },
+      "/tmp": {
+        "free": 2698395099136,
+        "device": 54
+      }
+    }
+  },
+  "build": {
+    "upstream": "158d3e1dce94ce804405ffbc2291351231431541",
+    "stages": [],
+    "state": "failed",
+    "error": "CUDA 11.1 nvcc unavailable. Observed: {'/usr/local/cuda-13.0/bin/nvcc': {'code': 0, 'output': 'nvcc: NVIDIA (R) Cuda compiler driver\\nCopyright (c) 2005-2025 NVIDIA Corporation\\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\\nCuda compilation tools, release 13.0, V13.0.88\\nBuild cuda_13.0.r13.0/compiler.36424714_0'}, '/usr/local/cuda-13/bin/nvcc': {'code': 0, 'output': 'nvcc: NVIDIA (R) Cuda compiler driver\\nCopyright (c) 2005-2025 NVIDIA Corporation\\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\\nCuda compilation tools, release 13.0, V13.0.88\\nBuild cuda_13.0.r13.0/compiler.36424714_0'}, '/usr/local/cuda/bin/nvcc': {'code': 0, 'output': 'nvcc: NVIDIA (R) Cuda compiler driver\\nCopyright (c) 2005-2025 NVIDIA Corporation\\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\\nCuda compilation tools, release 13.0, V13.0.88\\nBuild cuda_13.0.r13.0/compiler.36424714_0'}}",
+    "elapsed_seconds": 0
+  }
+}

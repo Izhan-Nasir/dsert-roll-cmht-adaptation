@@ -1,5 +1,7 @@
 # Decisions and proposed study
 
+The combined detector build used the previously verified T4 shape with an execution ceiling of one hour. Version 1 reached the GPU toolchain check and stopped on nvcc 13.0.88. For the next build, prefer provisioning CUDA 11.1 and a compatible GCC inside Kaggle temporary storage, keeping the existing driver. Validate the compiler pair with a small kernel launch before installing the detector. Another option is an accessible Kaggle runtime already carrying the legacy toolchain. Its availability is unverified. [Build evidence](runs/detector-build-v1/summary.json) · [NVIDIA toolkit archive](https://developer.nvidia.com/cuda-11.1.1-download-archive)
+
 ## Build decision after the wheel inventory
 
 Proceed directly to preparing the private Kaggle build at Izhan's request. Put the GPU, CUDA toolkit, compiler and free-space checks at the start of the build notebook. Stop before package installation if a required check fails. Stage the Torch wheel first and release its transient archive after successful installation. Seven measured binary wheels occupy 6.31 GB expanded. The actual build volume must also accommodate Python, additional dependencies, compile scratch and any exported environment. The frozen source smoke remains the next detector milestone.

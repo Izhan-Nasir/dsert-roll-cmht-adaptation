@@ -1,6 +1,6 @@
 # Project progress
 
-Izhan asked to move directly to the actual build. The standalone inventory is no longer a prerequisite. Put the compatibility and storage checks inside the build notebook before installation. The last inventory check returned no runtime report. The combined notebook is pending. [Build decision](DECISIONS.md)
+The combined private detector build v1 ran on two Tesla T4s. Its compatibility check stopped before installation because all three CUDA paths resolved to nvcc 13.0.88 and the released stack calls for CUDA 11.1. GCC/G++ 13.3 was on PATH. The versioned GCC/G++ 10 and 11 probes found no executables. Working storage reported 20.94 GB free and temporary storage was on a separate device. The detector has yet to compile or run. The recommended repair is a session-local CUDA 11.1 toolkit and compatible host compiler, followed by a tiny compiled GPU test in the same build job. [Build record](runs/detector-build-v1/summary.json) · [Private run](https://www.kaggle.com/code/izhannasir/dsert-cmht-detector-build?scriptVersionId=378625086)
 
 ## GPU inventory follow-up
 
