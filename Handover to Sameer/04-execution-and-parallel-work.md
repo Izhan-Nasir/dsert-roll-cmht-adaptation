@@ -1,10 +1,10 @@
 # First actions and the path to the paper
 
-**Suggested division of work.** Izhan’s current path is the Kaggle environment and first frozen forward. Sameer can independently specify evaluator fixtures immediately. Confirm ownership with each other before starting shared compute. Use a separate branch, private notebook slug and run directory for each person’s work. This assignment is a suggestion; no shared jobs are reserved.
+**Your starting milestone is a real source-frame forward.** Recover the audited manifests, verify the legacy runtime, load the pinned checkpoint and exercise the detector on a single frame. You own each subsequent stage below. Use fresh notebook slugs and run IDs so you can resume your work independently of Izhan’s sessions.
 
-### A first contribution Sameer can make from the checkout
+### Evaluator checks for your first milestone
 
-Read the pinned evaluator linked from the [evidence register](../PROGRESS.md). Draft tiny synthetic Vehicle boxes and explicit expected outcomes for the cases below. This work requires no dataset, weights or GPU. Keep the fixture inputs in the proposed branch. Once the pinned Waymo ops load in Kaggle, compare their outputs there and bring a small pass/fail record back to Izhan.
+Read the pinned evaluator linked from the [evidence register](../PROGRESS.md). Prepare the following synthetic Vehicle cases in your checkout. Once the pinned Waymo ops load in Kaggle, compare the observed outputs with your expectations and save a small pass/fail record alongside the real-frame smoke result.
 
 | Fixture | Expected observation |
 |---|---|
@@ -14,7 +14,7 @@ Read the pinned evaluator linked from the [evidence register](../PROGRESS.md). D
 | Two eligible boxes with different point density or original difficulty | Both survive the common difficulty rule. Keep their original metadata available for audit. |
 | A repeated bootstrap block and a frame with zero predictions | Distinct evaluator IDs for duplicate occurrences. The empty prediction frame retains its GT. |
 
-When submitting work, give the branch/commit, files changed, exact check run, expected and observed values, and unresolved questions. Have one person reconcile the metric contract before using it for scoring. Keep shared `main` and existing Kaggle output versions recoverable.
+Record the exact invocation, branch/commit, expected and observed values and unresolved discrepancies. Resolve any discrepancy against the evaluator implementation before using its AP for a study claim.
 
 ### What happens after the handover
 
@@ -26,6 +26,13 @@ When submitting work, give the branch/commit, files changed, exact check run, ex
 6. **Paper and reproducibility.** Use the audit for the sensor/coverage table and geometry figure. Put the frozen contrasts in the primary results panel and held-out recovery in a separate panel. Include per-drive intervals, usable GT counts, trainable parameters and compute. Choose one time-based frame per drive plus proposal/refinement failure examples using the prespecified rule. Keep raw imagery private unless cleared. Document one checkpoint, the small source pilot, four confounded target drives and one training seed in limitations.
 
 ### Budget and stopping decisions
+
+| Finished milestone | Evidence you should be able to reopen in a fresh session |
+|---|---|
+| Inputs and environment | Pinned source and target manifests, exclusion reasons, verified weight hash, environment inventory, real-frame forward, suppression traces, evaluator fixtures and projection checks. |
+| Frozen measurement | Predictions and GT keyed by original frame ID, three source AP values, four target AP values, proposal recall, counts, signed drops and intervals. Seal this version before fitting. |
+| Adaptation | Four held-out folds for each method, matched frozen frame IDs, parameter counts, actual compute, training states, paired prediction records and per-drive recoveries with intervals. |
+| Final analysis and paper | Rebuild figures and both results panels from sealed outputs. Check every number against its run ID. Archive the paper, analysis code, failure cases and a recovery manifest linking each artifact to its private version or Git commit. |
 
 Estimate frozen compute from 10,052 frame-forwards and measured seconds per frame in the relevant sensor states. Budget held-out adapted inference separately (2 × 8,996 frame-forwards). Proposed training is 8 × 256 updates × 4 frames. Add setup, I/O and 20% contingency. Use CPU for downloads and records; measure actual assigned GPUs with FP32 detector inference. Compare independent shards on multiple devices only after verifying equivalent predictions. A GPU arithmetic smoke is insufficient to rank detector throughput.
 

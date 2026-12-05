@@ -2,7 +2,7 @@
 
 ## Current handover and next milestone (2026-12-05)
 
-Izhan approved dusk radar retention, event-and-radar suppression on the three night drives, the matched SER source control and 8,996 complete evaluation IDs. The 17 excluded IDs remain in the audit. No detector forward or training run has occurred. The next milestone is the legacy environment and real-frame smoke. Sameer can work independently on synthetic metric fixtures. [Handover and evidence index](Handover%20to%20Sameer/README.md)
+Izhan approved dusk radar retention, event-and-radar suppression on the three night drives, the matched SER source control and 8,996 complete evaluation IDs. The 17 excluded IDs remain in the audit. No detector forward or training run has occurred. The next milestone is the legacy environment and real-frame smoke. Sameer’s handover covers independent execution of the full study from this checkpoint through the final paper. [Handover and evidence index](Handover%20to%20Sameer/README.md)
 
 ## Historical small CMHT audit checkpoint
 
