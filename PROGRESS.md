@@ -1,5 +1,9 @@
 # Project progress
 
+## Target geometry and GPU allocation
+
+Izhan confirmed in the owner UI that Detector Build v2 is queued. CPU Geometry Check v1 completed on the original first, middle and last labeled frames from all four drives. Across 26 boxes, two in night_rain_1 had nonzero roll or pitch above 1e-6 radians. Representing those cuboids with center, dimensions and yaw alone displaced a corner by up to 0.274 m. The other three drives' sampled corners agreed within 1e-15 m. On corners deeper than one metre, two pinhole projection implementations using the same calibration agreed within 1.6e-11 pixels. This measures implementation consistency. Physical reprojection accuracy requires independent image observations. Before locking converted GT, quantify tilt and corner displacement across eligible Vehicle labels. [Per-drive receipt](runs/cmht-geometry-check/summary.json) · [Private geometry run](https://www.kaggle.com/code/izhannasir/dsert-cmht-geometry-check?scriptVersionId=378631939)
+
 ## CPU preparation completed independently of GPU allocation
 
 Source smoke input v2 converted validation frame 67 with the pinned upstream event preprocessor. Its private output contains a finite float32 grid with shape (5, 704, 1152) and 345,705 nonzero values. CPU Toolchain v1 built Python 3.6.15 and GCC 9.5.0. It restored the 287,184,377-byte archive at /tmp/dsert-build/env, ran Python and compiled and executed a C++ program. Both CPU jobs completed. The checked-in detector launcher can reuse the verified archive when mounted. The previously submitted detector build v2 keeps its original code. CUDA compilation, a fresh GPU-session mount, checkpoint loading and inference remain pending. [Grid receipt](runs/source-smoke-input/grid.json) · [Toolchain receipt](runs/cpu-toolchain/summary.json)

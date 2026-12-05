@@ -1,0 +1,85 @@
+{
+  "version": "378631939",
+  "drives": {
+    "dusk_clear_0": {
+      "ids": [
+        90,
+        3064,
+        4928
+      ],
+      "boxes": 5,
+      "nonlevel_boxes": 0,
+      "yaw_corner_max_m": 2.220446049250313e-16,
+      "camera": {
+        "front": {
+          "corners_depth_above_1m": 32,
+          "projection_max_px": 2.428351918216984e-13
+        },
+        "ir": {
+          "corners_depth_above_1m": 32,
+          "projection_max_px": 4.4213803636535104e-13
+        }
+      }
+    },
+    "night_rain_0": {
+      "ids": [
+        0,
+        1878,
+        4576
+      ],
+      "boxes": 9,
+      "nonlevel_boxes": 0,
+      "yaw_corner_max_m": 4.577566798522237e-16,
+      "camera": {
+        "front": {
+          "corners_depth_above_1m": 32,
+          "projection_max_px": 4.8567038364339685e-12
+        },
+        "ir": {
+          "corners_depth_above_1m": 32,
+          "projection_max_px": 1.5476449402960166e-11
+        }
+      }
+    },
+    "night_rain_1": {
+      "ids": [
+        0,
+        952,
+        2047
+      ],
+      "boxes": 4,
+      "nonlevel_boxes": 2,
+      "yaw_corner_max_m": 0.27370857312368985,
+      "camera": {
+        "front": {
+          "corners_depth_above_1m": 23,
+          "projection_max_px": 6.1010759350204984e-12
+        },
+        "ir": {
+          "corners_depth_above_1m": 24,
+          "projection_max_px": 2.2737367544323206e-12
+        }
+      }
+    },
+    "night_rain_2": {
+      "ids": [
+        0,
+        326,
+        668
+      ],
+      "boxes": 8,
+      "nonlevel_boxes": 0,
+      "yaw_corner_max_m": 8.881784197001252e-16,
+      "camera": {
+        "front": {
+          "corners_depth_above_1m": 32,
+          "projection_max_px": 6.431098710768743e-13
+        },
+        "ir": {
+          "corners_depth_above_1m": 32,
+          "projection_max_px": 2.990633774508275e-12
+        }
+      }
+    }
+  }
+}

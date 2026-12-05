@@ -1,5 +1,7 @@
 # Decisions and proposed study
 
+Preserve original roll and pitch in the target annotation audit. Measure tilt prevalence and yaw-only corner displacement on eligible Vehicle labels before finalizing how to score tilted boxes. Retain the approved frame set. The 12-frame geometry sample found two tilted cuboids and does not estimate their prevalence. [Geometry evidence](runs/cmht-geometry-check/summary.json)
+
 ## Unblocking the first frozen forward
 
 Run input conversion and legacy environment preparation as separate private CPU producers. The first producer must decode real data from the validation pilot with the pinned preprocessor. The second must archive the Python/GCC prefix and restore it at the same path, then run Python and compile and execute a native C++ program from the restored prefix. These are acceptance checks for reusable inputs to the GPU job. Preserve the current detector build v2 in case its allocation succeeds. Before launching a successor, verify the mounted producer receipts and reuse successful stages. Keep GPU execution for the compiled CUDA test, the detector extensions that require a visible device, and the frozen forward. The first scientific result still requires loading the released weights and scoring the frozen detector. If GPU allocation remains unavailable, continue CPU conversion and evaluator work and bring any proposed platform change to Izhan.
