@@ -1,5 +1,11 @@
 # Project progress
 
+## Native dependency repair accepted by CPU checks
+
+Native Wheels v2 imported the conda-forge pycocotools 2.0.2 build. Verbose SharedArray output identified the missing crypt.h header included by Python.h. Native Wheels v3 installed libxcrypt, built SharedArray 3.2.4 and checked both imports after restoring the saved Python/GCC archive. Detector Build v6 was then submitted as an internet-enabled private T4 job. It reuses the repaired prefix when mounted, can provision the same dependencies without an attachment, and requires a real CUDA scatter operation to pass before compiling the detector. The full build and first-frame forward remain pending. [CPU receipt](runs/native-wheels-v3/summary.json) · [Private build](https://www.kaggle.com/code/izhannasir/dsert-cmht-detector-build)
+
+Native Wheels v2 was submitted to private Kaggle CPU. It solves for a prebuilt pycocotools in the Python 3.6 conda environment, builds SharedArray 3.2.4 separately with verbose logs, and checks both imports before publishing a reusable archive. The GPU retry depends on that result. The PyG CUDA 11.1 index's CPython 3.6 torch_scatter link points to its CUDA 11.3 directory, which matches the artifact pip selected in Build v5. Do not report it as a verified CUDA 11.1 binary. Verify the scatter operation on the GPU before accepting the environment. [PyG index](https://data.pyg.org/whl/torch-1.10.0%2Bcu111.html)
+
 ## CUDA and PyTorch pass on T4, dependency build blocked
 
 Detector Build v5 provisioned Python and GCC, installed CUDA 11.1.1, compiled and executed the write-42 kernel and ran Torch 1.10 on a T4. It installed the sparse and metric packages. At 511 seconds, pip returned exit 1 while installing project requirements. Wheel builds for pycocotools 2.0.7 and SharedArray 3.2.4 failed. The fallback branch rebuilt the Python/GCC prefix. The native extensions and source inference were not reached. [Stage record](runs/detector-build-v5/summary.json)
