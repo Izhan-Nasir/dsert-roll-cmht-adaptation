@@ -1,5 +1,7 @@
 # Project progress
 
+Izhan approved the toolchain repair. Kaggle accepted private Detector Build v2 with internet, the T4 shape and a one-hour execution limit. The first status call returned an empty object. The notebook provisions Python 3.6, GCC 9 and CUDA 11.1.1 in temporary storage, then requires a GPU kernel to write and return the value 42 before installing the detector. Later stages compile the detector, load the Waymo ops and archive the environment privately. Completion and fresh-session restoration are pending. [Private build notebook](https://www.kaggle.com/code/izhannasir/dsert-cmht-detector-build)
+
 The combined private detector build v1 ran on two Tesla T4s. Its compatibility check stopped before installation because all three CUDA paths resolved to nvcc 13.0.88 and the released stack calls for CUDA 11.1. GCC/G++ 13.3 was on PATH. The versioned GCC/G++ 10 and 11 probes found no executables. Working storage reported 20.94 GB free and temporary storage was on a separate device. The detector has yet to compile or run. The recommended repair is a session-local CUDA 11.1 toolkit and compatible host compiler, followed by a tiny compiled GPU test in the same build job. [Build record](runs/detector-build-v1/summary.json) · [Private run](https://www.kaggle.com/code/izhannasir/dsert-cmht-detector-build?scriptVersionId=378625086)
 
 ## GPU inventory follow-up

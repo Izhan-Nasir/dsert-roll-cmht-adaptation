@@ -1,5 +1,7 @@
 # Decisions and proposed study
 
+Izhan approved a session-local toolkit and compiler for the detector retry. Build v2 requests the same T4 shape and one-hour ceiling as v1, uses the NVIDIA 11.1.1 toolkit-only installer and a conda-forge GCC 9 toolchain, and checks compiled kernel execution before proceeding to detector setup. The 24 GB temporary-space check is a staging allowance for this attempt. All large files stay inside Kaggle.
+
 The combined detector build used the previously verified T4 shape with an execution ceiling of one hour. Version 1 reached the GPU toolchain check and stopped on nvcc 13.0.88. For the next build, prefer provisioning CUDA 11.1 and a compatible GCC inside Kaggle temporary storage, keeping the existing driver. Validate the compiler pair with a small kernel launch before installing the detector. Another option is an accessible Kaggle runtime already carrying the legacy toolchain. Its availability is unverified. [Build evidence](runs/detector-build-v1/summary.json) · [NVIDIA toolkit archive](https://developer.nvidia.com/cuda-11.1.1-download-archive)
 
 ## Build decision after the wheel inventory
