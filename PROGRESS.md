@@ -1,5 +1,9 @@
 # Project progress
 
+## Approved small CMHT audit completed
+
+The Kaggle CPU audit checked all four original archive directories and 12 sample frames. All 9,013 labels have same-ID radar; the three night drives lack synchronized radar timing, and 17 labels lack thermal images. The private notebook saved the per-drive manifests and overlays. The next decision is approval of radar treatment and frame eligibility before bulk acquisition or a detector run. [Audit report](reports/cmht-m1-audit.md)
+
 ## 2026-12-05 · Proposal awaiting approval
 
 The Kaggle feasibility probes are complete and the private manifest was recovered in a separate session. The study design awaits approval. Data acquisition, detector builds and training have not begun. The current milestone preserves notebook sources, feasibility evidence and project notes on GitHub and in a private Kaggle backup. [Study proposal](DECISIONS.md) · [Attachment verification](runs/intake-feasibility-20261205/attachment-verification.json)

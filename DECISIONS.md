@@ -1,5 +1,7 @@
 # Decisions and proposed study
 
+The collaborator approved the small Milestone 1 data audit. Its proposed night-drive radar and missing-thermal policies await separate scientific approval. [Audit findings and recommendation](reports/cmht-m1-audit.md)
+
 **Status as of 2026-12-05 — awaiting design approval.** The collaborator authorized Kaggle-only data handling, progress backups on Kaggle and GitHub, and selection of the fastest available accelerator for GPU work. Private output reuse passed in consumer v4. The scientific design and the fourth-drive radar treatment await approval. [Verification record](PROGRESS.md)
 
 ## Research questions and measurements
