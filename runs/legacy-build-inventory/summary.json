@@ -1,0 +1,192 @@
+{
+  "gpu": {
+    "notebook_version": 2,
+    "requested": "NvidiaTeslaT4",
+    "status_response": {},
+    "stdout": "",
+    "first_version_error": "Papermill missing kernel name",
+    "timeout_seconds": 300
+  },
+  "core_wheels": {
+    "script_version_id": "378616297",
+    "torch": [
+      2137646278,
+      4753118025
+    ],
+    "torchvision": [
+      21907363,
+      62256907
+    ],
+    "mmcv": [
+      58003846,
+      162236386
+    ],
+    "array_columns": [
+      "archive_bytes",
+      "expanded_bytes"
+    ]
+  },
+  "dependency_probe": {
+    "version": "378617193",
+    "report": {
+      "python-conda": {
+        "linux_candidates": [
+          {
+            "file": "linux-64/python-3.6.13-h12debd9_1.tar.bz2",
+            "bytes": 34059963,
+            "depends": [
+              "ld_impl_linux-64",
+              "libffi >=3.3,<3.4.0a0",
+              "libgcc-ng >=7.5.0",
+              "libstdcxx-ng >=7.5.0",
+              "ncurses >=6.2,<7.0a0",
+              "openssl >=1.1.1k,<1.1.2a",
+              "readline >=8.0,<9.0a0",
+              "sqlite >=3.35.4,<4.0a0",
+              "tk >=8.6.10,<8.7.0a0",
+              "xz >=5.2.5,<6.0a0",
+              "zlib >=1.2.11,<2.0.0a0"
+            ]
+          },
+          {
+            "file": "linux-64/python-3.6.13-hdb3f193_0.conda",
+            "bytes": 31177953,
+            "depends": [
+              "ld_impl_linux-64",
+              "libffi >=3.3,<3.4.0a0",
+              "libgcc-ng >=7.3.0",
+              "libstdcxx-ng >=7.3.0",
+              "ncurses >=6.2,<7.0a0",
+              "openssl >=1.1.1j,<1.1.2a",
+              "readline >=8.0,<9.0a0",
+              "sqlite >=3.33.0,<4.0a0",
+              "tk >=8.6.10,<8.7.0a0",
+              "xz >=5.2.5,<6.0a0",
+              "zlib >=1.2.11,<2.0.0a0"
+            ]
+          },
+          {
+            "file": "linux-64/python-3.6.13-hdb3f193_0.tar.bz2",
+            "bytes": 35502540,
+            "depends": [
+              "ld_impl_linux-64",
+              "libffi >=3.3,<3.4.0a0",
+              "libgcc-ng >=7.3.0",
+              "libstdcxx-ng >=7.3.0",
+              "ncurses >=6.2,<7.0a0",
+              "openssl >=1.1.1j,<1.1.2a",
+              "readline >=8.0,<9.0a0",
+              "sqlite >=3.33.0,<4.0a0",
+              "tk >=8.6.10,<8.7.0a0",
+              "xz >=5.2.5,<6.0a0",
+              "zlib >=1.2.11,<2.0.0a0"
+            ]
+          }
+        ]
+      },
+      "spconv-cu111": {
+        "filename": "spconv_cu111-2.1.25-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "archive_bytes": 34199127,
+        "expanded_bytes": 113959888,
+        "inspection_bytes": 10153,
+        "constraints": [
+          "Requires-Python: >=3.6",
+          "Requires-Dist: pccm (<0.4.0)",
+          "Requires-Dist: ccimport (<0.4.0)",
+          "Requires-Dist: pybind11 (>=2.6.0)",
+          "Requires-Dist: fire",
+          "Requires-Dist: numpy",
+          "Requires-Dist: cumm-cu111 (<0.3.0,>=0.2.9)"
+        ]
+      },
+      "cumm-cu111": {
+        "filename": "cumm_cu111-0.2.9-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "archive_bytes": 1125854,
+        "expanded_bytes": 5006235,
+        "inspection_bytes": 18801,
+        "constraints": [
+          "Requires-Python: >=3.6",
+          "Requires-Dist: pccm (<0.4.0)",
+          "Requires-Dist: ccimport (<0.4.0)",
+          "Requires-Dist: pybind11 (>=2.6.0)",
+          "Requires-Dist: fire",
+          "Requires-Dist: numpy",
+          "Requires-Dist: contextvars ; python_version == \"3.6\""
+        ]
+      },
+      "tensorflow": {
+        "filename": "tensorflow-2.0.0-cp36-cp36m-manylinux2010_x86_64.whl",
+        "archive_bytes": 86330593,
+        "expanded_bytes": 331344705,
+        "inspection_bytes": 453555,
+        "constraints": [
+          "Requires-Dist: absl-py (>=0.7.0)",
+          "Requires-Dist: astor (>=0.6.0)",
+          "Requires-Dist: gast (==0.2.2)",
+          "Requires-Dist: google-pasta (>=0.1.6)",
+          "Requires-Dist: keras-applications (>=1.0.8)",
+          "Requires-Dist: keras-preprocessing (>=1.0.5)",
+          "Requires-Dist: numpy (<2.0,>=1.16.0)",
+          "Requires-Dist: opt-einsum (>=2.3.2)",
+          "Requires-Dist: six (>=1.10.0)",
+          "Requires-Dist: protobuf (>=3.6.1)",
+          "Requires-Dist: tensorboard (<2.1.0,>=2.0.0)",
+          "Requires-Dist: tensorflow-estimator (<2.1.0,>=2.0.0)",
+          "Requires-Dist: termcolor (>=1.1.0)",
+          "Requires-Dist: wrapt (>=1.11.1)",
+          "Requires-Dist: grpcio (>=1.8.6)",
+          "Requires-Dist: wheel (>=0.26)",
+          "Requires-Dist: backports.weakref (>=1.0rc1) ; python_version < \"3.4\"",
+          "Requires-Dist: enum34 (>=1.1.6) ; python_version < \"3.4\""
+        ]
+      },
+      "waymo-open-dataset-tf-2-0-0": {
+        "filename": "waymo_open_dataset_tf_2_0_0-1.3.1-cp36-cp36m-manylinux2010_x86_64.whl",
+        "archive_bytes": 3136571,
+        "expanded_bytes": 9861777,
+        "inspection_bytes": 6095,
+        "constraints": [
+          "Requires-Python: >=3",
+          "Requires-Dist: tensorflow-gpu (==2.0.0)"
+        ]
+      },
+      "measured_wheel_expanded_total": 460172605,
+      "largest_measured_archive": 86330593
+    }
+  },
+  "tensorflow_gpu_probe": {
+    "version": "378617501",
+    "report": {
+      "tensorflow-gpu": {
+        "filename": "tensorflow_gpu-2.0.0-cp36-cp36m-manylinux2010_x86_64.whl",
+        "archive_bytes": 380752789,
+        "expanded_bytes": 1208081517,
+        "inspection_bytes": 457967,
+        "constraints": [
+          "Requires-Dist: absl-py (>=0.7.0)",
+          "Requires-Dist: astor (>=0.6.0)",
+          "Requires-Dist: gast (==0.2.2)",
+          "Requires-Dist: google-pasta (>=0.1.6)",
+          "Requires-Dist: keras-applications (>=1.0.8)",
+          "Requires-Dist: keras-preprocessing (>=1.0.5)",
+          "Requires-Dist: numpy (<2.0,>=1.16.0)",
+          "Requires-Dist: opt-einsum (>=2.3.2)",
+          "Requires-Dist: six (>=1.10.0)",
+          "Requires-Dist: protobuf (>=3.6.1)",
+          "Requires-Dist: tensorboard (<2.1.0,>=2.0.0)",
+          "Requires-Dist: tensorflow-estimator (<2.1.0,>=2.0.0)",
+          "Requires-Dist: termcolor (>=1.1.0)",
+          "Requires-Dist: wrapt (>=1.11.1)",
+          "Requires-Dist: grpcio (>=1.8.6)",
+          "Requires-Dist: wheel (>=0.26)",
+          "Requires-Dist: backports.weakref (>=1.0rc1) ; python_version < \"3.4\"",
+          "Requires-Dist: enum34 (>=1.1.6) ; python_version < \"3.4\""
+        ]
+      },
+      "measured_wheel_expanded_total": 1208081517,
+      "largest_measured_archive": 380752789
+    }
+  },
+  "selected_wheels_expanded_bytes": 6314520735,
+  "selected_wheels_plus_torch_archive_bytes": 8452167013
+}
