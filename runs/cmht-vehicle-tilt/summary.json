@@ -1,0 +1,121 @@
+{
+  "script_version_id": "378633781",
+  "drives": [
+    {
+      "drive": "dusk_clear_0",
+      "eligible_frames": 3377,
+      "range_bytes": 4453248,
+      "all_vehicle": {
+        "boxes": 5187,
+        "tilted": 261,
+        "tilted_frames": 261,
+        "max_roll_or_pitch_deg": 6.310115778853764,
+        "tilted_displacement_p50_p95_max_m": [
+          0.03977741020058851,
+          0.19158818240572936,
+          0.2699605494354361
+        ],
+        "over_10cm": 58
+      },
+      "proposed_sector_vehicle": {
+        "boxes": 1694,
+        "tilted": 153,
+        "tilted_frames": 153,
+        "max_roll_or_pitch_deg": 6.237309726095972,
+        "tilted_displacement_p50_p95_max_m": [
+          0.04224247857997045,
+          0.19675634838881695,
+          0.2699605494354361
+        ],
+        "over_10cm": 31
+      }
+    },
+    {
+      "drive": "night_rain_0",
+      "eligible_frames": 3108,
+      "range_bytes": 4722288,
+      "all_vehicle": {
+        "boxes": 5087,
+        "tilted": 25,
+        "tilted_frames": 24,
+        "max_roll_or_pitch_deg": 4.371222511212092,
+        "tilted_displacement_p50_p95_max_m": [
+          0.04265097682366949,
+          0.16761649662870012,
+          0.5253867829654909
+        ],
+        "over_10cm": 4
+      },
+      "proposed_sector_vehicle": {
+        "boxes": 2892,
+        "tilted": 8,
+        "tilted_frames": 8,
+        "max_roll_or_pitch_deg": 2.0068514658502363,
+        "tilted_displacement_p50_p95_max_m": [
+          0.03935489397491186,
+          0.09703873237184274,
+          0.10724767178865013
+        ],
+        "over_10cm": 1
+      }
+    },
+    {
+      "drive": "night_rain_1",
+      "eligible_frames": 1864,
+      "range_bytes": 2376809,
+      "all_vehicle": {
+        "boxes": 6015,
+        "tilted": 616,
+        "tilted_frames": 507,
+        "max_roll_or_pitch_deg": 9.998273291996284,
+        "tilted_displacement_p50_p95_max_m": [
+          0.13383358751563224,
+          0.28543757709774525,
+          0.41472019853045833
+        ],
+        "over_10cm": 380
+      },
+      "proposed_sector_vehicle": {
+        "boxes": 1542,
+        "tilted": 76,
+        "tilted_frames": 74,
+        "max_roll_or_pitch_deg": 5.490454259472565,
+        "tilted_displacement_p50_p95_max_m": [
+          0.04812650209994468,
+          0.1346285187986908,
+          0.1853465143135248
+        ],
+        "over_10cm": 20
+      }
+    },
+    {
+      "drive": "night_rain_2",
+      "eligible_frames": 647,
+      "range_bytes": 768322,
+      "all_vehicle": {
+        "boxes": 1873,
+        "tilted": 63,
+        "tilted_frames": 54,
+        "max_roll_or_pitch_deg": 6.997614815586509,
+        "tilted_displacement_p50_p95_max_m": [
+          0.07476557866967559,
+          0.1643158831625186,
+          0.2829842907057738
+        ],
+        "over_10cm": 18
+      },
+      "proposed_sector_vehicle": {
+        "boxes": 520,
+        "tilted": 15,
+        "tilted_frames": 15,
+        "max_roll_or_pitch_deg": 6.997614815586509,
+        "tilted_displacement_p50_p95_max_m": [
+          0.057712789291555225,
+          0.13552017176822972,
+          0.1373839746822645
+        ],
+        "over_10cm": 3
+      }
+    }
+  ]
+}

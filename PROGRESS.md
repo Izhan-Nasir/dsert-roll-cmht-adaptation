@@ -1,5 +1,9 @@
 # Project progress
 
+## Vehicle label census completed
+
+Private CPU census v1 read original label members across all 8,996 eligible frames. Among 18,162 Vehicle box observations, 965 had absolute roll or pitch above 1e-6 radians. In the proposed forward sector, 252 of 6,648 were tilted. Dropping roll and pitch displaced at least one corner by over 0.10 m on 55 sector boxes, with a maximum of 0.270 m. These are repeated frame observations. No inference or AP comparison was involved. Detector Build v2 now has Kaggle status CANCEL_ACKNOWLEDGED and no returned log or output. [Per-drive results](runs/cmht-vehicle-tilt/summary.json) · [Private census](https://www.kaggle.com/code/izhannasir/dsert-cmht-vehicle-tilt-census?scriptVersionId=378633781)
+
 ## Target geometry and GPU allocation
 
 Izhan confirmed in the owner UI that Detector Build v2 is queued. CPU Geometry Check v1 completed on the original first, middle and last labeled frames from all four drives. Across 26 boxes, two in night_rain_1 had nonzero roll or pitch above 1e-6 radians. Representing those cuboids with center, dimensions and yaw alone displaced a corner by up to 0.274 m. The other three drives' sampled corners agreed within 1e-15 m. On corners deeper than one metre, two pinhole projection implementations using the same calibration agreed within 1.6e-11 pixels. This measures implementation consistency. Physical reprojection accuracy requires independent image observations. Before locking converted GT, quantify tilt and corner displacement across eligible Vehicle labels. [Per-drive receipt](runs/cmht-geometry-check/summary.json) · [Private geometry run](https://www.kaggle.com/code/izhannasir/dsert-cmht-geometry-check?scriptVersionId=378631939)
