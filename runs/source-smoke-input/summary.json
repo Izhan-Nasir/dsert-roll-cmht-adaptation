@@ -1,0 +1,40 @@
+{
+  "version": "378628151",
+  "dataset": "jeongyh98/DSERT-RoLL",
+  "revision": "a8e1162b1cc5c95e50ff2020d206af965758ddef",
+  "sequence": "Clear/2025_04_15_08_25_27",
+  "original_frame": 67,
+  "members": [
+    {
+      "path": "Clear/2025_04_15_08_25_27/LIDAR_LIVOX_Tilted/0067.npy",
+      "bytes": 1150860,
+      "sha256": "ff0c7e27df950d8847e750350ce43f1e36e53a9282e4870d452d7a628b7fad78"
+    },
+    {
+      "path": "Clear/2025_04_15_08_25_27/RADAR_Tilted/0067.npy",
+      "bytes": 18312,
+      "sha256": "a9cde698892764cce00b4e41212119d27b6d2f41765f00dc105fd0be6deb01eb"
+    },
+    {
+      "path": "Clear/2025_04_15_08_25_27/rectified_crop_RGB_L/0067.jpg",
+      "bytes": 439267,
+      "sha256": "fb8dc43567d0054b49f9fad0363780259ca449869645d9b6a0461ab4963e7abc"
+    },
+    {
+      "path": "Clear/2025_04_15_08_25_27/rectified_THERMAL_L/0067.png",
+      "bytes": 211066,
+      "sha256": "90dbe53b9d22bfe2fc4ed9f8ad9c45158a5951bf6f3948aef09f657b964242e4"
+    },
+    {
+      "path": "Clear/2025_04_15_08_25_27/rectified_EVENT_L/0067.npz",
+      "bytes": 5604672,
+      "sha256": "aaeadf2569505ba57ba695d8f4ae41d8d0c0fb5494176c6c0166543c47d4264a"
+    },
+    {
+      "path": "Clear/2025_04_15_08_25_27/label.pkl",
+      "bytes": 148430,
+      "sha256": "441c00bf453d4f5324c6450e1b53f3971e2e7883798d5b692bde6c48fc3b73f2"
+    }
+  ],
+  "bytes": 7572607
+}
