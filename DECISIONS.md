@@ -2,9 +2,9 @@
 
 ## Build decision after the wheel inventory
 
-Keep the full build on hold until the GPU session reports its compiler and free disk. Stage the Torch wheel first and release its transient archive after successful installation. Seven measured binary wheels occupy 6.31 GB expanded. A staged installation still needs room for Python, the supported host compiler and toolkit, additional dependencies, build scratch and any exported environment. Measure these on the actual build volume before authorizing the full job. The frozen source smoke remains the next detector milestone.
+Proceed directly to preparing the private Kaggle build at Izhan's request. Put the GPU, CUDA toolkit, compiler and free-space checks at the start of the build notebook. Stop before package installation if a required check fails. Stage the Torch wheel first and release its transient archive after successful installation. Seven measured binary wheels occupy 6.31 GB expanded. The actual build volume must also accommodate Python, additional dependencies, compile scratch and any exported environment. The frozen source smoke remains the next detector milestone.
 
-## Environment build decision after the CPU preflight
+## Earlier environment build decision after the CPU preflight
 
 Target the released Python 3.6, PyTorch 1.10.0+cu111 and CUDA 11.1 stack in an isolated Kaggle environment. Preserve the released detector and evaluator. The pinned utility and detection packages use PyTorch CUDAExtension. The deformable-attention setup selects its CUDA implementation only with a visible CUDA device and CUDA_HOME. Compile and test on a verified compatible GPU. The evaluator imports TensorFlow and Waymo, so include their native-op fixture in acceptance. [Deformable-attention setup](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/models/ops/setup.py)
 

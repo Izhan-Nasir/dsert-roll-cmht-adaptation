@@ -1,5 +1,7 @@
 # Project progress
 
+Izhan asked to move directly to the actual build. The standalone inventory is no longer a prerequisite. Put the compatibility and storage checks inside the build notebook before installation. The last inventory check returned no runtime report. The combined notebook is pending. [Build decision](DECISIONS.md)
+
 ## GPU inventory follow-up
 
 Izhan checked the owner UI and saw GPU Build Inventory version 2 queued for two T4s at a displayed age of 14 minutes. A subsequent MCP check still returned an empty status object and no inventory log. Keep the existing job and poll for its report. The five-minute execution timeout does not establish an allocation deadline. Once the report arrives, use the actual toolkit, compiler and filesystem measurements for the build decision. The following paragraph records the earlier MCP-only observation.
