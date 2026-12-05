@@ -1,5 +1,9 @@
 # Project progress
 
+## Checkpoint acquired and verified on Kaggle
+
+The CPU producer streamed checkpoint_epoch_20.pth directly from the pinned original release into a private Kaggle notebook output. Its 1,418,450,503 bytes matched the full published SHA-256. The workstation received only the small receipt. Detector weight coverage and inference remain pending. Izhan approved yaw-only Vehicle scoring. Detector Build v3 was saved privately with QuickSave and the verified CPU-prefix restore code. The MCP metadata confirmed privacy and GPU settings but did not confirm the input mount. Owner UI attachment and Save & Run All were requested. [Verified checkpoint receipt](runs/checkpoint-verification/summary.json) · [Execution plan](IMPLEMENTATION_PLAN.md)
+
 ## Vehicle label census completed
 
 Private CPU census v1 read original label members across all 8,996 eligible frames. Among 18,162 Vehicle box observations, 965 had absolute roll or pitch above 1e-6 radians. In the proposed forward sector, 252 of 6,648 were tilted. Dropping roll and pitch displaced at least one corner by over 0.10 m on 55 sector boxes, with a maximum of 0.270 m. These are repeated frame observations. No inference or AP comparison was involved. Detector Build v2 now has Kaggle status CANCEL_ACKNOWLEDGED and no returned log or output. [Per-drive results](runs/cmht-vehicle-tilt/summary.json) · [Private census](https://www.kaggle.com/code/izhannasir/dsert-cmht-vehicle-tilt-census?scriptVersionId=378633781)

@@ -1,0 +1,8 @@
+{
+  "script_version_id": "378700340",
+  "model": "HoonheeCho/DSERT-RoLL-3DOD",
+  "revision": "04115e7b5a81a006b713c916309034ee2000c959",
+  "filename": "checkpoint_epoch_20.pth",
+  "bytes": 1418450503,
+  "sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034"
+}
