@@ -1,5 +1,11 @@
 # Project progress
 
+## CUDA and PyTorch pass on T4, dependency build blocked
+
+Detector Build v5 provisioned Python and GCC, installed CUDA 11.1.1, compiled and executed the write-42 kernel and ran Torch 1.10 on a T4. It installed the sparse and metric packages. At 511 seconds, pip returned exit 1 while installing project requirements. Wheel builds for pycocotools 2.0.7 and SharedArray 3.2.4 failed. The fallback branch rebuilt the Python/GCC prefix. The native extensions and source inference were not reached. [Stage record](runs/detector-build-v5/summary.json)
+
+The short private CPU diagnostic used the same Python/GCC environment, NumPy 1.19.5, Cython 0.29.33 and disabled pip build isolation. Building the pycocotools wheel still returned exit 1. SharedArray was later in the loop and was not tested separately. The surfaced log gives a packaging failure without a specific compiler diagnostic. Next repair option is to use a compatible prebuilt pycocotools package and test SharedArray independently on CPU with verbose compiler logging. The pinned detector requirements leave both versions open. Require runtime imports before another GPU attempt. [CPU reproduction](https://www.kaggle.com/code/izhannasir/dsert-cmht-native-wheels)
+
 ## Build attachment and frozen-forward entry point
 
 Kaggle owner UI save v4 successfully attached the CPU toolchain. Its recorded settings had internet off. Detector Build v5 was submitted from the same launcher with internet enabled. Kaggle confirmed private T4 execution and reported RUNNING. Its metadata omitted the input list, so reuse of the archive requires confirmation from the stage log. The script can provision the same compiler if the archive is absent. [Build notebook](https://www.kaggle.com/code/izhannasir/dsert-cmht-detector-build)

@@ -1,0 +1,28 @@
+{
+  "upstream": "158d3e1dce94ce804405ffbc2291351231431541",
+  "stages": [
+    "bootstrap micromamba",
+    "extract bootstrap",
+    "install python and GCC 9",
+    "download CUDA 11.1.1",
+    "install toolkit",
+    "compile CUDA kernel",
+    "run CUDA kernel",
+    "initialize source",
+    "fetch pinned source",
+    "checkout pinned source",
+    "torch",
+    "vision",
+    "verify CUDA torch",
+    "sparse and metric packages"
+  ],
+  "state": "failed",
+  "stage": "project requirements",
+  "elapsed_seconds": 511.2,
+  "error": "Command '['/tmp/dsert-build/env/bin/python', '-m', 'pip', 'install', '-r', 'requirements.txt', '-f', 'https://data.pyg.org/whl/torch-1.10.0+cu111.html']' returned non-zero exit status 1.",
+  "notebook_version": 5,
+  "failure_packages": [
+    "pycocotools==2.0.7",
+    "SharedArray==3.2.4"
+  ]
+}
