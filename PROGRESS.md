@@ -1,5 +1,9 @@
 # Project progress
 
+## Kaggle legacy environment preflight
+
+The short private CPU run reported Python 3.13.18, GCC/G++ 13.3, glibc 2.39, CMake 3.31.10, Mamba 0.11.3 and 20,940,554,240 bytes free in the working directory. The CPU image exposed no nvcc or /usr/local/cuda paths. The GPU image's toolkit still needs inspection. Exact Linux CPython 3.6 wheels for PyTorch 1.10.0+cu111 and MMCV 1.4.0 returned HTTP 206 and ZIP signatures. PyPI metadata listed Linux CPython 3.6 wheels for spconv-cu111 and waymo-open-dataset-tf-2-0-0. The PyTorch wheel alone is 2,137,646,278 bytes. Package availability leaves transitive dependencies, compiler support, CUDA extensions and Waymo ops to validate. No packages or model data were acquired and no inference ran. GPU quota was 108,000 seconds total with 26.612 used and zero reserved. Astra should choose the legacy build path and estimate its peak disk, time and required approval before starting the build. [Private Kaggle preflight](https://www.kaggle.com/code/izhannasir/dsert-cmht-legacy-environment-preflight?scriptVersionId=378613621) · [Recorded results](runs/legacy-environment-preflight-20261205/summary.json)
+
 ## Current handover and next milestone (2026-12-05)
 
 Izhan approved dusk radar retention, event-and-radar suppression on the three night drives, the matched SER source control and 8,996 complete evaluation IDs. The 17 excluded IDs remain in the audit. No detector forward or training run has occurred. The next milestone is the legacy environment and real-frame smoke. Sameer’s handover covers independent execution of the full study from this checkpoint through the final paper. [Handover and evidence index](Handover%20to%20Sameer/README.md)
