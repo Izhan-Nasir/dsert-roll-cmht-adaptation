@@ -1,5 +1,9 @@
 # Decisions and proposed study
 
+## Build decision after the wheel inventory
+
+Keep the full build on hold until the GPU session reports its compiler and free disk. Stage the Torch wheel first and release its transient archive after successful installation. Seven measured binary wheels occupy 6.31 GB expanded. A staged installation still needs room for Python, the supported host compiler and toolkit, additional dependencies, build scratch and any exported environment. Measure these on the actual build volume before authorizing the full job. The frozen source smoke remains the next detector milestone.
+
 ## Environment build decision after the CPU preflight
 
 Target the released Python 3.6, PyTorch 1.10.0+cu111 and CUDA 11.1 stack in an isolated Kaggle environment. Preserve the released detector and evaluator. The pinned utility and detection packages use PyTorch CUDAExtension. The deformable-attention setup selects its CUDA implementation only with a visible CUDA device and CUDA_HOME. Compile and test on a verified compatible GPU. The evaluator imports TensorFlow and Waymo, so include their native-op fixture in acceptance. [Deformable-attention setup](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/models/ops/setup.py)
@@ -8,7 +12,7 @@ Target the released Python 3.6, PyTorch 1.10.0+cu111 and CUDA 11.1 stack in an i
 
 **Budget before building.** Torch and MMCV wheels alone total 2,195,650,124 compressed bytes. Model peak as installed files plus the largest overlapping download, extraction, compile scratch and any simultaneously staged environment archive. Track peak per filesystem and serialized output separately. Check actual free space at launch. Apply the existing 8 GB acquisition cap to data producers. Do not use the CPU run’s 20.94 GB free as a GPU storage guarantee. Five minutes is a diagnostic ceiling. Full build time and peak bytes remain unmeasured. Return to Astra with the inventory and estimate before requesting a long build. If compatible compiler/toolkit or disk headroom is missing, report the exact deficit before changing the stack. [CPU preflight evidence](runs/legacy-environment-preflight-20261205/summary.json)
 
-**Current decision, 2026-12-05.** Izhan approved keeping radar for dusk, suppressing event and radar on all three night drives, using the matched SER source control, and freezing the 8,996 complete IDs for both frozen and adapted evaluation. Preserve all 17 missing-thermal exclusions with reason codes. Earlier conditional language below documents the original proposal. The scoring contract, adaptation recipe, bulk acquisition and long-run budgets still need sign-off. [Sameer's handover](Handover%20to%20Sameer/README.md)
+**Current decision, 2026-12-05.** Izhan approved keeping radar for dusk, suppressing event and radar on all three night drives, using the matched SER source control, and freezing the 8,996 complete IDs for both frozen and adapted evaluation. Preserve all 17 missing-thermal exclusions with reason codes. Earlier conditional language below documents the original proposal. The scoring contract, adaptation recipe, bulk acquisition and long-run budgets still need sign-off.
 
 ## Research questions and measurements
 

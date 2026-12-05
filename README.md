@@ -2,8 +2,6 @@
 
 This study measures cross-dataset degradation of a frozen multimodal 3D detector before evaluating parameter-efficient adaptation. The [proposal](DECISIONS.md), [progress record](PROGRESS.md) and [run evidence](runs/) give the current state.
 
-[Sameer's handover](Handover%20to%20Sameer/README.md) includes the approved frame set and sensor controls, private artifact inventory and the next independent tasks.
-
 ## Recover the project
 
 The [intake notebook](notebooks/dsert_cmht_intake.ipynb) and [source-check notebook](notebooks/dsert_cmht_source_check.ipynb) preserve the code cells from Kaggle producer v1 and consumer v4. The consumer reads the producer's private manifest and verifies its SHA-256. The runnable notebooks on Kaggle retain their version history and private outputs. [Verified source-check v4](https://www.kaggle.com/code/izhannasir/dsert-cmht-source-check-20261205?scriptVersionId=378536505)

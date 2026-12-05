@@ -1,5 +1,9 @@
 # Project progress
 
+## GPU inventory follow-up
+
+Kaggle confirms private version 2 of the corrected T4 inventory, but its status and output-file listing returned empty objects and its session log was empty. The quota check reported 39.391 GPU seconds used and zero reserved. These observations leave the execution state unresolved. Check the version status in the owner UI before scheduling another GPU job. If complete, recover the small gpu-environment.json and verify its device, nvcc, host compiler and filesystem entries. [Private inventory notebook](https://www.kaggle.com/code/izhannasir/dsert-cmht-gpu-build-inventory)
+
 ## Legacy build inventory
 
 Bounded wheel range probes measured 6,314,520,735 expanded bytes for the seven selected binary wheels. Waymo 1.3.1 explicitly requires tensorflow-gpu 2.0.0. The matching CPython 3.6 build expands to 1,208,081,517 bytes. Spconv 2.1.25 requires cumm-cu111 >=0.2.9,<0.3.0 and a matching wheel was measured. Budget 8,452,167,013 bytes for the seven expanded wheels with the Torch archive retained, before interpreter, transitive dependencies, CUDA toolkit, build scratch and environment packaging. The corresponding build-volume peak is still unknown. No wheels were installed. The T4 v2 inventory had empty stdout and MCP returned an empty status at the time of recording. T4 v1 had failed before running because the notebook lacked a kernel name, which v2 corrects. [Inventory evidence](runs/legacy-build-inventory/summary.json)
@@ -8,9 +12,9 @@ Bounded wheel range probes measured 6,314,520,735 expanded bytes for the seven s
 
 The short private CPU run reported Python 3.13.18, GCC/G++ 13.3, glibc 2.39, CMake 3.31.10, Mamba 0.11.3 and 20,940,554,240 bytes free in the working directory. The CPU image exposed no nvcc or /usr/local/cuda paths. The GPU image's toolkit still needs inspection. Exact Linux CPython 3.6 wheels for PyTorch 1.10.0+cu111 and MMCV 1.4.0 returned HTTP 206 and ZIP signatures. PyPI metadata listed Linux CPython 3.6 wheels for spconv-cu111 and waymo-open-dataset-tf-2-0-0. The PyTorch wheel alone is 2,137,646,278 bytes. Package availability leaves transitive dependencies, compiler support, CUDA extensions and Waymo ops to validate. No packages or model data were acquired and no inference ran. GPU quota was 108,000 seconds total with 26.612 used and zero reserved. Astra should choose the legacy build path and estimate its peak disk, time and required approval before starting the build. [Private Kaggle preflight](https://www.kaggle.com/code/izhannasir/dsert-cmht-legacy-environment-preflight?scriptVersionId=378613621) · [Recorded results](runs/legacy-environment-preflight-20261205/summary.json)
 
-## Current handover and next milestone (2026-12-05)
+## Approved inputs and next milestone (2026-12-05)
 
-Izhan approved dusk radar retention, event-and-radar suppression on the three night drives, the matched SER source control and 8,996 complete evaluation IDs. The 17 excluded IDs remain in the audit. No detector forward or training run has occurred. The next milestone is the legacy environment and real-frame smoke. Sameer’s handover covers independent execution of the full study from this checkpoint through the final paper. [Handover and evidence index](Handover%20to%20Sameer/README.md)
+Izhan approved dusk radar retention, event-and-radar suppression on the three night drives, the matched SER source control and 8,996 complete evaluation IDs. The 17 excluded IDs remain in the audit. No detector forward or training run has occurred. The next milestone is the legacy environment and real-frame smoke.
 
 ## Historical small CMHT audit checkpoint
 
