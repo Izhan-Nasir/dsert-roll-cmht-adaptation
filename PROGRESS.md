@@ -2,6 +2,8 @@
 
 ## GPU inventory follow-up
 
+Izhan checked the owner UI and saw GPU Build Inventory version 2 queued for two T4s at a displayed age of 14 minutes. A subsequent MCP check still returned an empty status object and no inventory log. Keep the existing job and poll for its report. The five-minute execution timeout does not establish an allocation deadline. Once the report arrives, use the actual toolkit, compiler and filesystem measurements for the build decision. The following paragraph records the earlier MCP-only observation.
+
 Kaggle confirms private version 2 of the corrected T4 inventory, but its status and output-file listing returned empty objects and its session log was empty. The quota check reported 39.391 GPU seconds used and zero reserved. These observations leave the execution state unresolved. Check the version status in the owner UI before scheduling another GPU job. If complete, recover the small gpu-environment.json and verify its device, nvcc, host compiler and filesystem entries. [Private inventory notebook](https://www.kaggle.com/code/izhannasir/dsert-cmht-gpu-build-inventory)
 
 ## Legacy build inventory
