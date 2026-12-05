@@ -1,6 +1,10 @@
 # Project progress
 
-## Approved small CMHT audit completed
+## Current handover and next milestone (2026-12-05)
+
+Izhan approved dusk radar retention, event-and-radar suppression on the three night drives, the matched SER source control and 8,996 complete evaluation IDs. The 17 excluded IDs remain in the audit. No detector forward or training run has occurred. The next milestone is the legacy environment and real-frame smoke. Sameer can work independently on synthetic metric fixtures. [Handover and evidence index](Handover%20to%20Sameer/README.md)
+
+## Historical small CMHT audit checkpoint
 
 The Kaggle CPU audit checked all four original archive directories and 12 sample frames. All 9,013 labels have same-ID radar; the three night drives lack synchronized radar timing, and 17 labels lack thermal images. The private notebook saved the per-drive manifests and overlays. The next decision is approval of radar treatment and frame eligibility before bulk acquisition or a detector run. [Audit report](reports/cmht-m1-audit.md)
 

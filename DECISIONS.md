@@ -1,8 +1,6 @@
 # Decisions and proposed study
 
-The collaborator approved the small Milestone 1 data audit. Its proposed night-drive radar and missing-thermal policies await separate scientific approval. [Audit findings and recommendation](reports/cmht-m1-audit.md)
-
-**Status as of 2026-12-05 — awaiting design approval.** The collaborator authorized Kaggle-only data handling, progress backups on Kaggle and GitHub, and selection of the fastest available accelerator for GPU work. Private output reuse passed in consumer v4. The scientific design and the fourth-drive radar treatment await approval. [Verification record](PROGRESS.md)
+**Current decision, 2026-12-05.** Izhan approved keeping radar for dusk, suppressing event and radar on all three night drives, using the matched SER source control, and freezing the 8,996 complete IDs for both frozen and adapted evaluation. Preserve all 17 missing-thermal exclusions with reason codes. Earlier conditional language below documents the original proposal. The scoring contract, adaptation recipe, bulk acquisition and long-run budgets still need sign-off. [Sameer's handover](Handover%20to%20Sameer/README.md)
 
 ## Research questions and measurements
 
@@ -14,7 +12,7 @@ Use Vehicle 3D average precision (AP) in percentage points. Each symbol below re
 | How much loss is already visible when event is suppressed on source? Expect S5 − SE to be positive, and residual loss on at least some drives. | For each drive with usable radar show S5 − SE and SE − Z_d beside their sum. A third source pass with both event and radar suppressed (SER) is justified only for an approved, genuinely radar-unusable target condition. | Within-source interventions and a remaining cross-dataset difference. Target event benefit is unidentifiable. Scene mix, labels, observability, timing and sensor geometry can all contribute to the residual. |
 | How much can A3 and A4 recover on an unseen drive? Expect positive recovery on at least some drives. A4 should use fewer trainable parameters. | For each held-out drive and method m report A_m,d, its matched frozen Z_d, recovery A_m,d − Z_d, and remaining gap S5 − A_m,d. Compare A3 and A4 on paired drives and frames. | Recovery under two prespecified update rules and their common training budget. Which method has larger AP is an empirical question. |
 
-**Radar decision pending.** The original MacDrive archive for night_rain_2 has 671 radar PCD files. Its directory listing and three sampled PCD headers contradict the brief's missing-file premise. The next data audit must establish valid returns, frame association, timing and a documented extrinsic. I recommend using event suppression alone on all drives whose radar passes these checks. A drive with unusable radar would require an explicitly approved missing-radar treatment on both source and target. The proposed extra source pass is on hold.
+**Original radar proposal before the audit.** The original MacDrive archive for night_rain_2 has 671 radar PCD files. Its directory listing and three sampled PCD headers contradict the brief's missing-file premise. The next data audit must establish valid returns, frame association, timing and a documented extrinsic. I recommend using event suppression alone on all drives whose radar passes these checks. A drive with unusable radar would require an explicitly approved missing-radar treatment on both source and target. The proposed extra source pass is on hold.
 
 ## Scoring contract and sampling uncertainty
 
@@ -79,4 +77,4 @@ Qualitative selection is fixed before target inference. Use one time-based frame
 
 Time-box the first reproducible failure to one short diagnostic retry. Log the exact command, traceback, resource use and affected milestone. For a legacy ABI or GPU-architecture failure, first establish which pinned component failed, then present the cost of repairing that build versus an approved compatible VM. For OOM at batch one, report peak memory and where it occurred. A consistent mixed-precision protocol or different backend needs a decision and, where appropriate, fresh comparable baselines. A failed geometry, annotation-support or parity check blocks AP reporting. A near-zero proposal recall is a scientific result after those checks pass.
 
-Pending scientific decisions are the measurement contract, radar treatment based on the drive audit, matched A3/A4 placement and the eight-fit budget. The private input test is complete. Long runs, bulk acquisition/persistence, manual actions, deletion of persistent data, result overwrites and scientific design changes retain their existing approval gates.
+Pending scientific decisions are the measurement contract, matched A3/A4 placement and the eight-fit budget. The private input test is complete. Long runs, bulk acquisition/persistence, manual actions, deletion of persistent data, result overwrites and scientific design changes retain their existing approval gates.
