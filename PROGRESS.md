@@ -1,5 +1,11 @@
 # Project progress
 
+## Build attachment and frozen-forward entry point
+
+Kaggle owner UI save v4 successfully attached the CPU toolchain. Its recorded settings had internet off. Detector Build v5 was submitted from the same launcher with internet enabled. Kaggle confirmed private T4 execution and reported RUNNING. Its metadata omitted the input list, so reuse of the archive requires confirmation from the stage log. The script can provision the same compiler if the archive is absent. [Build notebook](https://www.kaggle.com/code/izhannasir/dsert-cmht-detector-build)
+
+The [source-forward script](scripts/kaggle_source_forward.py) selects original frame 67 by its Livox path, verifies the checkpoint digest, checks names and shapes per model module, and runs a batch-one FP32 forward using the pinned detector's dataset, collation and GPU transfer functions. It records finite prediction counts and peak allocated GPU bytes. Python 3.6 syntax was checked locally. GPU execution remains pending.
+
 ## Checkpoint acquired and verified on Kaggle
 
 The CPU producer streamed checkpoint_epoch_20.pth directly from the pinned original release into a private Kaggle notebook output. Its 1,418,450,503 bytes matched the full published SHA-256. The workstation received only the small receipt. Detector weight coverage and inference remain pending. Izhan approved yaw-only Vehicle scoring. Detector Build v3 was saved privately with QuickSave and the verified CPU-prefix restore code. The MCP metadata confirmed privacy and GPU settings but did not confirm the input mount. Owner UI attachment and Save & Run All were requested. [Verified checkpoint receipt](runs/checkpoint-verification/summary.json) · [Execution plan](IMPLEMENTATION_PLAN.md)
