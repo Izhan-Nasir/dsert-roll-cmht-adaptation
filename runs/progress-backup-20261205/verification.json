@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-05",
+  "backup": {
+    "repo": "Izhan-Nasir/dsert-roll-cmht-adaptation",
+    "kaggle_notebook": "izhannasir/dsert-cmht-progress-snapshots",
+    "kaggle_version": 1,
+    "script_version_id": "378539002",
+    "private": true,
+    "status": "COMPLETE",
+    "commit": "2f80c0b3fd270be783808e31d95f012e81ca4732",
+    "archive": "project-2f80c0b3fd27.zip",
+    "sha256": "279bfda20b8e5f7b8f98201b128311cd190bd26c2ac54cc63087c4d0a5d09d3d",
+    "bytes": 59523,
+    "files": [
+      ".gitignore",
+      "Agent_context_purpose_and_restrictions.md",
+      "DECISIONS.md",
+      "PROGRESS.md",
+      "README.md",
+      "TOOL_INVENTORY.md",
+      "notebooks/dsert_cmht_gpu_availability.ipynb",
+      "notebooks/dsert_cmht_intake.ipynb",
+      "notebooks/dsert_cmht_source_check.ipynb",
+      "runs/intake-feasibility-20261205/attachment-verification.json",
+      "runs/intake-feasibility-20261205/summary.json",
+      "scripts/build_progress_notebook.py",
+      "scripts/kaggle_cmht_probe.py",
+      "scripts/kaggle_intake_probe.py"
+    ]
+  },
+  "hardware": {
+    "source": "notebooks/dsert_cmht_gpu_availability.ipynb",
+    "purpose": "Device allocation and FP32 smoke on the Kaggle image",
+    "a100": {
+      "requested_shape": "NvidiaTeslaA100",
+      "kernel": "izhannasir/dsert-cmht-gpu-availability",
+      "script_version_id": "378537617",
+      "version": 1,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "device_report": null
+    },
+    "t4": {
+      "requested_shape": "NvidiaTeslaT4",
+      "kernel": "izhannasir/dsert-cmht-t4-availability",
+      "script_version_id": "378539774",
+      "version": 1,
+      "status": "COMPLETE",
+      "devices": [
+        {
+          "index": 0,
+          "name": "Tesla T4",
+          "compute_capability": [
+            7,
+            5
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Tesla T4",
+          "compute_capability": [
+            7,
+            5
+          ]
+        }
+      ],
+      "nvidia_smi": [
+        "0, Tesla T4, 15360, 580.178.04",
+        "1, Tesla T4, 15360, 580.178.04"
+      ],
+      "torch": "2.11.0+cu130",
+      "torch_cuda": "13.0",
+      "fp32_smoke": "passed"
+    },
+    "quota_after_test": {
+      "time_used": "26.612s",
+      "time_reserved": "0s",
+      "total_time_allowed": "108000s",
+      "minimum_time_allowed": "108000s",
+      "has_ever_run": true
+    }
+  }
+}
