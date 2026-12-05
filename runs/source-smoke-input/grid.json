@@ -1,0 +1,15 @@
+{
+  "frame": 67,
+  "sequence": "Clear/2025_04_15_08_25_27",
+  "upstream": "158d3e1dce94ce804405ffbc2291351231431541",
+  "shape": [
+    5,
+    704,
+    1152
+  ],
+  "dtype": "float32",
+  "nonzero": 345705,
+  "grid_sha256": "4e2c4b3f5b6306a1b20d35c50391c60c7861f572c6b3c209a4908f0888bb6357",
+  "file_bytes": 1425896,
+  "script_version_id": "378629604"
+}

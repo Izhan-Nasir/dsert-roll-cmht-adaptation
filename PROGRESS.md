@@ -1,5 +1,9 @@
 # Project progress
 
+## CPU preparation completed independently of GPU allocation
+
+Source smoke input v2 converted validation frame 67 with the pinned upstream event preprocessor. Its private output contains a finite float32 grid with shape (5, 704, 1152) and 345,705 nonzero values. CPU Toolchain v1 built Python 3.6.15 and GCC 9.5.0. It restored the 287,184,377-byte archive at /tmp/dsert-build/env, ran Python and compiled and executed a C++ program. Both CPU jobs completed. The checked-in detector launcher can reuse the verified archive when mounted. The previously submitted detector build v2 keeps its original code. CUDA compilation, a fresh GPU-session mount, checkpoint loading and inference remain pending. [Grid receipt](runs/source-smoke-input/grid.json) · [Toolchain receipt](runs/cpu-toolchain/summary.json)
+
 ## First source frame staged on Kaggle
 
 Private CPU producer v1 staged original frame 67 from the approved validation window in Clear/2025_04_15_08_25_27. It checked the pinned validation split and window, verified six member sizes and recorded SHA-256 for all five raw sensor files and the sequence label file. The members total 7,572,607 bytes. Only the receipt and notebook code were brought into Git. A consumer must select original frame 67 from the full sequence labels and generate its event grid before inference. Detector build v2 had no stage log at this check. [Input receipt](runs/source-smoke-input/summary.json) · [Private source output](https://www.kaggle.com/code/izhannasir/dsert-cmht-source-smoke-input?scriptVersionId=378628151)

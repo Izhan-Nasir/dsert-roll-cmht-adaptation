@@ -1,0 +1,9 @@
+{
+  "restore_prefix": "/tmp/dsert-build/env",
+  "archive_bytes": 287184377,
+  "sha256": "2f5d1420dcad4f8308e385b2ab5231d9723d64dc764815b82d5be913ec17f318",
+  "python": "Python 3.6.15",
+  "compiler": "9.5.0",
+  "verified_after_restore": true,
+  "script_version_id": "378629736"
+}
