@@ -1,0 +1,24 @@
+{
+  "producer": {
+    "ref": "izhannasir/dsert-cmht-intake-check-20261205",
+    "version": 1
+  },
+  "consumer": {
+    "ref": "izhannasir/dsert-cmht-source-check-20261205",
+    "version": 4,
+    "script_version_id": "378536505",
+    "user_reported_label": "Run by Izhan",
+    "private": true,
+    "kernel_data_sources": [
+      "izhannasir/dsert-cmht-intake-check-20261205"
+    ],
+    "status": "COMPLETE"
+  },
+  "manifest": {
+    "file": "pilot_manifest.json",
+    "verified": true,
+    "method": "attached input",
+    "sha256": "b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674",
+    "bytes": 125544
+  }
+}

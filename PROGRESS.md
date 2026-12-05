@@ -1,0 +1,68 @@
+# Project progress
+
+## 2026-12-05 · Proposal awaiting approval
+
+The Kaggle feasibility probes are complete and the private manifest was recovered in a separate session. The study design awaits approval. Data acquisition, detector builds and training have not begun. The current milestone preserves notebook sources, feasibility evidence and project notes on GitHub and in a private Kaggle backup. [Study proposal](DECISIONS.md) · [Attachment verification](runs/intake-feasibility-20261205/attachment-verification.json)
+
+The GitHub project was initially empty. The collaborator authorized normal milestone pushes and private Kaggle progress snapshots on 2026-12-05. Track small, reviewed project files on the main branch. Each completed milestone gets a private Kaggle archive of the exact Git commit and a checksum manifest. [Project repository](https://github.com/Izhan-Nasir/dsert-roll-cmht-adaptation)
+
+## Evidence register against the brief’s open questions
+
+| §6 | Read-only finding | Remaining acceptance check |
+|---|---|---|
+| 1, 5 · Event input | The registered DSERT loader maps camera_0 to left RGB, camera_1 to left thermal and camera_2 to left event. Image loading checks the sensor path and membership in IMAGE_SCALE. The event path is rewritten to VOXEL_L. The detector runs the event backbone if present, and fusion indexes the configured camera list. Merely omitting the event path is insufficient. | With suppression enabled, trace zero event-file opens, backbone and event attention calls, plus an exactly zero event slice before and after gating. Check the training pipeline for modality dropout. |
+| 2, 3 · Call sites and gate | LoGoHead calls camera fusion at the first configured voxel location (x_conv3). x_conv4 is pooled. A second call processes ROI density queries and is disabled by the released config. Both use the same fusion implementation. The camera MLP ends in sigmoid with normalization disabled. Its mean is over all voxel rows and channels in the call, so batching can mix frames when computing gates. | Trace active calls and proposals with the released checkpoint. Include a tiny coverage check of the alternate call path. Compare one frame per forward throughout evaluation. |
+| 4 · Indexing | One label.pkl per sequence contains info entries plus shared meta. The loader appends frames in split order, takes a global stride if requested and skips missing sequence metadata. The base loader uses sample_idx and sequence_len to compute sweep offsets and returns sequence_name. The released sweeps are [0,0], and both strides are one. The training loader retries empty GT by sampling another example from its own dataset. | Explicit index manifest for contiguous pilot windows, stable original IDs, checked path coverage, zero skipped entries and one prediction record per evaluation frame including empty frames. Training fallback may draw only from the three training drives. |
+| 6 · Geometry | Loader reads Livox x/y/z/intensity and radar x/y/z/doppler from structured arrays. It composes radar-to-thermal with inverse LiDAR-to-thermal, and loads camera intrinsics and LiDAR-to-camera extrinsics. Empty radar gets a 50 m synthetic point, and the loader appends a 10 m sentinel. Eval reads the first seven values in gt_boxes_livox. | Verify axis directions, units, dimensions, box centre and yaw against actual labels, calibration and the authors’ projection example. Check image rectification, pose, ground height, timing, intensity and Doppler conventions in each drive. Exclude sentinels from point counts. |
+| 7 · Weights and stages | Released config selects CenterPointMM with a second stage. Loading for inference accepts matching names and shapes and logs omissions. The model host advertises one 1,418,450,503-byte .pth file at revision `04115e7b5a81a006b713c916309034ee2000c959`. LFS advertises SHA-256 `0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034`. | Fetch from the original host only inside a controlled environment. Compute the actual hash before loading, enumerate top-level keys, epoch, optimizer-state presence and coverage separately for proposals, each backbone, fusion and refinement. A filename or partial load cannot certify the stages. |
+| 8, 11 · Fit and platform | The upstream build targets Python 3.6, Torch 1.10 and CUDA 11.1. Kaggle reported 30 weekly GPU hours currently unreserved. Neither a successful build nor a training memory envelope has been observed. | Log assigned device, compute capability, RAM, disk, compiler, driver, ABI, wheel/Waymo versions and session limits. Run import, sparse convolution, deformable attention, inference and later one backward/update per method after the baseline lock. |
+| 9, 12 · Evaluation | Wrapper keeps Level 1 and drops Level 2. Official Waymo TF metric ops use 3D Hungarian matching and Vehicle IoU 0.50. With distance_thresh=70 the wrapper keeps horizontal radius <70.5 m. The GT converter maps raw 0→1 and 1→2, treats missing difficulty as raw zero, and has its direct point-count filter commented out. The paper separately describes an X-axis restriction. | A shared front-region mask on both GT and predictions, an explicit common difficulty policy and fixtures for boundary, missing difficulty, differing density, perfect detection, empty predictions and empty GT. Confirm all upstream and upstream-of-evaluator filters on real examples. |
+| 10 · Source data | Pinned Hugging Face dataset revision `a8e1162b1cc5c95e50ff2020d206af965758ddef` has six top-level weather directories and split/{train,val}.txt. The lists have 132 and 58 unique entries respectively, with zero overlap. Validation counts are Clear 30, Fog 9, Heavy_Rain 6, Light_Rain 5, Heavy_Snow 2, Light_Snow 6. One listed fog sequence exposed all sensor folders and label.pkl. These are manifest counts, independent of the paper’s split totals. | Establish byte totals for eligible members, inspect one real frame’s metadata and verify sequence paths before transfer. |
+| 10 · Target data | Kaggle read the four extracted archive directories from McMaster and sampled a JSON member with ZIP CRC verification in each. The extracted night-rain-0 data are in drive_night_rain_0_bag.zip. Drive night_rain_2 contains 671 radar PCD files. Together the four correct archive containers are 21,041,010,523 bytes. | Validate timestamps, frame joins, usable radar returns, Doppler and extrinsics before treating any night drive as radar-present or missing in the experiment. |
+| 13 · Tooling | Private CPU saves, internet, immutable version outputs and recovery via a UI-attached input were verified. Consumer v4 read 125,544 bytes and matched the producer digest. Earlier MCP-only attachment attempts left the consumer empty. | Verify the intended input version and manifest hash inside each future consumer. |
+
+### Primary evidence
+
+Detector inspection used upstream commit `158d3e1dce94ce804405ffbc2291351231431541`. [DSERT loader](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/datasets/dsert/dsert_dataset.py) · [Base loader](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/datasets/dataset.py) · [Checkpoint loading and forward path](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/models/centerpoint_MM_waymo.py)
+
+The ROI call sites, gate and optimizer targets were read from the released implementation. [LoGoHead](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/models/modules/roi_heads/LoGoHead.py) · [Camera fusion](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/models/fusion_modules/voxel_with_point_projectionv2.py) · [Attention projections](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/models/ops/modules/ms_deform_attn.py) · [Released model configuration](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/tools/cfgs/det_model_cfgs/dsert/ours.yaml)
+
+Metric behavior was checked against source and the supplied CVPR paper (Fig. 4, §5, Tables 3–4). [Metric implementation](https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/al3d_det/datasets/dsert/dsert_eval_detection.py) · [Paper and project page](https://jeongyh98.github.io/dsert-roll/)
+
+Release evidence was read from these sources. [Validation manifest](https://huggingface.co/datasets/jeongyh98/DSERT-RoLL/blob/a8e1162b1cc5c95e50ff2020d206af965758ddef/split/val.txt) · [Model release](https://huggingface.co/HoonheeCho/DSERT-RoLL-3DOD/tree/04115e7b5a81a006b713c916309034ee2000c959) · [FRDR file listing](https://doi.org/10.20383/103.01024) · [CMHT data paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12175244/)
+
+## Historical workstation access check
+
+Public search indexed the original FRDR filenames and sizes, but the terminal could not open the original landing pages. Direct checks (PowerShell, read-only) produced:
+
+```text
+Invoke-WebRequest -UseBasicParsing 'https://doi.org/10.20383/103.01024' -TimeoutSec 12
+The remote name could not be resolved: 'www.frdr-dfdr.ca'
+
+Invoke-WebRequest -UseBasicParsing 'https://macdrive.mcmaster.ca/d/2d54f23bc41f48bd9a2d/' -TimeoutSec 12
+The remote name could not be resolved: 'macdrive.mcmaster.ca'
+```
+
+The later Kaggle checks below supersede these workstation network errors. Data intake runs solely on Kaggle.
+
+## Kaggle-only feasibility · 2026-12-05
+
+The source and checkpoint probes returned HTTP 206 and the expected file signatures from their pinned Hugging Face objects. A complete validation-tree dry run selected 352 frames in 22 sequences with 2,124,538,597 source bytes and a peak planning bound of 7,979,700,965 bytes. The private manifest SHA-256 is `b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674`. The Kaggle working volume reported 20,940,541,952 free bytes. [Private intake run v1](https://www.kaggle.com/code/izhannasir/dsert-cmht-intake-check-20261205?scriptVersionId=378531250) · [Pinned validation manifest](https://huggingface.co/datasets/jeongyh98/DSERT-RoLL/blob/a8e1162b1cc5c95e50ff2020d206af965758ddef/split/val.txt)
+
+| CMHT extracted content on MacDrive | Archive bytes | All members unpacked, bytes | Radar PCD files |
+|---|---:|---:|---:|
+| drive_dusk_clear_0.zip | 7,283,020,768 | 12,290,389,938 | 4,929 |
+| drive_night_rain_0_bag.zip | 8,789,376,433 | 13,994,921,168 | 4,717 |
+| drive_night_rain_1.zip | 3,742,185,917 | 6,121,338,133 | 2,078 |
+| drive_night_rain_2.zip | 1,226,427,405 | 2,012,636,156 | 671 |
+
+MacDrive supplied HTTP 206, total sizes, seekable ZIP directories and readable JSON members. The FRDR publication's HTTP links also supplied 206 ZIP prefixes through its Globus host. The 9,959,805,908-byte drive_night_rain_0.zip contains metadata.yaml and a ROS2 .db3 file. Exclude it. The three sampled radar PCD headers in night_rain_2 contained `FIELDS x y z v`. No point-count value was captured, and the directory probe did not verify sensor/label synchronization or radar-to-LiDAR calibration. The original proposal's fourth-drive missing-radar assumption is suspended. [McMaster share](https://macdrive.mcmaster.ca/d/2d54f23bc41f48bd9a2d/) · [FRDR publication](https://doi.org/10.20383/103.01024)
+
+**Private reuse was verified in consumer version 4.** The following diagnostic describes the earlier MCP-only attempts. The producer saved intake_probe.json and pilot_manifest.json, but the consumer initially had zero attached inputs.
+
+```text
+kagglehub.notebook_output_download("izhannasir/dsert-cmht-intake-check-20261205/versions/1")
+New Notebooks cannot be attached in non-interactive sessions. Version [1] requested, found no versions attached, for Notebook [izhannasir/dsert-cmht-intake-check-20261205].
+```
+
+The collaborator attached the private producer in the Kaggle UI and reported naming the run “Run by Izhan”. MCP's label lookup did not resolve that string. Version 4 completed with the expected producer in its metadata. Its own log reports an attached-input read and SHA-256 b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674, identical to the saved manifest. Preserve this version and use its mount check in future consumers. [Verified consumer v4](https://www.kaggle.com/code/izhannasir/dsert-cmht-source-check-20261205?scriptVersionId=378536505)

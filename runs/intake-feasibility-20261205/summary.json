@@ -1,0 +1,629 @@
+{
+  "scope": "Private Kaggle CPU metadata probes; no full acquisition or inference",
+  "local_date": "2026-12-05",
+  "producer": {
+    "handle": "izhannasir/dsert-cmht-intake-check-20261205/versions/1",
+    "private": true,
+    "internet": true,
+    "gpu": false
+  },
+  "consumer": {
+    "handle": "izhannasir/dsert-cmht-source-check-20261205/versions/3",
+    "private": true,
+    "internet": true,
+    "gpu": false
+  },
+  "working_free_bytes": 20940541952,
+  "saved_output_ceiling_bytes": 20000000000,
+  "checkpoint": {
+    "size": 1418450503,
+    "advertised_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034",
+    "object": {
+      "status": 206,
+      "host": "us.gcp.cdn.hf.co",
+      "range": "bytes 0-3/1418450503",
+      "length": "4",
+      "type": "application/octet-stream",
+      "prefix_hex": "504b0304"
+    }
+  },
+  "source_pilot": {
+    "listed": 58,
+    "checked": 58,
+    "errors": [],
+    "error_count": 0,
+    "sequences": 22,
+    "frames": 352,
+    "weather": {
+      "Clear": 4,
+      "Fog": 4,
+      "Heavy_Rain": 4,
+      "Heavy_Snow": 2,
+      "Light_Rain": 4,
+      "Light_Snow": 4
+    },
+    "files": 1783,
+    "raw_bytes_including_split": 2124538597,
+    "by_modality": {
+      "LIDAR_LIVOX_Tilted": 414000414,
+      "RADAR_Tilted": 5743584,
+      "rectified_crop_RGB_L": 139395088,
+      "rectified_THERMAL_L": 70861380,
+      "rectified_EVENT_L": 1491343398
+    },
+    "grid_bound": 5710938112,
+    "peak_bound_with_reserve": 7979700965,
+    "cap": 8000000000,
+    "manifest_sha256": "b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674",
+    "windows": [
+      [
+        "Clear/2025_04_15_08_25_27",
+        67,
+        82
+      ],
+      [
+        "Fog/2025_04_16_07_19_22",
+        18,
+        33
+      ],
+      [
+        "Heavy_Rain/2025_07_16_23_35_59",
+        2,
+        17
+      ],
+      [
+        "Heavy_Snow/2025_02_12_07_54_14",
+        76,
+        91
+      ],
+      [
+        "Light_Rain/2025_07_16_16_38_15",
+        4,
+        19
+      ],
+      [
+        "Light_Snow/2025_02_12_08_15_05",
+        18,
+        33
+      ],
+      [
+        "Clear/2025_04_14_03_15_38",
+        9,
+        24
+      ],
+      [
+        "Fog/2025_04_16_06_17_54",
+        60,
+        75
+      ],
+      [
+        "Heavy_Rain/2025_07_16_23_28_18",
+        6,
+        21
+      ],
+      [
+        "Heavy_Snow/2025_02_12_05_29_33",
+        5,
+        20
+      ],
+      [
+        "Light_Rain/2025_07_16_13_18_37",
+        64,
+        79
+      ],
+      [
+        "Light_Snow/2025_02_12_04_42_55",
+        32,
+        47
+      ],
+      [
+        "Clear/2025_04_14_03_02_53",
+        44,
+        59
+      ],
+      [
+        "Fog/2025_04_16_07_04_30",
+        3,
+        18
+      ],
+      [
+        "Heavy_Rain/2025_07_16_15_40_24",
+        73,
+        88
+      ],
+      [
+        "Light_Rain/2025_07_16_12_50_43",
+        61,
+        76
+      ],
+      [
+        "Light_Snow/2025_02_12_04_40_15",
+        126,
+        141
+      ],
+      [
+        "Clear/2025_04_01_16_11_05",
+        61,
+        76
+      ],
+      [
+        "Fog/2025_04_16_06_09_59",
+        5,
+        20
+      ],
+      [
+        "Heavy_Rain/2025_07_16_16_35_21",
+        7,
+        22
+      ],
+      [
+        "Light_Rain/2025_07_16_14_24_33",
+        121,
+        136
+      ],
+      [
+        "Light_Snow/2025_02_12_04_58_35",
+        3,
+        18
+      ]
+    ],
+    "first_data_object": {
+      "status": 206,
+      "host": "us.gcp.cdn.hf.co",
+      "range": "bytes 0-3/1150860",
+      "length": "4",
+      "type": "application/octet-stream",
+      "prefix_hex": "934e554d"
+    }
+  },
+  "cmht": {
+    "hosts": [
+      "macdrive.mcmaster.ca",
+      "www.frdr-dfdr.ca"
+    ],
+    "extracted_compressed_bytes": 21041010523,
+    "extracted_unpacked_bytes": 34419285395,
+    "macdrive_directories": {
+      "drive_dusk_clear_0.zip": {
+        "probe": {
+          "status": 206,
+          "host": "macdrive.mcmaster.ca",
+          "range": "bytes 0-3/7283020768",
+          "length": "4",
+          "type": "application/zip",
+          "prefix_hex": "504b0304"
+        },
+        "zip_bytes": 7283020768,
+        "members": 28032,
+        "uncompressed": 12290389938,
+        "directory_bytes_read": 3244178,
+        "folders": {
+          "drive_dusk_1/Gps_Imu": [
+            1,
+            108,
+            274
+          ],
+          "drive_dusk_1/Gps_Imu/data": [
+            4930,
+            376056,
+            630565
+          ],
+          "drive_dusk_1/calib/camera": [
+            3,
+            694,
+            1275
+          ],
+          "drive_dusk_1/calib/radar": [
+            1,
+            64,
+            84
+          ],
+          "drive_dusk_1/camera/front": [
+            4930,
+            3113721941,
+            3272547304
+          ],
+          "drive_dusk_1/camera/ir": [
+            4930,
+            876336472,
+            876239652
+          ],
+          "drive_dusk_1/label": [
+            3377,
+            837600,
+            2195415
+          ],
+          "drive_dusk_1/lidar": [
+            4930,
+            3233251643,
+            7991731366
+          ],
+          "drive_dusk_1/radar": [
+            4930,
+            52103368,
+            147044003
+          ]
+        },
+        "sample_names": [
+          "drive_dusk_1/Gps_Imu/dataformat.txt",
+          "drive_dusk_1/Gps_Imu/data/timestamp.txt",
+          "drive_dusk_1/Gps_Imu/data/00000001.txt",
+          "drive_dusk_1/Gps_Imu/data/00000002.txt",
+          "drive_dusk_1/Gps_Imu/data/00000006.txt",
+          "drive_dusk_1/Gps_Imu/data/00000014.txt"
+        ],
+        "json_crc_verified": [
+          "drive_dusk_1/calib/camera/ir.json",
+          409
+        ],
+        "radar_pcd_files": 4929,
+        "radar_headers": [
+          {
+            "file": "drive_dusk_1/radar/00000006.pcd",
+            "fields": "x y z v",
+            "points": null
+          },
+          {
+            "file": "drive_dusk_1/radar/00002309.pcd",
+            "fields": "x y z v",
+            "points": null
+          },
+          {
+            "file": "drive_dusk_1/radar/00004915.pcd",
+            "fields": "x y z v",
+            "points": null
+          }
+        ]
+      },
+      "drive_night_rain_0.zip": {
+        "probe": {
+          "status": 206,
+          "host": "macdrive.mcmaster.ca",
+          "range": "bytes 0-3/9959805908",
+          "length": "4",
+          "type": "application/zip",
+          "prefix_hex": "504b0304"
+        },
+        "zip_bytes": 9959805908,
+        "members": 2,
+        "uncompressed": 22970543236,
+        "directory_bytes_read": 467,
+        "folders": {
+          "downtown_e_to_w_bag": [
+            2,
+            9959805080,
+            22970543236
+          ]
+        },
+        "sample_names": [
+          "downtown_e_to_w_bag/metadata.yaml",
+          "downtown_e_to_w_bag/to_downtown_hamilton_victoria_to_403_0.db3"
+        ],
+        "radar_pcd_files": 0,
+        "radar_headers": []
+      },
+      "drive_night_rain_0_bag.zip": {
+        "probe": {
+          "status": 206,
+          "host": "macdrive.mcmaster.ca",
+          "range": "bytes 0-3/8789376433",
+          "length": "4",
+          "type": "application/zip",
+          "prefix_hex": "504b0304"
+        },
+        "zip_bytes": 8789376433,
+        "members": 26638,
+        "uncompressed": 13994921168,
+        "directory_bytes_read": 3536484,
+        "folders": {
+          "downtown_e_to_w_rectified": [
+            2,
+            364,
+            732
+          ],
+          "downtown_e_to_w_rectified/GPS_IMU": [
+            4717,
+            384694,
+            626682
+          ],
+          "downtown_e_to_w_rectified/calib/camera": [
+            2,
+            476,
+            885
+          ],
+          "downtown_e_to_w_rectified/camera/front": [
+            4687,
+            4586291486,
+            4870394541
+          ],
+          "downtown_e_to_w_rectified/camera/ir": [
+            4663,
+            838158512,
+            837982019
+          ],
+          "downtown_e_to_w_rectified/label": [
+            3121,
+            801921,
+            2305934
+          ],
+          "downtown_e_to_w_rectified/lidar": [
+            4729,
+            3300357252,
+            8124271324
+          ],
+          "downtown_e_to_w_rectified/radar": [
+            4717,
+            56530442,
+            159339051
+          ]
+        },
+        "sample_names": [
+          "downtown_e_to_w_rectified/dataformat.txt",
+          "downtown_e_to_w_rectified/README.txt",
+          "downtown_e_to_w_rectified/camera/ir/00003603.png",
+          "downtown_e_to_w_rectified/camera/ir/00000120.png",
+          "downtown_e_to_w_rectified/camera/ir/00002996.png",
+          "downtown_e_to_w_rectified/camera/ir/00001245.png"
+        ],
+        "json_crc_verified": [
+          "downtown_e_to_w_rectified/label/00000800.json",
+          1664
+        ],
+        "radar_pcd_files": 4717,
+        "radar_headers": [
+          {
+            "file": "downtown_e_to_w_rectified/radar/00000006.pcd",
+            "fields": "x y z v",
+            "points": null
+          },
+          {
+            "file": "downtown_e_to_w_rectified/radar/00001635.pcd",
+            "fields": "x y z v",
+            "points": null
+          },
+          {
+            "file": "downtown_e_to_w_rectified/radar/00004714.pcd",
+            "fields": "x y z v",
+            "points": null
+          }
+        ]
+      },
+      "drive_night_rain_1.zip": {
+        "probe": {
+          "status": 206,
+          "host": "macdrive.mcmaster.ca",
+          "range": "bytes 0-3/3742185917",
+          "length": "4",
+          "type": "application/zip",
+          "prefix_hex": "504b0304"
+        },
+        "zip_bytes": 3742185917,
+        "members": 12253,
+        "uncompressed": 6121338133,
+        "directory_bytes_read": 1388381,
+        "folders": {
+          "downtown_sub0": [
+            2,
+            364,
+            732
+          ],
+          "downtown_sub0/Gps_Imu": [
+            1,
+            108,
+            274
+          ],
+          "downtown_sub0/Gps_Imu/data": [
+            2078,
+            168927,
+            274487
+          ],
+          "downtown_sub0/calib/camera": [
+            2,
+            476,
+            885
+          ],
+          "downtown_sub0/calib_org/camera": [
+            1,
+            168,
+            333
+          ],
+          "downtown_sub0/camera/front": [
+            2072,
+            1806651352,
+            1936600403
+          ],
+          "downtown_sub0/camera/ir": [
+            2068,
+            369525663,
+            369426508
+          ],
+          "downtown_sub0/label": [
+            1868,
+            781080,
+            2636861
+          ],
+          "downtown_sub0/lidar": [
+            2083,
+            1541296065,
+            3753362932
+          ],
+          "downtown_sub0/radar": [
+            2078,
+            20985222,
+            59034718
+          ]
+        },
+        "sample_names": [
+          "downtown_sub0/calib_org/camera/front.json",
+          "downtown_sub0/camera/front/00000000.png",
+          "downtown_sub0/camera/front/00000002.png",
+          "downtown_sub0/camera/front/00000003.png",
+          "downtown_sub0/camera/front/00000004.png",
+          "downtown_sub0/camera/front/00000008.png"
+        ],
+        "json_crc_verified": [
+          "downtown_sub0/calib_org/camera/front.json",
+          333
+        ],
+        "radar_pcd_files": 2078,
+        "radar_headers": [
+          {
+            "file": "downtown_sub0/radar/00000001.pcd",
+            "fields": "x y z v",
+            "points": null
+          },
+          {
+            "file": "downtown_sub0/radar/00000082.pcd",
+            "fields": "x y z v",
+            "points": null
+          },
+          {
+            "file": "downtown_sub0/radar/00002029.pcd",
+            "fields": "x y z v",
+            "points": null
+          }
+        ]
+      },
+      "drive_night_rain_2.zip": {
+        "probe": {
+          "status": 206,
+          "host": "macdrive.mcmaster.ca",
+          "range": "bytes 0-3/1226427405",
+          "length": "4",
+          "type": "application/zip",
+          "prefix_hex": "504b0304"
+        },
+        "zip_bytes": 1226427405,
+        "members": 4004,
+        "uncompressed": 2012636156,
+        "directory_bytes_read": 454284,
+        "folders": {
+          "downtown_sub1": [
+            2,
+            364,
+            732
+          ],
+          "downtown_sub1/Gps_Imu": [
+            1,
+            108,
+            274
+          ],
+          "downtown_sub1/Gps_Imu/data": [
+            671,
+            54778,
+            89487
+          ],
+          "downtown_sub1/calib/camera": [
+            2,
+            476,
+            885
+          ],
+          "downtown_sub1/camera/front": [
+            669,
+            597711906,
+            646594836
+          ],
+          "downtown_sub1/camera/ir": [
+            669,
+            120788452,
+            120754521
+          ],
+          "downtown_sub1/label": [
+            647,
+            242221,
+            789568
+          ],
+          "downtown_sub1/lidar": [
+            672,
+            498566447,
+            1221530400
+          ],
+          "downtown_sub1/radar": [
+            671,
+            8154323,
+            22875453
+          ]
+        },
+        "sample_names": [
+          "downtown_sub1/dataformat.txt",
+          "downtown_sub1/README.txt",
+          "downtown_sub1/calib/camera/ir.json",
+          "downtown_sub1/calib/camera/front.json",
+          "downtown_sub1/camera/front/00000000.png",
+          "downtown_sub1/camera/front/00000001.png"
+        ],
+        "json_crc_verified": [
+          "downtown_sub1/calib/camera/ir.json",
+          409
+        ],
+        "radar_pcd_files": 671,
+        "radar_headers": [
+          {
+            "file": "downtown_sub1/radar/00000000.pcd",
+            "fields": "x y z v",
+            "points": null
+          },
+          {
+            "file": "downtown_sub1/radar/00000335.pcd",
+            "fields": "x y z v",
+            "points": null
+          },
+          {
+            "file": "downtown_sub1/radar/00000670.pcd",
+            "fields": "x y z v",
+            "points": null
+          }
+        ]
+      }
+    },
+    "frdr_prefix_probes": {
+      "drive_dusk_clear_0.zip": {
+        "status": 206,
+        "host": "g-772fa5.cd4fe.0ec8.data.globus.org",
+        "range": "bytes 0-3/*",
+        "length": "4",
+        "type": "application/zip",
+        "prefix_hex": "504b0304"
+      },
+      "drive_night_rain_0.zip": {
+        "status": 206,
+        "host": "g-772fa5.cd4fe.0ec8.data.globus.org",
+        "range": "bytes 0-3/*",
+        "length": "4",
+        "type": "application/zip",
+        "prefix_hex": "504b0304"
+      },
+      "drive_night_rain_1.zip": {
+        "status": 206,
+        "host": "g-772fa5.cd4fe.0ec8.data.globus.org",
+        "range": "bytes 0-3/*",
+        "length": "4",
+        "type": "application/zip",
+        "prefix_hex": "504b0304"
+      },
+      "drive_night_rain_2.zip": {
+        "status": 206,
+        "host": "g-772fa5.cd4fe.0ec8.data.globus.org",
+        "range": "bytes 0-3/*",
+        "length": "4",
+        "type": "application/zip",
+        "prefix_hex": "504b0304"
+      },
+      "drive_night_rain_0_bag.zip": {
+        "status": 206,
+        "host": "g-772fa5.cd4fe.0ec8.data.globus.org",
+        "range": "bytes 0-3/*",
+        "length": "4",
+        "type": "application/zip",
+        "prefix_hex": "504b0304"
+      }
+    }
+  },
+  "private_output_attachment": {
+    "verified": false,
+    "method": "kagglehub.notebook_output_download",
+    "error": "BackendError",
+    "detail": "POST failed with: {\"errors\":[\"New Notebooks cannot be attached in non-interactive sessions. Version [1] requested, found no versions attached, for Notebook [izhannasir/dsert-cmht-intake-check-20261205].\"],\"error\":{\"code\":9},\"wasSuccessful\":false}",
+    "input_roots": []
+  }
+}
