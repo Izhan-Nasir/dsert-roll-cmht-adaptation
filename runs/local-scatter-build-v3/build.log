@@ -1,0 +1,167 @@
+/home/khanh/dsert-build/wheels/torch_scatter-2.0.9.tar.gz: OK
+Processing /home/khanh/dsert-build/wheels/torch_scatter-2.0.9.tar.gz
+  Preparing metadata (setup.py): started
+  Running command python setup.py egg_info
+  running egg_info
+  creating /tmp/pip-pip-egg-info-n2f5q1v_/torch_scatter.egg-info
+  writing /tmp/pip-pip-egg-info-n2f5q1v_/torch_scatter.egg-info/PKG-INFO
+  writing dependency_links to /tmp/pip-pip-egg-info-n2f5q1v_/torch_scatter.egg-info/dependency_links.txt
+  writing requirements to /tmp/pip-pip-egg-info-n2f5q1v_/torch_scatter.egg-info/requires.txt
+  writing top-level names to /tmp/pip-pip-egg-info-n2f5q1v_/torch_scatter.egg-info/top_level.txt
+  writing manifest file '/tmp/pip-pip-egg-info-n2f5q1v_/torch_scatter.egg-info/SOURCES.txt'
+  reading manifest file '/tmp/pip-pip-egg-info-n2f5q1v_/torch_scatter.egg-info/SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  /home/khanh/dsert-build/env/lib/python3.6/site-packages/setuptools/dist.py:720: UserWarning: Usage of dash-separated 'description-file' will not be supported in future versions. Please use the underscore name 'description_file' instead
+    % (opt, underscore_opt)
+  warning: no previously-included files matching '*' found under directory 'test'
+  adding license file 'LICENSE'
+  writing manifest file '/tmp/pip-pip-egg-info-n2f5q1v_/torch_scatter.egg-info/SOURCES.txt'
+  Preparing metadata (setup.py): finished with status 'done'
+Building wheels for collected packages: torch-scatter
+  Building wheel for torch-scatter (setup.py): started
+  Running command /home/khanh/dsert-build/env/bin/python -u -c 'import io, os, sys, setuptools, tokenize; sys.argv[0] = '"'"'/tmp/pip-req-build-rqn4q7uf/setup.py'"'"'; __file__='"'"'/tmp/pip-req-build-rqn4q7uf/setup.py'"'"';f = getattr(tokenize, '"'"'open'"'"', open)(__file__) if os.path.exists(__file__) else io.StringIO('"'"'from setuptools import setup; setup()'"'"');code = f.read().replace('"'"'\r\n'"'"', '"'"'\n'"'"');f.close();exec(compile(code, __file__, '"'"'exec'"'"'))' bdist_wheel -d /tmp/pip-wheel-oc403x1h
+  /home/khanh/dsert-build/env/lib/python3.6/site-packages/setuptools/dist.py:720: UserWarning: Usage of dash-separated 'description-file' will not be supported in future versions. Please use the underscore name 'description_file' instead
+    % (opt, underscore_opt)
+  running bdist_wheel
+  running build
+  running build_py
+  creating build
+  creating build/lib.linux-x86_64-3.6
+  creating build/lib.linux-x86_64-3.6/torch_scatter
+  copying torch_scatter/__init__.py -> build/lib.linux-x86_64-3.6/torch_scatter
+  copying torch_scatter/placeholder.py -> build/lib.linux-x86_64-3.6/torch_scatter
+  copying torch_scatter/segment_coo.py -> build/lib.linux-x86_64-3.6/torch_scatter
+  copying torch_scatter/scatter.py -> build/lib.linux-x86_64-3.6/torch_scatter
+  copying torch_scatter/utils.py -> build/lib.linux-x86_64-3.6/torch_scatter
+  copying torch_scatter/segment_csr.py -> build/lib.linux-x86_64-3.6/torch_scatter
+  creating build/lib.linux-x86_64-3.6/torch_scatter/composite
+  copying torch_scatter/composite/__init__.py -> build/lib.linux-x86_64-3.6/torch_scatter/composite
+  copying torch_scatter/composite/logsumexp.py -> build/lib.linux-x86_64-3.6/torch_scatter/composite
+  copying torch_scatter/composite/softmax.py -> build/lib.linux-x86_64-3.6/torch_scatter/composite
+  copying torch_scatter/composite/std.py -> build/lib.linux-x86_64-3.6/torch_scatter/composite
+  running build_ext
+  building 'torch_scatter._segment_csr_cuda' extension
+  creating build/temp.linux-x86_64-3.6
+  creating build/temp.linux-x86_64-3.6/csrc
+  creating build/temp.linux-x86_64-3.6/csrc/cpu
+  creating build/temp.linux-x86_64-3.6/csrc/cuda
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/segment_csr.cpp -o build/temp.linux-x86_64-3.6/csrc/segment_csr.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_csr_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cpu/segment_csr_cpu.cpp -o build/temp.linux-x86_64-3.6/csrc/cpu/segment_csr_cpu.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_csr_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/cuda-11.1/bin/nvcc -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cuda/segment_csr_cuda.cu -o build/temp.linux-x86_64-3.6/csrc/cuda/segment_csr_cuda.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options '-fPIC' --expt-relaxed-constexpr -O2 -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_csr_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_86,code=sm_86 -ccbin /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -std=c++14
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++ -pthread -shared -B /home/khanh/dsert-build/env/compiler_compat -L/home/khanh/dsert-build/env/lib -Wl,-rpath=/home/khanh/dsert-build/env/lib -Wl,--no-as-needed -Wl,--sysroot=/ -Wl,--sysroot=/home/khanh/dsert-build/env/x86_64-conda-linux-gnu/sysroot build/temp.linux-x86_64-3.6/csrc/segment_csr.o build/temp.linux-x86_64-3.6/csrc/cpu/segment_csr_cpu.o build/temp.linux-x86_64-3.6/csrc/cuda/segment_csr_cuda.o -L/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/lib -L/home/khanh/dsert-build/cuda-11.1/lib64 -lc10 -ltorch -ltorch_cpu -ltorch_python -lcudart -lc10_cuda -ltorch_cuda_cu -ltorch_cuda_cpp -o build/lib.linux-x86_64-3.6/torch_scatter/_segment_csr_cuda.so -s
+  building 'torch_scatter._segment_csr_cpu' extension
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/segment_csr.cpp -o build/temp.linux-x86_64-3.6/csrc/segment_csr.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_csr_cpu -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cpu/segment_csr_cpu.cpp -o build/temp.linux-x86_64-3.6/csrc/cpu/segment_csr_cpu.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_csr_cpu -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++ -pthread -shared -B /home/khanh/dsert-build/env/compiler_compat -L/home/khanh/dsert-build/env/lib -Wl,-rpath=/home/khanh/dsert-build/env/lib -Wl,--no-as-needed -Wl,--sysroot=/ -Wl,--sysroot=/home/khanh/dsert-build/env/x86_64-conda-linux-gnu/sysroot build/temp.linux-x86_64-3.6/csrc/segment_csr.o build/temp.linux-x86_64-3.6/csrc/cpu/segment_csr_cpu.o -L/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/lib -lc10 -ltorch -ltorch_cpu -ltorch_python -o build/lib.linux-x86_64-3.6/torch_scatter/_segment_csr_cpu.so -s
+  building 'torch_scatter._segment_coo_cuda' extension
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/segment_coo.cpp -o build/temp.linux-x86_64-3.6/csrc/segment_coo.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_coo_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cpu/segment_coo_cpu.cpp -o build/temp.linux-x86_64-3.6/csrc/cpu/segment_coo_cpu.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_coo_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/cuda-11.1/bin/nvcc -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cuda/segment_coo_cuda.cu -o build/temp.linux-x86_64-3.6/csrc/cuda/segment_coo_cuda.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options '-fPIC' --expt-relaxed-constexpr -O2 -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_coo_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_86,code=sm_86 -ccbin /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -std=c++14
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++ -pthread -shared -B /home/khanh/dsert-build/env/compiler_compat -L/home/khanh/dsert-build/env/lib -Wl,-rpath=/home/khanh/dsert-build/env/lib -Wl,--no-as-needed -Wl,--sysroot=/ -Wl,--sysroot=/home/khanh/dsert-build/env/x86_64-conda-linux-gnu/sysroot build/temp.linux-x86_64-3.6/csrc/segment_coo.o build/temp.linux-x86_64-3.6/csrc/cpu/segment_coo_cpu.o build/temp.linux-x86_64-3.6/csrc/cuda/segment_coo_cuda.o -L/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/lib -L/home/khanh/dsert-build/cuda-11.1/lib64 -lc10 -ltorch -ltorch_cpu -ltorch_python -lcudart -lc10_cuda -ltorch_cuda_cu -ltorch_cuda_cpp -o build/lib.linux-x86_64-3.6/torch_scatter/_segment_coo_cuda.so -s
+  building 'torch_scatter._segment_coo_cpu' extension
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/segment_coo.cpp -o build/temp.linux-x86_64-3.6/csrc/segment_coo.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_coo_cpu -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cpu/segment_coo_cpu.cpp -o build/temp.linux-x86_64-3.6/csrc/cpu/segment_coo_cpu.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_segment_coo_cpu -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++ -pthread -shared -B /home/khanh/dsert-build/env/compiler_compat -L/home/khanh/dsert-build/env/lib -Wl,-rpath=/home/khanh/dsert-build/env/lib -Wl,--no-as-needed -Wl,--sysroot=/ -Wl,--sysroot=/home/khanh/dsert-build/env/x86_64-conda-linux-gnu/sysroot build/temp.linux-x86_64-3.6/csrc/segment_coo.o build/temp.linux-x86_64-3.6/csrc/cpu/segment_coo_cpu.o -L/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/lib -lc10 -ltorch -ltorch_cpu -ltorch_python -o build/lib.linux-x86_64-3.6/torch_scatter/_segment_coo_cpu.so -s
+  building 'torch_scatter._version_cuda' extension
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/version.cpp -o build/temp.linux-x86_64-3.6/csrc/version.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_version_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++ -pthread -shared -B /home/khanh/dsert-build/env/compiler_compat -L/home/khanh/dsert-build/env/lib -Wl,-rpath=/home/khanh/dsert-build/env/lib -Wl,--no-as-needed -Wl,--sysroot=/ -Wl,--sysroot=/home/khanh/dsert-build/env/x86_64-conda-linux-gnu/sysroot build/temp.linux-x86_64-3.6/csrc/version.o -L/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/lib -L/home/khanh/dsert-build/cuda-11.1/lib64 -lc10 -ltorch -ltorch_cpu -ltorch_python -lcudart -lc10_cuda -ltorch_cuda_cu -ltorch_cuda_cpp -o build/lib.linux-x86_64-3.6/torch_scatter/_version_cuda.so -s
+  building 'torch_scatter._version_cpu' extension
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/version.cpp -o build/temp.linux-x86_64-3.6/csrc/version.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_version_cpu -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++ -pthread -shared -B /home/khanh/dsert-build/env/compiler_compat -L/home/khanh/dsert-build/env/lib -Wl,-rpath=/home/khanh/dsert-build/env/lib -Wl,--no-as-needed -Wl,--sysroot=/ -Wl,--sysroot=/home/khanh/dsert-build/env/x86_64-conda-linux-gnu/sysroot build/temp.linux-x86_64-3.6/csrc/version.o -L/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/lib -lc10 -ltorch -ltorch_cpu -ltorch_python -o build/lib.linux-x86_64-3.6/torch_scatter/_version_cpu.so -s
+  building 'torch_scatter._scatter_cuda' extension
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/scatter.cpp -o build/temp.linux-x86_64-3.6/csrc/scatter.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_scatter_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cpu/scatter_cpu.cpp -o build/temp.linux-x86_64-3.6/csrc/cpu/scatter_cpu.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_scatter_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/cuda-11.1/bin/nvcc -DWITH_CUDA -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cuda/scatter_cuda.cu -o build/temp.linux-x86_64-3.6/csrc/cuda/scatter_cuda.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options '-fPIC' --expt-relaxed-constexpr -O2 -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_scatter_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_86,code=sm_86 -ccbin /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -std=c++14
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++ -pthread -shared -B /home/khanh/dsert-build/env/compiler_compat -L/home/khanh/dsert-build/env/lib -Wl,-rpath=/home/khanh/dsert-build/env/lib -Wl,--no-as-needed -Wl,--sysroot=/ -Wl,--sysroot=/home/khanh/dsert-build/env/x86_64-conda-linux-gnu/sysroot build/temp.linux-x86_64-3.6/csrc/scatter.o build/temp.linux-x86_64-3.6/csrc/cpu/scatter_cpu.o build/temp.linux-x86_64-3.6/csrc/cuda/scatter_cuda.o -L/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/lib -L/home/khanh/dsert-build/cuda-11.1/lib64 -lc10 -ltorch -ltorch_cpu -ltorch_python -lcudart -lc10_cuda -ltorch_cuda_cu -ltorch_cuda_cpp -o build/lib.linux-x86_64-3.6/torch_scatter/_scatter_cuda.so -s
+  building 'torch_scatter._scatter_cpu' extension
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/scatter.cpp -o build/temp.linux-x86_64-3.6/csrc/scatter.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_scatter_cpu -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -Icsrc -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/env/include/python3.6m -c csrc/cpu/scatter_cpu.cpp -o build/temp.linux-x86_64-3.6/csrc/cpu/scatter_cpu.o -O2 -DAT_PARALLEL_OPENMP -fopenmp -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE="_gcc" -DPYBIND11_STDLIB="_libstdcpp" -DPYBIND11_BUILD_ABI="_cxxabi1011" -DTORCH_EXTENSION_NAME=_scatter_cpu -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+  cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++ -pthread -shared -B /home/khanh/dsert-build/env/compiler_compat -L/home/khanh/dsert-build/env/lib -Wl,-rpath=/home/khanh/dsert-build/env/lib -Wl,--no-as-needed -Wl,--sysroot=/ -Wl,--sysroot=/home/khanh/dsert-build/env/x86_64-conda-linux-gnu/sysroot build/temp.linux-x86_64-3.6/csrc/scatter.o build/temp.linux-x86_64-3.6/csrc/cpu/scatter_cpu.o -L/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/lib -lc10 -ltorch -ltorch_cpu -ltorch_python -o build/lib.linux-x86_64-3.6/torch_scatter/_scatter_cpu.so -s
+  installing to build/bdist.linux-x86_64/wheel
+  running install
+  running install_lib
+  creating build/bdist.linux-x86_64
+  creating build/bdist.linux-x86_64/wheel
+  creating build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/__init__.py -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/placeholder.py -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/_version_cuda.so -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/_segment_coo_cpu.so -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/_segment_csr_cuda.so -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/_scatter_cpu.so -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/segment_coo.py -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/scatter.py -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/_scatter_cuda.so -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/utils.py -> build/bdist.linux-x86_64/wheel/torch_scatter
+  creating build/bdist.linux-x86_64/wheel/torch_scatter/composite
+  copying build/lib.linux-x86_64-3.6/torch_scatter/composite/__init__.py -> build/bdist.linux-x86_64/wheel/torch_scatter/composite
+  copying build/lib.linux-x86_64-3.6/torch_scatter/composite/logsumexp.py -> build/bdist.linux-x86_64/wheel/torch_scatter/composite
+  copying build/lib.linux-x86_64-3.6/torch_scatter/composite/softmax.py -> build/bdist.linux-x86_64/wheel/torch_scatter/composite
+  copying build/lib.linux-x86_64-3.6/torch_scatter/composite/std.py -> build/bdist.linux-x86_64/wheel/torch_scatter/composite
+  copying build/lib.linux-x86_64-3.6/torch_scatter/_segment_csr_cpu.so -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/_version_cpu.so -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/_segment_coo_cuda.so -> build/bdist.linux-x86_64/wheel/torch_scatter
+  copying build/lib.linux-x86_64-3.6/torch_scatter/segment_csr.py -> build/bdist.linux-x86_64/wheel/torch_scatter
+  running install_egg_info
+  running egg_info
+  writing torch_scatter.egg-info/PKG-INFO
+  writing dependency_links to torch_scatter.egg-info/dependency_links.txt
+  writing requirements to torch_scatter.egg-info/requires.txt
+  writing top-level names to torch_scatter.egg-info/top_level.txt
+  reading manifest file 'torch_scatter.egg-info/SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  warning: no previously-included files matching '*' found under directory 'test'
+  adding license file 'LICENSE'
+  writing manifest file 'torch_scatter.egg-info/SOURCES.txt'
+  Copying torch_scatter.egg-info to build/bdist.linux-x86_64/wheel/torch_scatter-2.0.9-py3.6.egg-info
+  running install_scripts
+  adding license file "LICENSE" (matched pattern "LICEN[CS]E*")
+  creating build/bdist.linux-x86_64/wheel/torch_scatter-2.0.9.dist-info/WHEEL
+  creating '/tmp/pip-wheel-oc403x1h/torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+  adding 'torch_scatter/__init__.py'
+  adding 'torch_scatter/_scatter_cpu.so'
+  adding 'torch_scatter/_scatter_cuda.so'
+  adding 'torch_scatter/_segment_coo_cpu.so'
+  adding 'torch_scatter/_segment_coo_cuda.so'
+  adding 'torch_scatter/_segment_csr_cpu.so'
+  adding 'torch_scatter/_segment_csr_cuda.so'
+  adding 'torch_scatter/_version_cpu.so'
+  adding 'torch_scatter/_version_cuda.so'
+  adding 'torch_scatter/placeholder.py'
+  adding 'torch_scatter/scatter.py'
+  adding 'torch_scatter/segment_coo.py'
+  adding 'torch_scatter/segment_csr.py'
+  adding 'torch_scatter/utils.py'
+  adding 'torch_scatter/composite/__init__.py'
+  adding 'torch_scatter/composite/logsumexp.py'
+  adding 'torch_scatter/composite/softmax.py'
+  adding 'torch_scatter/composite/std.py'
+  adding 'torch_scatter-2.0.9.dist-info/LICENSE'
+  adding 'torch_scatter-2.0.9.dist-info/METADATA'
+  adding 'torch_scatter-2.0.9.dist-info/WHEEL'
+  adding 'torch_scatter-2.0.9.dist-info/top_level.txt'
+  adding 'torch_scatter-2.0.9.dist-info/RECORD'
+  removing build/bdist.linux-x86_64/wheel
+  Building wheel for torch-scatter (setup.py): finished with status 'done'
+  Created wheel for torch-scatter: filename=torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whl size=1776588 sha256=b5839db81c47280bbfc316f3356e54317063589bab708ffe407b0d661b576621
+  Stored in directory: /tmp/pip-ephem-wheel-cache-nn7exj6m/wheels/c6/bd/35/b1bee54a26ba334a03cb27cd8c3e09a7cefc9ddd1ca0a7b332
+Successfully built torch-scatter
+
+real	5m10.607s
+user	4m48.336s
+sys	0m23.376s
+SCATTER BUILD V3 EXIT CODE: 0

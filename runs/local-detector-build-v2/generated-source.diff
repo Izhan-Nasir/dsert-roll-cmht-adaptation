@@ -1,0 +1,14 @@
+diff --git a/detection/al3d_det/version.py b/detection/al3d_det/version.py
+index 0c4f977..aa247b5 100644
+--- a/detection/al3d_det/version.py
++++ b/detection/al3d_det/version.py
+@@ -1 +1 @@
+-__version__ = "0.1.0+0000000"
++__version__ = "0.1.0+158d3e1"
+diff --git a/utils/al3d_utils/version.py b/utils/al3d_utils/version.py
+index 0c4f977..aa247b5 100644
+--- a/utils/al3d_utils/version.py
++++ b/utils/al3d_utils/version.py
+@@ -1 +1 @@
+-__version__ = "0.1.0+0000000"
++__version__ = "0.1.0+158d3e1"

@@ -1,0 +1,4 @@
+2026-12-06 03:04:29,292   INFO  Loading DSERT dataset
+2026-12-06 03:04:29,296   INFO  Total skipped info 0
+2026-12-06 03:04:29,296   INFO  Total samples for DSERT dataset: 100
+{"upstream": "158d3e1dce94ce804405ffbc2291351231431541", "detector": "/home/khanh/dsert-build/detector-v2-source", "config": "cfgs/det_model_cfgs/dsert/ours.yaml", "config_sha256": "a675dcbb542bc6ffb368a2eda2ef19e8e1c074a1f4911e41d35a9c3e5f1e1c84", "base_config_sha256": "440384b44bd34c2f1dc9d463a35986ec779186aca0ba01c0e5582b5de11acf0f", "annotation_count": 100, "selected_annotation_index": 67, "original_frame": 67, "sequence": "Clear/2025_04_15_08_25_27", "batch_size": 1, "input_shapes": {"points": [43742, 5], "points_radar": [882, 5]}, "camera_shapes": {"camera_0": [1, 3, 320, 480], "camera_1": [1, 3, 384, 480], "camera_2": [1, 5, 352, 576]}}

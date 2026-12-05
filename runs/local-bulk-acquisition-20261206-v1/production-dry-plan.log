@@ -1,0 +1,4 @@
+{'mode': 'S5', 'frames': 352, 'shards': [1, 2], 'prefetch': 2}
+{'mode': 'SE', 'frames': 352, 'shards': [1, 2], 'prefetch': 2}
+{'mode': 'SER', 'frames': 352, 'shards': [1, 2], 'prefetch': 2}
+{'mode': 'CMHT', 'frames': 8996, 'shards': [3, 4, 5, 6, 7, 8, 9, 10, 11], 'prefetch': 2}

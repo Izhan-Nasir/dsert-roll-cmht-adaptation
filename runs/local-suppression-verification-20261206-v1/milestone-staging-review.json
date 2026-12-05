@@ -1,0 +1,15 @@
+{
+  "credentials": [],
+  "signed_urls": [],
+  "binary_or_private_extension": [],
+  "over_2mib": [],
+  "missing": [
+    "runs/local-default-overlay-parity-20261206-v1/staging.tmp"
+  ],
+  "files": 139,
+  "total_bytes": 1849974,
+  "largest": [
+    "runs/local-detector-build-v2/build-resume.log",
+    552796
+  ]
+}

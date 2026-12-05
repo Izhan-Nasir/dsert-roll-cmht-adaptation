@@ -10,7 +10,6 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import parse_qs, quote, urljoin, urlsplit
 
 import requests
-from bs4 import BeautifulSoup
 from kaggle_intake_probe import DOI, DRIVES, MAC, SHARE, WORK, attempt, metadata, range_probe
 
 
@@ -110,6 +109,8 @@ def macdrive_archives():
 
 
 def frdr_page():
+    from bs4 import BeautifulSoup
+
     body, base, _ = metadata(DOI)
     soup = BeautifulSoup(body, "html.parser")
     public_refs = []

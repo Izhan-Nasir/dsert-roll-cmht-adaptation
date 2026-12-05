@@ -1,0 +1,9 @@
+/home/khanh/dsert-build/env/lib/python3.6/site-packages/MultiScaleDeformableAttention.egg-link
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops
+./home/khanh/dsert-build/env/lib/python3.6/site-packages/mmdet.egg-link
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/image_modules/swin_model
+./home/khanh/dsert-build/env/lib/python3.6/site-packages/al3d-det.egg-link
+/home/khanh/dsert-build/detector-v2-source/detection
+./home/khanh/dsert-build/env/lib/python3.6/site-packages/al3d-utils.egg-link
+/home/khanh/dsert-build/detector-v2-source/utils
+.

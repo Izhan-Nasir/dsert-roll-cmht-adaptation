@@ -1,0 +1,20 @@
+{
+  "gpu.csv": {
+    "samples": 290,
+    "compute_pct_peak": 63,
+    "compute_pct_mean": 32.682758620689654,
+    "memory_util_pct_peak": 28,
+    "memory_util_pct_mean": 12.613793103448275,
+    "device_vram_total_mib": 10240,
+    "device_vram_used_peak_mib": 5232
+  },
+  "gpu-fixture-fix.csv": {
+    "samples": 308,
+    "compute_pct_peak": 98,
+    "compute_pct_mean": 32.04220779220779,
+    "memory_util_pct_peak": 87,
+    "memory_util_pct_mean": 15.383116883116884,
+    "device_vram_total_mib": 10240,
+    "device_vram_used_peak_mib": 5241
+  }
+}

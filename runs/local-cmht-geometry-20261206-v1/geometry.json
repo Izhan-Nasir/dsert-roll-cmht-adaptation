@@ -1,0 +1,1071 @@
+{
+  "drives": {
+    "dusk_clear_0": {
+      "samples": [
+        {
+          "frame": 90,
+          "lidar": {
+            "count": 54973,
+            "finite": 54973,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              12.0,
+              252.0
+            ]
+          },
+          "radar": {
+            "count": 982,
+            "finite": 982,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -2.9145,
+              -2.3846,
+              -0.7949
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 12948,
+              "boxes_drawn": 3,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 6314,
+              "boxes_drawn": 2,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 3,
+          "region_vehicle": 3,
+          "classes": [
+            "Car",
+            "Car",
+            "Truck"
+          ],
+          "floor": {
+            "bins": 68,
+            "z_at_10m": -1.3498751826330027,
+            "longitudinal_slope_degrees": 2.4209053037256445,
+            "fit_residual_median_m": 0.02122123298545675
+          },
+          "radar_near_lidar_median_m": 0.5672277539069692,
+          "raw_timestamp_ticks": {
+            "lidar": 923340109,
+            "radar": 923340110,
+            "rgb": 923340111,
+            "ir": 923340111
+          }
+        },
+        {
+          "frame": 3064,
+          "lidar": {
+            "count": 53043,
+            "finite": 53043,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              9.0,
+              230.0
+            ]
+          },
+          "radar": {
+            "count": 1254,
+            "finite": 1254,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -28.1298,
+              -26.3634,
+              6.4032
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 11349,
+              "boxes_drawn": 1,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 5337,
+              "boxes_drawn": 1,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 1,
+          "region_vehicle": 1,
+          "classes": [
+            "Car"
+          ],
+          "floor": {
+            "bins": 61,
+            "z_at_10m": -1.354148535746764,
+            "longitudinal_slope_degrees": 2.257338908381348,
+            "fit_residual_median_m": 0.013906454640252308
+          },
+          "radar_near_lidar_median_m": 1.0429388931647967,
+          "raw_timestamp_ticks": {
+            "lidar": 923662010,
+            "radar": 923661963,
+            "rgb": 923662012,
+            "ir": 923662011
+          }
+        },
+        {
+          "frame": 4928,
+          "lidar": {
+            "count": 57370,
+            "finite": 57370,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              27.0,
+              120.0
+            ]
+          },
+          "radar": {
+            "count": 46,
+            "finite": 46,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 14438,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 7156,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 1,
+          "region_vehicle": 0,
+          "classes": [
+            "Car"
+          ],
+          "floor": {
+            "bins": 24,
+            "z_at_10m": -1.091699326886658,
+            "longitudinal_slope_degrees": 4.208077606960966,
+            "fit_residual_median_m": 0.05263041609773733
+          },
+          "radar_near_lidar_median_m": 4.3173331195463645,
+          "raw_timestamp_ticks": {
+            "lidar": 923861166,
+            "radar": 923861151,
+            "rgb": 923861169,
+            "ir": 923861169
+          }
+        }
+      ],
+      "timestamps": {
+        "lidar": {
+          "available": true,
+          "count": 4929,
+          "strictly_monotone": true,
+          "step_min_median_max": [
+            51.0,
+            100.0,
+            927.0
+          ],
+          "gaps_over_twice_median": 126,
+          "first_tick": 923330913,
+          "last_tick": 923861166,
+          "minus_lidar_min_median_max": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "radar": {
+          "available": true,
+          "count": 4929,
+          "strictly_monotone": true,
+          "step_min_median_max": [
+            48.0,
+            100.0,
+            950.0
+          ],
+          "gaps_over_twice_median": 106,
+          "first_tick": 923330902,
+          "last_tick": 923861151,
+          "minus_lidar_min_median_max": [
+            -48.0,
+            -6.0,
+            49.0
+          ]
+        },
+        "rgb": {
+          "available": true,
+          "count": 4929,
+          "strictly_monotone": true,
+          "step_min_median_max": [
+            51.0,
+            100.0,
+            926.0
+          ],
+          "gaps_over_twice_median": 127,
+          "first_tick": 923330915,
+          "last_tick": 923861169,
+          "minus_lidar_min_median_max": [
+            -48.0,
+            2.0,
+            5.0
+          ]
+        },
+        "ir": {
+          "available": true,
+          "count": 4929,
+          "strictly_monotone": true,
+          "step_min_median_max": [
+            33.0,
+            100.0,
+            918.0
+          ],
+          "gaps_over_twice_median": 124,
+          "first_tick": 923330915,
+          "last_tick": 923861169,
+          "minus_lidar_min_median_max": [
+            -36.0,
+            2.0,
+            27.0
+          ]
+        }
+      },
+      "boxes": 5,
+      "tilted": 0,
+      "roll_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pitch_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_corner_max_m": 0.0,
+      "yaw_corner_mean_m": 0.0,
+      "projection": {
+        "front": {
+          "corners": 32,
+          "max_px": 2.3437142008433856e-13,
+          "author_reference_max_px": 5.684341886080802e-14,
+          "optical_axis_pitch_deg": -8.684366751185472
+        },
+        "ir": {
+          "corners": 32,
+          "max_px": 4.331397648834403e-13,
+          "author_reference_max_px": 0.0,
+          "optical_axis_pitch_deg": -8.206560070080247
+        }
+      }
+    },
+    "night_rain_0": {
+      "samples": [
+        {
+          "frame": 0,
+          "lidar": {
+            "count": 54950,
+            "finite": 54950,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              11.0,
+              255.0
+            ]
+          },
+          "radar": {
+            "count": 823,
+            "finite": 823,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -5.255,
+              -4.416,
+              -1.7222
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 12287,
+              "boxes_drawn": 2,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 5931,
+              "boxes_drawn": 2,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 4,
+          "region_vehicle": 2,
+          "classes": [
+            "Car",
+            "Car",
+            "Car",
+            "Van"
+          ],
+          "floor": {
+            "bins": 62,
+            "z_at_10m": -1.3275055180807358,
+            "longitudinal_slope_degrees": 2.2718255400423524,
+            "fit_residual_median_m": 0.02830071454837435
+          },
+          "radar_near_lidar_median_m": 0.5508990200012033,
+          "raw_timestamp_ticks": {}
+        },
+        {
+          "frame": 1878,
+          "lidar": {
+            "count": 51634,
+            "finite": 51634,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              5.0,
+              252.0
+            ]
+          },
+          "radar": {
+            "count": 1043,
+            "finite": 1043,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -6.4032,
+              -5.5641,
+              -1.369
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 11513,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 5338,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 4,
+          "region_vehicle": 0,
+          "classes": [
+            "Car",
+            "Car",
+            "Car",
+            "Van"
+          ],
+          "floor": {
+            "bins": 62,
+            "z_at_10m": -1.319482733479096,
+            "longitudinal_slope_degrees": 2.4300823851577116,
+            "fit_residual_median_m": 0.010262476548095867
+          },
+          "radar_near_lidar_median_m": 1.1672375673109974,
+          "raw_timestamp_ticks": {}
+        },
+        {
+          "frame": 4576,
+          "lidar": {
+            "count": 50988,
+            "finite": 50988,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              5.0,
+              255.0
+            ]
+          },
+          "radar": {
+            "count": 1183,
+            "finite": 1183,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -16.6482,
+              -15.2351,
+              16.295
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 10913,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 5105,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 1,
+          "region_vehicle": 0,
+          "classes": [
+            "Car"
+          ],
+          "floor": {
+            "bins": 60,
+            "z_at_10m": -1.290349334220461,
+            "longitudinal_slope_degrees": 2.551537193972157,
+            "fit_residual_median_m": 0.003800349300457584
+          },
+          "radar_near_lidar_median_m": 0.7488288472703226,
+          "raw_timestamp_ticks": {}
+        }
+      ],
+      "timestamps": {
+        "lidar": {
+          "available": false
+        },
+        "radar": {
+          "available": false
+        },
+        "rgb": {
+          "available": false
+        },
+        "ir": {
+          "available": false
+        }
+      },
+      "boxes": 9,
+      "tilted": 0,
+      "roll_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pitch_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_corner_max_m": 0.0,
+      "yaw_corner_mean_m": 0.0,
+      "projection": {
+        "front": {
+          "corners": 32,
+          "max_px": 6.40599102359969e-12,
+          "author_reference_max_px": 1.850687635408088e-12,
+          "optical_axis_pitch_deg": -8.684366751185472
+        },
+        "ir": {
+          "corners": 32,
+          "max_px": 1.5465171169484845e-11,
+          "author_reference_max_px": 1.8225386545374702e-12,
+          "optical_axis_pitch_deg": -8.206560070080247
+        }
+      }
+    },
+    "night_rain_1": {
+      "samples": [
+        {
+          "frame": 0,
+          "lidar": {
+            "count": 57561,
+            "finite": 57561,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              12.0,
+              254.0
+            ]
+          },
+          "radar": {
+            "count": 405,
+            "finite": 405,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 12184,
+              "boxes_drawn": 2,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 6015,
+              "boxes_drawn": 1,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 3,
+          "region_vehicle": 1,
+          "classes": [
+            "Car",
+            "Car",
+            "Car"
+          ],
+          "floor": {
+            "bins": 62,
+            "z_at_10m": -1.244337393040134,
+            "longitudinal_slope_degrees": 2.6860037361203366,
+            "fit_residual_median_m": 0.0484962008461467
+          },
+          "radar_near_lidar_median_m": 0.733896144836617,
+          "raw_timestamp_ticks": {}
+        },
+        {
+          "frame": 952,
+          "lidar": {
+            "count": 57719,
+            "finite": 57719,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              11.0,
+              255.0
+            ]
+          },
+          "radar": {
+            "count": 1209,
+            "finite": 1209,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -5.6966,
+              -5.1667,
+              -3.5769
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 13158,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 6291,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 1,
+          "region_vehicle": 0,
+          "classes": [
+            "Car"
+          ],
+          "floor": {
+            "bins": 61,
+            "z_at_10m": -1.3645263845197193,
+            "longitudinal_slope_degrees": 2.1539001982087025,
+            "fit_residual_median_m": 0.013968563986639149
+          },
+          "radar_near_lidar_median_m": 0.6496432202031849,
+          "raw_timestamp_ticks": {}
+        },
+        {
+          "frame": 2047,
+          "lidar": {
+            "count": 56339,
+            "finite": 56339,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              7.0,
+              252.0
+            ]
+          },
+          "radar": {
+            "count": 817,
+            "finite": 817,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -2.5171,
+              -2.3405,
+              -0.7949
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 12175,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 5717,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 0,
+          "region_vehicle": 0,
+          "classes": [],
+          "floor": {
+            "bins": 56,
+            "z_at_10m": -1.273910383429853,
+            "longitudinal_slope_degrees": 2.819654001417715,
+            "fit_residual_median_m": 0.014160903167257155
+          },
+          "radar_near_lidar_median_m": 1.2116309143113368,
+          "raw_timestamp_ticks": {}
+        }
+      ],
+      "timestamps": {
+        "lidar": {
+          "available": false
+        },
+        "radar": {
+          "available": false
+        },
+        "rgb": {
+          "available": false
+        },
+        "ir": {
+          "available": false
+        }
+      },
+      "boxes": 4,
+      "tilted": 2,
+      "roll_min_median_max": [
+        0.0,
+        0.0015,
+        0.0073
+      ],
+      "pitch_min_median_max": [
+        -0.1047,
+        -0.0089,
+        0.0
+      ],
+      "yaw_corner_max_m": 0.27370857312368946,
+      "yaw_corner_mean_m": 0.08014065096614342,
+      "projection": {
+        "front": {
+          "corners": 23,
+          "max_px": 5.189900644160537e-12,
+          "author_reference_max_px": 1.8749713606747085e-12,
+          "optical_axis_pitch_deg": -8.684366751185472
+        },
+        "ir": {
+          "corners": 24,
+          "max_px": 2.4170153239389606e-12,
+          "author_reference_max_px": 1.8225386545374702e-12,
+          "optical_axis_pitch_deg": -8.206560070080247
+        }
+      }
+    },
+    "night_rain_2": {
+      "samples": [
+        {
+          "frame": 0,
+          "lidar": {
+            "count": 52717,
+            "finite": 52717,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              6.0,
+              255.0
+            ]
+          },
+          "radar": {
+            "count": 1101,
+            "finite": 1101,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -4.9901,
+              -4.5926,
+              -2.9587
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 12014,
+              "boxes_drawn": 3,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 5993,
+              "boxes_drawn": 1,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 5,
+          "region_vehicle": 1,
+          "classes": [
+            "Car",
+            "Car",
+            "Car",
+            "Car",
+            "Truck"
+          ],
+          "floor": {
+            "bins": 63,
+            "z_at_10m": -1.3515811043155261,
+            "longitudinal_slope_degrees": 2.3520987183375137,
+            "fit_residual_median_m": 0.017955991574369445
+          },
+          "radar_near_lidar_median_m": 0.6295820367451959,
+          "raw_timestamp_ticks": {}
+        },
+        {
+          "frame": 326,
+          "lidar": {
+            "count": 58910,
+            "finite": 58910,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              8.0,
+              255.0
+            ]
+          },
+          "radar": {
+            "count": 1249,
+            "finite": 1249,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -6.5798,
+              -5.8291,
+              -4.1069
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 13295,
+              "boxes_drawn": 1,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 6467,
+              "boxes_drawn": 1,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 1,
+          "region_vehicle": 1,
+          "classes": [
+            "Car"
+          ],
+          "floor": {
+            "bins": 61,
+            "z_at_10m": -1.383613012431116,
+            "longitudinal_slope_degrees": 2.048721120512518,
+            "fit_residual_median_m": 0.01378690505137481
+          },
+          "radar_near_lidar_median_m": 0.8067328045390177,
+          "raw_timestamp_ticks": {}
+        },
+        {
+          "frame": 668,
+          "lidar": {
+            "count": 55334,
+            "finite": 55334,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "intensity"
+            ],
+            "attribute_min_median_max": [
+              0.0,
+              6.0,
+              243.0
+            ]
+          },
+          "radar": {
+            "count": 293,
+            "finite": 293,
+            "fields": [
+              "x",
+              "y",
+              "z",
+              "vr"
+            ],
+            "attribute_min_median_max": [
+              -0.0883,
+              -0.0883,
+              -0.0883
+            ]
+          },
+          "images": {
+            "rgb": {
+              "width": 1280,
+              "height": 720,
+              "lidar_in_view": 12174,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "original_png_bytes"
+            },
+            "ir": {
+              "width": 640,
+              "height": 512,
+              "lidar_in_view": 5477,
+              "boxes_drawn": 0,
+              "dtype": "uint8",
+              "conversion": "grayscale_repeated_losslessly"
+            }
+          },
+          "boxes": 2,
+          "region_vehicle": 0,
+          "classes": [
+            "Truck",
+            "Van"
+          ],
+          "floor": {
+            "bins": 61,
+            "z_at_10m": -1.360159901623001,
+            "longitudinal_slope_degrees": 1.9031919665517598,
+            "fit_residual_median_m": 0.013248742486009046
+          },
+          "radar_near_lidar_median_m": 0.6573529924665689,
+          "raw_timestamp_ticks": {}
+        }
+      ],
+      "timestamps": {
+        "lidar": {
+          "available": false
+        },
+        "radar": {
+          "available": false
+        },
+        "rgb": {
+          "available": false
+        },
+        "ir": {
+          "available": false
+        }
+      },
+      "boxes": 8,
+      "tilted": 0,
+      "roll_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pitch_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_corner_max_m": 0.0,
+      "yaw_corner_mean_m": 0.0,
+      "projection": {
+        "front": {
+          "corners": 32,
+          "max_px": 7.626344918775623e-13,
+          "author_reference_max_px": 1.3101760682293512e-13,
+          "optical_axis_pitch_deg": -8.684366751185472
+        },
+        "ir": {
+          "corners": 32,
+          "max_px": 3.2155493553843714e-12,
+          "author_reference_max_px": 8.987733679556355e-14,
+          "optical_axis_pitch_deg": -8.206560070080247
+        }
+      }
+    }
+  },
+  "synthetic": {
+    "round_trip_tolerance": 1e-10,
+    "depth_mask": [
+      true,
+      false,
+      false
+    ],
+    "native_pixel": [
+      720.0,
+      440.0
+    ],
+    "resized_pixel": [
+      180.0,
+      220.0
+    ]
+  },
+  "source_ground_proxy": {
+    "bins": 78,
+    "z_at_10m": -1.6348446494548163,
+    "longitudinal_slope_degrees": -0.09886275554189256,
+    "fit_residual_median_m": 0.003775874635163712
+  },
+  "source_optical_axis_pitch_deg": {
+    "RGB_L": -3.3706608315093898,
+    "Thermal_L": -3.098120760923815
+  },
+  "author_projection_sha256": "b54e405828edfe1889cdab578a437a223ab8c4ecbae4968cd2b35757c39c4bbf"
+}

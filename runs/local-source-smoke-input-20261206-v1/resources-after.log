@@ -1,0 +1,7 @@
+2026-12-06T03:06:05+05:00
+1427579230	/home/khanh/dsert-build/private-source-smoke-20261206-v1
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+/dev/sdd       1081101176832 289944117248 736164704256  29% /
+D:\             629145595904 338527088640 290618507264  54% /mnt/d
+name, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 3080, 10240 MiB, 7584 MiB

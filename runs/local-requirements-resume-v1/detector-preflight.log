@@ -1,0 +1,26 @@
+__version__ = "0.1.0+0000000"
+__version__ = "0.1.0+0000000"
+/home/khanh/dsert-build/env/lib/python3.6/site-packages/pybind11/share/cmake
+/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/share/cmake
+ 0x0000000000000001 (NEEDED)             Shared library: [libtensorflow_framework.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+Torch C++11 ABI: False
+HTTP/1.1 200 OK
+Content-Length: 58003846
+ETag: "5D74088BE19FF9AEB70EB2F9554BF679"
+Last-Modified: Wed, 01 Dec 2021 21:04:57 GMT
+mount: /tmp: wrong fs type, bad option, bad superblock on /tmp, missing codepage or helper program, or other error.
+       dmesg(1) may have more information after failed mount system call.
+Filesystem        1B-blocks         Used    Available Use% Mounted on
+C:\            393038786560 275188359168 117850427392  71% /mnt/c
+cmake not present on PATH
+PRIVATE_EXT4_BIND_PASS
+HOST_MOUNT_UNCHANGED
+develop no_deps option: 1
+Requirement metadata for spconv is absent; installed distribution: spconv-cu111 2.1.25

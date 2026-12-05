@@ -1,0 +1,10 @@
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+/dev/sdd       1081101176832 290060414976 736048406528  29% /
+D:\             629145595904 338594197504 290551398400  54% /mnt/d
+Verified response-body plan: 8623327 prior + 3691619 future = 12314946 cumulative bytes
++ /home/khanh/dsert-build/env/bin/python -u scripts/cmht_label_extract.py /home/khanh/dsert-build/private-cmht-index-20261206-v1/recommended-label-plan.json /home/khanh/dsert-build/private-cmht-index-20261206-v1 /home/khanh/dsert-build/private-cmht-label-audit-v1 --approved-body-cap 16000000
+dusk_clear_0 1209070
+night_rain_0 1182384
+night_rain_1 986127
+night_rain_2 314038
++ /home/khanh/dsert-build/env/bin/python -u scripts/cmht_label_orientation_audit.py /home/khanh/dsert-build/private-cmht-geometry-20261206-v1 /home/khanh/dsert-build/private-cmht-label-audit-v1 /home/khanh/dsert-build/private-cmht-label-audit-v1/audit.json

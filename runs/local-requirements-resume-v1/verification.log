@@ -1,0 +1,7 @@
+pycocotools native mask round trip: PASS
+SharedArray native create/attach: PASS
+tensorboardX / protobuf event write/read: PASS
+No broken requirements found.
+cpu scatter_add: 3.0 native scatter_max: 2.0 index: 1
+cuda scatter_add: 3.0 native scatter_max: 2.0 index: 1
+PyTorch CUDA smoke: PASS on NVIDIA GeForce RTX 3080

@@ -100,3 +100,211 @@ Qualitative selection is fixed before target inference. Use one time-based frame
 Time-box the first reproducible failure to one short diagnostic retry. Log the exact command, traceback, resource use and affected milestone. For a legacy ABI or GPU-architecture failure, first establish which pinned component failed, then present the cost of repairing that build versus an approved compatible VM. For OOM at batch one, report peak memory and where it occurred. A consistent mixed-precision protocol or different backend needs a decision and, where appropriate, fresh comparable baselines. A failed geometry, annotation-support or parity check blocks AP reporting. A near-zero proposal recall is a scientific result after those checks pass.
 
 Pending scientific decisions are the measurement contract, matched A3/A4 placement and the eight-fit budget. The private input test is complete. Long runs, bulk acquisition/persistence, manual actions, deletion of persistent data, result overwrites and scientific design changes retain their existing approval gates.
+
+## Local execution exception — Sameer — 2026-12-06
+
+Local execution and acquisition authorized by Sameer.
+Runtime: Ubuntu 24.04 under WSL2, RTX 3080 (10 GB).
+Branch: sameer/full-study.
+
+Preserve the pinned detector, scientific methodology,
+dataset manifests, FP32 protocol and reproducibility rules.
+Long builds, bulk acquisition and adaptation budgets
+retain their existing approval gates.
+
+## 2026-12-06 - Local detector build approval
+
+Sameer approved the initial local detector build.
+
+- Runtime: Ubuntu 24.04 WSL2, RTX 3080.
+- Execution ceiling: one hour.
+- Parallel compilation jobs: 2.
+- Reuse the verified Python, GCC and CUDA toolchain.
+- Preserve the pinned upstream revision and dependencies.
+- Stop and record the first failure.
+- No bulk dataset acquisition or adaptation training.
+
+## 2026-12-06 - torch_scatter source build approval
+
+Sameer approved compiling torch_scatter 2.0.9
+from the SHA-256 verified PyPI source distribution.
+
+- Execution ceiling: 30 minutes.
+- Maximum parallel compilation jobs: 2.
+- Python: 3.6.15.
+- PyTorch: 1.10.0+cu111.
+- CUDA Toolkit: 11.1.1.
+- GCC/G++: 9.5.0.
+- GPU architecture: sm_86.
+- Acceptance criterion: successful CUDA scatter execution.
+- Stop and preserve evidence on failure.
+
+No changes to scientific methodology.
+
+## 2026-12-06 - Approved torch_scatter linker sysroot override
+
+Sameer approved one v3 source build with the existing two-job limit
+and 30-minute timeout. Append the Conda compiler's resolved sysroot
+to LDFLAGS in the build subprocess. This directs GNU ld to the
+pthread files referenced by the isolated glibc 2.17 linker script.
+The build completed and the local wheel passed CPU and CUDA checks.
+[Diagnosis](runs/local-scatter-build-v2/README.md) ·
+[Build command](runs/local-scatter-build-v3/build.sh)
+
+## 2026-12-06 - Approved local detector extension build and restore verification
+
+Sameer approved the local detector build with a 90-minute ceiling
+including archive and restore verification, and two parallel compiler jobs.
+The original Swin develop command and setup_py.sh run in a separate
+checkout at 158d3e1dce94ce804405ffbc2291351231431541, using the compiler,
+include path, and linker sysroot verified during the scatter build.
+
+Use the scoped setuptools develop no_deps option after checking the
+declared build and runtime dependencies. The accepted exception is the
+al3d_det requirement on the distribution name spconv when the pinned
+spconv-cu111 2.1.25 supplies that import. Retain the full pip check
+output and require an actual sparse CUDA convolution. Any other missing
+or incompatible dependency remains a failure. No substitute distribution
+or metadata modification is approved.
+
+Keep the archive local and test the extracted files at the original
+absolute paths in a private mount namespace. Require synthetic operator
+checks and the pinned Waymo fixture in the restored runtime before
+claiming recoverability. This authorization ends at infrastructure
+verification.
+
+## 2026-12-06 - Scoped local source-input acquisition
+
+Sameer approved private local acquisition of original frame 67 of
+Clear/2025_04_15_08_25_27, its sequence annotation and required metadata,
+plus checkpoint_epoch_20.pth at the pinned model revision. The pilot
+manifest recovery used metadata only. The downloaded files and grid
+stay outside the research repository. This acquisition approval
+preserves the approval gate for the first real forward.
+
+## 2026-12-06 - Approved first real source-frame forward
+
+Sameer approved one forward on source frame 67, batch one, using the
+RTX 3080, five-minute ceiling, pinned checkpoint and released config.
+The run used FP32 evaluation with autocast, TF32 and gradients disabled.
+It produced the unmodified detector baseline artifact for future
+independently verified default-overlay parity. This approval is exhausted.
+
+## 2026-12-06 - Verified default-overlay behavior
+
+Sameer approved the bounded parity comparison on the same verified
+frame, checkpoint and released configuration. The external entry
+point defaults to the original factory with both interventions off.
+The saved baseline, its fresh repetition and the independent overlay
+run passed the original numerical tolerances. Preserve exact class-ID,
+state and input checks and report floating bit equality separately.
+No enabled suppression or adaptation run is approved by this milestone.
+
+## 2026-12-06 - Bounded enabled source suppression verification
+
+Sameer approved serial S5, SE and SER tests on the verified source
+frame and checkpoint, with original configuration, FP32 eval and a
+combined ten-minute ceiling. Keep the three camera slots and remove
+the event feature after its attention insertion point before gating.
+For absent radar, preserve the learned dense and sparse fusion
+projections, using zero radar channels and no radar-only sparse sites.
+The intervention retains the approved matched SER source control
+and target radar policy. No target execution was authorized.
+
+## 2026-12-06 - Bounded CMHT conversion and geometry authorization
+
+Sameer approved local verified range acquisition of the twelve original
+geometry samples and small metadata, plus CPU conversion and evaluator
+fixtures. This scope used the original extracted release and leaves
+bulk acquisition and target inference gated.
+
+The sample converter keeps native LiDAR coordinates, original CMHT
+rotation/class provenance and released camera matrices. It presents
+already aligned dusk radar without a second extrinsic transform and
+omits the night radar input from target batches under the approved
+policy. A single-frame local identity poses no claim of world pose.
+Converted yaw-only boxes remain a detector interface candidate until
+full tilt and scoring evidence is reviewed. Night bootstrap block
+timing and the Doppler sign/unit interpretation are unresolved.
+
+## 2026-12-06 - Approved four-frame CMHT detector smoke
+
+Sameer approved exactly four serial single-frame FP32 forwards with
+the existing checkpoint, pinned config, and approved modality policy.
+The dusk result was diagnostic with the released radar values. The
+approved forwards are complete. Bootstrap alternatives, full-label
+acquisition, temporal and Doppler interpretation, and tilt/scoring
+treatment remain separate decisions. No broader detector execution is
+authorized.
+
+## 2026-12-06 - Index-only CMHT label gate
+
+Sameer approved retrieval of archive directory metadata only, capped
+at 32 MB, two concurrent requests and five minutes. All four pinned
+directories matched the frozen label manifests. Prefer the computed
+zero-gap label plan with 20 ranges, retaining the frozen frame set.
+Payload retrieval and scientific protocol or throughput changes remain
+subject to separate approval.
+
+## 2026-12-06 - Approved full eligible label-only audit
+
+Sameer approved the 20 contiguous zero-gap ranges and the offline audit
+within the recorded transfer, storage and execution ceilings. The
+frozen frame population and all original rotations were retained.
+Scientific scoring, timing, bootstrap and Doppler decisions remain
+proposals. The persistent-model throughput benchmark requires
+separate execution approval.
+
+## 2026-12-06 - Bounded persistent inference benchmark
+
+Sameer approved two serial variants on the four acquired target frames,
+four passes each, one resident model per variant and a five-minute
+combined ceiling. The per-frame modality policy was verified with
+identical baseline tolerances and frozen state checks. Both variants
+passed. Treat depth-two CPU prefetch as the candidate production
+configuration and the no-prefetch route as the reference. Utilization
+and throughput must be re-measured on representative approved input
+before using the short benchmark as a sustained result. Scientific
+scoring, tilt, difficulty, Doppler and bootstrap decisions remain open.
+
+## 2026-12-06 - Accepted throughput configuration and pending scoring review
+
+Sameer accepted the benchmark and retained depth-two CPU prefetch
+provisionally, with no-prefetch as reference and fallback. The short
+cached measurement did not establish sustained production utilization.
+No additional benchmark was run.
+
+Recommend ±35°/70 m inclusive in the original LiDAR coordinates for
+released-label comparison. Comparable annotation completeness within
+that region remains unverified. Keep yaw-only primary AP and review the
+paired maximum-corner-displacement diagnostic with all GT retained.
+Candidate ≥0.10 m tail membership is 55 boxes across four drives.
+Original difficulty is absent in the audited releases. Common raw
+difficulty zero and the Vehicle mapping remain approval items. Preserve
+dusk raw Doppler values and recorded sensor policies. Dusk tick units,
+night timestamps and radar velocity sign/unit comparability remain open.
+The proposed bootstrap uses 1,000 draws at seed 2026 with paired 100-frame
+blocks, 50/200-frame sensitivity and explicit recording gap handling.
+
+The scientific contract, local acquisition envelope and milestone
+commit all require review. Approval of scoring does not authorize data
+transfer, inference, study AP or training.
+
+[Scoring configuration](runs/local-source-annotation-contract-20261206-v1/scoring-proposal.json)
+[Scientific evidence](runs/local-source-annotation-contract-20261206-v1/README.md)
+[Bulk acquisition proposal](runs/local-source-annotation-contract-20261206-v1/bulk-acquisition-proposal.md)
+
+## 2026-12-06 - Released-label scientific contract approved
+
+Sameer approved scoring contract v1, with the original Vehicle mapping,
+±35°/70 m region, pinned evaluator, yaw-only primary representation,
+0.10 m paired tilt-tail diagnostic, and eligible-frame bootstrap.
+Equivalent annotation completeness and support out to 70 m remain
+unverified. The transfer comparison does not identify isolated modality,
+weather, or lighting effects. A material support failure stops AP
+reporting and returns for review. The region is frozen before accuracy
+review. Dusk radar keeps its released numerical Doppler values, with
+cross-release sign and unit equivalence unverified.
+
+[Sealed contract](runs/local-bulk-acquisition-20261206-v1/scoring-contract-v1.json)
+[Original A3/A4 proposal](runs/local-bulk-acquisition-20261206-v1/adaptation-recipe.md)

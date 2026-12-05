@@ -1,0 +1,14 @@
+{'max_gap': 0, 'max_span': 65536, 'individual': False, 'requests': 67, 'body_bytes': 3691619, 'gap_bytes': 0, 'peak_group_bytes': 65534}
+{'max_gap': 64, 'max_span': 65536, 'individual': False, 'requests': 67, 'body_bytes': 3691619, 'gap_bytes': 0, 'peak_group_bytes': 65534}
+{'max_gap': 512, 'max_span': 65536, 'individual': False, 'requests': 59, 'body_bytes': 3695039, 'gap_bytes': 3420, 'peak_group_bytes': 65534}
+{'max_gap': 8192, 'max_span': 65536, 'individual': False, 'requests': 59, 'body_bytes': 3697340, 'gap_bytes': 5721, 'peak_group_bytes': 65534}
+{'max_gap': 0, 'max_span': 262144, 'individual': False, 'requests': 27, 'body_bytes': 3691619, 'gap_bytes': 0, 'peak_group_bytes': 262140}
+{'max_gap': 64, 'max_span': 262144, 'individual': False, 'requests': 27, 'body_bytes': 3691619, 'gap_bytes': 0, 'peak_group_bytes': 262140}
+{'max_gap': 512, 'max_span': 262144, 'individual': False, 'requests': 17, 'body_bytes': 3695039, 'gap_bytes': 3420, 'peak_group_bytes': 262140}
+{'max_gap': 8192, 'max_span': 262144, 'individual': False, 'requests': 16, 'body_bytes': 3697340, 'gap_bytes': 5721, 'peak_group_bytes': 262140}
+{'max_gap': 0, 'max_span': 1048576, 'individual': False, 'requests': 20, 'body_bytes': 3691619, 'gap_bytes': 0, 'peak_group_bytes': 1048288}
+{'max_gap': 64, 'max_span': 1048576, 'individual': False, 'requests': 20, 'body_bytes': 3691619, 'gap_bytes': 0, 'peak_group_bytes': 1048288}
+{'max_gap': 512, 'max_span': 1048576, 'individual': False, 'requests': 8, 'body_bytes': 3695039, 'gap_bytes': 3420, 'peak_group_bytes': 1048320}
+{'max_gap': 8192, 'max_span': 1048576, 'individual': False, 'requests': 6, 'body_bytes': 3697340, 'gap_bytes': 5721, 'peak_group_bytes': 1048320}
+{'max_gap': 0, 'max_span': 1048576, 'individual': True, 'requests': 8996, 'body_bytes': 3691619, 'gap_bytes': 0, 'peak_group_bytes': 1087}
+Recommended {'requests': 20, 'body_bytes': 3691619, 'gap_bytes': 0, 'compressed_members': 2659144, 'unpacked_members': 7917352, 'max_gap': 0, 'max_span': 1048576, 'individual': False, 'peak_group_bytes': 1048288, 'with_index_bytes': 12314946, 'by_drive': {'dusk_clear_0': {'requests': 2, 'body_bytes': 1209070, 'gap_bytes': 0, 'peak_group_bytes': 1048288}, 'night_rain_0': {'requests': 14, 'body_bytes': 1182384, 'gap_bytes': 0, 'peak_group_bytes': 410564}, 'night_rain_1': {'requests': 3, 'body_bytes': 986127, 'gap_bytes': 0, 'peak_group_bytes': 504054}, 'night_rain_2': {'requests': 1, 'body_bytes': 314038, 'gap_bytes': 0, 'peak_group_bytes': 314038}}}

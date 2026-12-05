@@ -10,7 +10,6 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import quote, urljoin, urlsplit
 
 import requests
-from bs4 import BeautifulSoup
 
 WORK = Path("/kaggle/working")
 HF = "https://huggingface.co"
@@ -154,6 +153,8 @@ def source_plan():
 
 
 def frdr():
+    from bs4 import BeautifulSoup
+
     html, base, _ = metadata(DOI)
     soup = BeautifulSoup(html, "html.parser")
     links = {}

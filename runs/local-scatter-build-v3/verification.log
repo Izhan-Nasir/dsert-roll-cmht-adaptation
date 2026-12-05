@@ -1,0 +1,30 @@
+Wheel: /home/khanh/dsert-build/wheels/scatter-v3/torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whl/home/khanh/dsert-build/wheels/scatter-v3/torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whlSize: 1776588 bytes
+b5839db81c47280bbfc316f3356e54317063589bab708ffe407b0d661b576621  /home/khanh/dsert-build/wheels/scatter-v3/torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whl
+Processing /home/khanh/dsert-build/wheels/scatter-v3/torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whl
+Installing collected packages: torch-scatter
+Successfully installed torch-scatter-2.0.9
+PyTorch: 1.10.0+cu111
+CUDA: 11.1
+torch_scatter: 2.0.9
+torch_scatter installed at: /home/khanh/dsert-build/env/lib/python3.6/site-packages/torch_scatter/__init__.py
+cpu scatter result: 3.0
+cpu native scatter_max: 2.0 index: 1
+cuda scatter result: 3.0
+cuda native scatter_max: 2.0 index: 1
+TORCH_SCATTER VERIFICATION: PASS
+No broken requirements found.
+PyTorch: 1.10.0+cu111
+CUDA: 11.1
+GPU: NVIDIA GeForce RTX 3080
+CUDA tensor value: 1.0
+PYTORCH CUDA SMOKE TEST: PASS
+--- /home/khanh/dsert-build/wheels/scatter-v3/packages-before.txt	2026-12-06 02:32:39.839983766 +0500
++++ /home/khanh/dsert-build/wheels/scatter-v3/packages-after.txt	2026-12-06 02:38:07.311910891 +0500
+@@ -45,6 +45,7 @@
+ tensorflow-gpu==2.0.0
+ termcolor==1.1.0
+ torch @ https://download.pytorch.org/whl/cu111/torch-1.10.0%2Bcu111-cp36-cp36m-linux_x86_64.whl
++torch-scatter @ file:///home/khanh/dsert-build/wheels/scatter-v3/torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whl
+ torchvision @ https://download.pytorch.org/whl/cu111/torchvision-0.11.0%2Bcu111-cp36-cp36m-linux_x86_64.whl
+ typing_extensions==4.1.1
+ urllib3==1.26.20

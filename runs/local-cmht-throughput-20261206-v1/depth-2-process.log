@@ -1,0 +1,23 @@
+	Command being timed: "/home/khanh/dsert-build/env/bin/python -u scripts/cmht_persistent_benchmark.py --execute --prefetch 2 --repeats 4 --output /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/throughput-v1/depth-2"
+	User time (seconds): 21.89
+	System time (seconds): 5.12
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9423724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 2207045
+	Voluntary context switches: 7212
+	Involuntary context switches: 8365
+	Swaps: 0
+	File system inputs: 136
+	File system outputs: 480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

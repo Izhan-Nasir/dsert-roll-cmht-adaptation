@@ -1,0 +1,9 @@
+5-second host-wide samples: 141 (2026-12-06T02:45:42+05:00 through 2026-12-06T02:57:50+05:00)
+WSL in-use RAM peak (MemTotal minus MemAvailable): 5724588 KiB (5.46 GiB), baseline 625792 KiB
+GPU total used memory peak: 4175 MiB, baseline 2294 MiB, difference 1881 MiB
+WSL disk peak additional allocation against baseline: 21125537792 bytes (21.13 GB)
+WSL disk minimum available: 737592487936 bytes
+Physical D: minimum available among restore-phase checks: 292061347840 bytes
+The launch sampled WSL free space and C:. Registry inspection identified D: as the actual VHD host during archive restore, so D: is documented with later spot checks.
+Failed verification-wrapper elapsed: 18.852 s. Continuation through archive/restore elapsed: 690.324 s.
+Wall-clock elapsed from first build to successful completion, including handoff: approximately 12m12s.

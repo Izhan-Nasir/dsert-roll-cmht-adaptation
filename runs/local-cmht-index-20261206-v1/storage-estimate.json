@@ -1,0 +1,13 @@
+{
+  "block_size": 4096,
+  "label_file_blocks_bytes": 36851712,
+  "private_index_plan_blocks_bytes": 13012992,
+  "requests_by_drive": {
+    "dusk_clear_0": 2,
+    "night_rain_0": 14,
+    "night_rain_1": 3,
+    "night_rain_2": 1
+  },
+  "max_two_response_bodies_bytes": 2096576,
+  "combined_bytes_before_journals_and_directory_overhead": 49864704
+}

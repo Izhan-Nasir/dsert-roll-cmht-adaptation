@@ -1,0 +1,13 @@
+PyTorch CUDA ones, shape (1,) shape: (1,) expected: [1.0] actual: [1.0]
+cpu scatter_add input (2,) shape: (1,) expected: [3.0] actual: [3.0]
+cpu scatter_max shape: (1,) expected: [2.0] actual: [2.0]
+cpu scatter_max index shape: (1,) expected: [1] actual: [1]
+cuda scatter_add input (2,) shape: (1,) expected: [3.0] actual: [3.0]
+cuda scatter_max shape: (1,) expected: [2.0] actual: [2.0]
+cuda scatter_max index shape: (1,) expected: [1] actual: [1]
+regressions PASS; Torch peak allocated bytes: 2560
+MMCV compiled with: GCC 7.3 11.1
+MMCV CUDA NMS inputs (2,4) and (2,) shape: (1,) expected: [0] actual: [0]
+spconv CUDA sparse features input (2,1), coords (2,4) shape: (2, 1) expected: [[3.0], [6.0]] actual: [[3.0], [6.0]]
+spconv coordinates shape: (2, 4) expected: [[0, 0, 0, 0], [0, 1, 1, 1]] actual: [[0, 0, 0, 0], [0, 1, 1, 1]]
+vision PASS; Torch peak allocated bytes: 5632

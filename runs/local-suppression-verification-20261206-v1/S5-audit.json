@@ -1,0 +1,15 @@
+{
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": false,
+  "interventions": {
+    "suppress_event": false,
+    "suppress_radar": false
+  },
+  "radar_points": 882,
+  "seed": 1024,
+  "state": "S5",
+  "state_after": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+  "state_before": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+  "suppressed_radar_sentinels": null,
+  "torch_deterministic": false
+}

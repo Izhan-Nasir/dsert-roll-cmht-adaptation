@@ -1,0 +1,2 @@
+Archive: /home/khanh/dsert-build/detector-v2/dsert-detector-env-cuda111-sm86.tar.gz
+Size: 6829083817 bytes

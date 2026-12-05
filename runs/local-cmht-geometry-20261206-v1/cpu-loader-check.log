@@ -1,0 +1,247 @@
+No CUDA runtime is found, using CUDA_HOME='/home/khanh/dsert-build/cuda-11.1'
+2026-12-06 03:35:16,644   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,645   INFO  Total skipped info 0
+2026-12-06 03:35:16,645   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "dusk_clear_0", "flags": {"suppress_event": true, "suppress_radar": false}, "original_frame": 90, "parameter_checks": "deferred with detector execution", "processed_gt_count": 3, "source_gt_count": 3, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 3, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [28765, 5]}, "points_radar": {"dtype": "float64", "finite": true, "shape": [964, 5]}}}
+2026-12-06 03:35:16,774   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,774   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,775   INFO  Total skipped info 0
+2026-12-06 03:35:16,775   INFO  Total skipped info 0
+2026-12-06 03:35:16,775   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:16,775   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "dusk_clear_0", "flags": {"suppress_event": true, "suppress_radar": false}, "original_frame": 3064, "parameter_checks": "deferred with detector execution", "processed_gt_count": 1, "source_gt_count": 1, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 1, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [26839, 5]}, "points_radar": {"dtype": "float64", "finite": true, "shape": [1129, 5]}}}
+2026-12-06 03:35:16,873   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,873   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,873   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,874   INFO  Total skipped info 0
+2026-12-06 03:35:16,874   INFO  Total skipped info 0
+2026-12-06 03:35:16,874   INFO  Total skipped info 0
+2026-12-06 03:35:16,874   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:16,874   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:16,874   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "dusk_clear_0", "flags": {"suppress_event": true, "suppress_radar": false}, "original_frame": 4928, "parameter_checks": "deferred with detector execution", "processed_gt_count": 1, "source_gt_count": 1, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 1, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [29830, 5]}, "points_radar": {"dtype": "float64", "finite": true, "shape": [28, 5]}}}
+2026-12-06 03:35:16,967   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,967   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,967   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,967   INFO  Loading DSERT dataset
+2026-12-06 03:35:16,971   INFO  Total skipped info 0
+2026-12-06 03:35:16,971   INFO  Total skipped info 0
+2026-12-06 03:35:16,971   INFO  Total skipped info 0
+2026-12-06 03:35:16,971   INFO  Total skipped info 0
+2026-12-06 03:35:16,971   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:16,971   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:16,971   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:16,971   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_0", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 0, "parameter_checks": "deferred with detector execution", "processed_gt_count": 4, "source_gt_count": 4, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 4, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [27469, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}
+2026-12-06 03:35:17,023   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,023   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,023   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,023   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,023   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,024   INFO  Total skipped info 0
+2026-12-06 03:35:17,024   INFO  Total skipped info 0
+2026-12-06 03:35:17,024   INFO  Total skipped info 0
+2026-12-06 03:35:17,024   INFO  Total skipped info 0
+2026-12-06 03:35:17,024   INFO  Total skipped info 0
+2026-12-06 03:35:17,024   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,024   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,024   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,024   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,024   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_0", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 1878, "parameter_checks": "deferred with detector execution", "processed_gt_count": 4, "source_gt_count": 4, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 4, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [25249, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}
+2026-12-06 03:35:17,080   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,080   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,080   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,080   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,080   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,080   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,080   INFO  Total skipped info 0
+2026-12-06 03:35:17,080   INFO  Total skipped info 0
+2026-12-06 03:35:17,080   INFO  Total skipped info 0
+2026-12-06 03:35:17,080   INFO  Total skipped info 0
+2026-12-06 03:35:17,080   INFO  Total skipped info 0
+2026-12-06 03:35:17,080   INFO  Total skipped info 0
+2026-12-06 03:35:17,080   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,080   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,080   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,080   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,080   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,080   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_0", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 4576, "parameter_checks": "deferred with detector execution", "processed_gt_count": 1, "source_gt_count": 1, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 1, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [24425, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}
+2026-12-06 03:35:17,146   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,146   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,146   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,146   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,146   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,146   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,146   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,148   INFO  Total skipped info 0
+2026-12-06 03:35:17,148   INFO  Total skipped info 0
+2026-12-06 03:35:17,148   INFO  Total skipped info 0
+2026-12-06 03:35:17,148   INFO  Total skipped info 0
+2026-12-06 03:35:17,148   INFO  Total skipped info 0
+2026-12-06 03:35:17,148   INFO  Total skipped info 0
+2026-12-06 03:35:17,148   INFO  Total skipped info 0
+2026-12-06 03:35:17,148   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,148   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,148   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,148   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,148   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,148   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,148   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_1", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 0, "parameter_checks": "deferred with detector execution", "processed_gt_count": 3, "source_gt_count": 3, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 3, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [27829, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}
+2026-12-06 03:35:17,199   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,199   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,199   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,199   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,199   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,199   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,199   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,199   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,200   INFO  Total skipped info 0
+2026-12-06 03:35:17,200   INFO  Total skipped info 0
+2026-12-06 03:35:17,200   INFO  Total skipped info 0
+2026-12-06 03:35:17,200   INFO  Total skipped info 0
+2026-12-06 03:35:17,200   INFO  Total skipped info 0
+2026-12-06 03:35:17,200   INFO  Total skipped info 0
+2026-12-06 03:35:17,200   INFO  Total skipped info 0
+2026-12-06 03:35:17,200   INFO  Total skipped info 0
+2026-12-06 03:35:17,200   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,200   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,200   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,200   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,200   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,200   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,200   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,200   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_1", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 952, "parameter_checks": "deferred with detector execution", "processed_gt_count": 1, "source_gt_count": 1, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 1, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [28133, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,265   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total skipped info 0
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,266   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_1", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 2047, "parameter_checks": "deferred with detector execution", "processed_gt_count": 0, "source_gt_count": 0, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 0, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [27463, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,332   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total skipped info 0
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,335   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_2", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 0, "parameter_checks": "deferred with detector execution", "processed_gt_count": 5, "source_gt_count": 5, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 5, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [25898, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,389   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total skipped info 0
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,390   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_2", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 326, "parameter_checks": "deferred with detector execution", "processed_gt_count": 1, "source_gt_count": 1, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 1, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [29667, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,455   INFO  Loading DSERT dataset
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total skipped info 0
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:35:17,456   INFO  Total samples for DSERT dataset: 12
+{"detector_executed": false, "drive": "night_rain_2", "flags": {"suppress_event": true, "suppress_radar": true}, "original_frame": 668, "parameter_checks": "deferred with detector execution", "processed_gt_count": 2, "source_gt_count": 2, "tensors": {"extrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "extrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 4, 4]}, "gt_boxes": {"dtype": "float32", "finite": true, "shape": [1, 2, 8]}, "images.camera_0": {"dtype": "float32", "finite": true, "shape": [1, 3, 320, 480]}, "images.camera_1": {"dtype": "float32", "finite": true, "shape": [1, 3, 512, 640]}, "intrinsic.camera_0": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "intrinsic.camera_1": {"dtype": "float64", "finite": true, "shape": [1, 3, 3]}, "points": {"dtype": "float64", "finite": true, "shape": [26875, 5]}, "points_radar": {"dtype": "float32", "finite": true, "shape": [0, 5]}}}

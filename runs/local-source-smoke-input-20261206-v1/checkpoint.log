@@ -1,0 +1,2 @@
+{"actual_bytes": 1418450503, "actual_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034", "expected_bytes": 1418450503, "expected_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034", "path": "/home/khanh/dsert-build/private-source-smoke-20261206-v1/checkpoint_epoch_20.pth", "seconds": 128.28, "verified": true}
+Exit status: 0

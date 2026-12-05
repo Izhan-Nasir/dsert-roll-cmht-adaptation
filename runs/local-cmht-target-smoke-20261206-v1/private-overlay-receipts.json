@@ -1,0 +1,74 @@
+{
+  "dusk_clear_0": {
+    "frame": 90,
+    "camera_visible_counts": {
+      "rgb": {
+        "gt": 3,
+        "proposals": 23,
+        "final": 23
+      },
+      "ir": {
+        "gt": 2,
+        "proposals": 19,
+        "final": 18
+      }
+    },
+    "path": "/home/khanh/dsert-build/private-cmht-geometry-20261206-v1/target-smoke-v1/dusk_clear_0/diagnostic-overlay.png",
+    "bytes": 255275,
+    "sha256": "1ce5cb16ad95ae80bbd94ba255a63e455cdf03c35ef9eef490b82f5a59458580"
+  },
+  "night_rain_0": {
+    "frame": 0,
+    "camera_visible_counts": {
+      "rgb": {
+        "gt": 2,
+        "proposals": 11,
+        "final": 11
+      },
+      "ir": {
+        "gt": 2,
+        "proposals": 8,
+        "final": 8
+      }
+    },
+    "path": "/home/khanh/dsert-build/private-cmht-geometry-20261206-v1/target-smoke-v1/night_rain_0/diagnostic-overlay.png",
+    "bytes": 282989,
+    "sha256": "1451b33379cf6d19814faf8b77bbbee2c338416005397ae9d6f1ef24d1b7e3f0"
+  },
+  "night_rain_1": {
+    "frame": 0,
+    "camera_visible_counts": {
+      "rgb": {
+        "gt": 2,
+        "proposals": 12,
+        "final": 12
+      },
+      "ir": {
+        "gt": 1,
+        "proposals": 8,
+        "final": 6
+      }
+    },
+    "path": "/home/khanh/dsert-build/private-cmht-geometry-20261206-v1/target-smoke-v1/night_rain_1/diagnostic-overlay.png",
+    "bytes": 272008,
+    "sha256": "8b68e1c181eb3b3303fb4b9c7748f7cf87edc8c1042c205dc10b4fa582da8f57"
+  },
+  "night_rain_2": {
+    "frame": 326,
+    "camera_visible_counts": {
+      "rgb": {
+        "gt": 1,
+        "proposals": 12,
+        "final": 11
+      },
+      "ir": {
+        "gt": 1,
+        "proposals": 11,
+        "final": 11
+      }
+    },
+    "path": "/home/khanh/dsert-build/private-cmht-geometry-20261206-v1/target-smoke-v1/night_rain_2/diagnostic-overlay.png",
+    "bytes": 275068,
+    "sha256": "613954b4fbbb7aca3e1182c8ae1973705eee61d69b6d3eaff8ba7649ec13f00e"
+  }
+}

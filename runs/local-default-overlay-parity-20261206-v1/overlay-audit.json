@@ -1,0 +1,42 @@
+{
+  "cublas_workspace_config": null,
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": false,
+  "deterministic_algorithms": false,
+  "gpu_inputs": "b0ed0f3f32aa1e59db951d15bdc8d6bec0e3348e34cb78e603c112329c1bb5f8",
+  "interventions": {
+    "suppress_event": false,
+    "suppress_radar": false
+  },
+  "model_type": "al3d_det.models.centerpoint_MM_waymo.CenterPointMM",
+  "observed_forward_seconds": 0.45964937999997346,
+  "parameter_count": 121712405,
+  "pythonhashseed": "1024",
+  "route": "overlay",
+  "seed": 1024,
+  "state_after_forward": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+  "state_after_load": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+  "state_before_forward": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+  "trace": {
+    "RGB": {
+      "calls": 1
+    },
+    "event": {
+      "calls": 1
+    },
+    "proposal_head": {
+      "calls": 1,
+      "tensors": "41ce6303230956a16663c4e467146d3a4979fe15172d17e3e052a44a83c573b2"
+    },
+    "radar_3d": {
+      "calls": 1
+    },
+    "thermal": {
+      "calls": 1
+    },
+    "x_conv3_fusion": {
+      "calls": 1,
+      "tensors": "8c57bc4cb13a1db3f322bd167d022c0c0c004da0747e44b4d02be5e434b0bf05"
+    }
+  }
+}

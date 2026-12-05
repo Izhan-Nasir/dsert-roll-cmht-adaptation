@@ -1,0 +1,2 @@
+17f82f6db0bf2244946e19911a8214833e750bd45762bfaa0ac750a760fee4d6  /home/khanh/dsert-build/private-source-smoke-20261206-v1/forward-v1/private-outputs.npz
+PASS: size, SHA-256, arrays, shapes, finite values and receipt agreement

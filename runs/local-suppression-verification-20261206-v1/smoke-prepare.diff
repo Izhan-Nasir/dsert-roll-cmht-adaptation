@@ -1,0 +1,86 @@
+diff --git a/runs/local-suppression-verification-20261206-v1/smoke-before.py b/runs/local-source-smoke-input-20261206-v1/smoke.py
+index fbe3698..295cff2 100644
+--- a/runs/local-suppression-verification-20261206-v1/smoke-before.py
++++ b/runs/local-source-smoke-input-20261206-v1/smoke.py
+@@ -47,7 +47,9 @@ def sha256(path):
+     return digest.hexdigest()
+ 
+ 
+-def prepare(source, private, reference, logger):
++def prepare(source, private, reference, logger, *, sample=None, interventions=None):
++    suppress_event = interventions is not None and interventions.suppress_event
++    suppress_radar = interventions is not None and interventions.suppress_radar
+     actual = subprocess.check_output(["git", "-C", str(source), "rev-parse", "HEAD"]).decode().strip()
+     if actual != REV or source not in Path(al3d_det.__file__).resolve().parents:
+         raise RuntimeError("Editable detector or Git revision does not match the verified checkout")
+@@ -62,16 +64,29 @@ def prepare(source, private, reference, logger):
+         if Path(filename).read_bytes() != committed:
+             raise ValueError("Configuration differs from pinned checkout: " + filename)
+     np.random.seed(1024)  # upstream test.py
+-    sample = private / "sample"
++    sample = private / "sample" if sample is None else sample
+     expected = json.loads(reference.read_text())
+     for entry in expected["members"]:
+         member = sample / "processed_data" / entry["path"]
++        if ((suppress_event and "/rectified_EVENT_L/" in entry["path"]) or
++                (suppress_radar and "/RADAR_Tilted/" in entry["path"])):
++            if member.exists():
++                raise ValueError("Suppressed sensor unexpectedly exists in the input view")
++            continue
+         if member.stat().st_size != entry["bytes"] or sha256(member) != entry["sha256"]:
+             raise ValueError("Input receipt mismatch for " + entry["path"])
+-    with np.load(str(sample / "processed_data" / SEQUENCE / "VOXEL_L/0067.npz"), allow_pickle=False) as f:
+-        if hashlib.sha256(f["voxel"].tobytes()).hexdigest() != GRID:
+-            raise ValueError("Event grid integrity mismatch")
++    grid_path = sample / "processed_data" / SEQUENCE / "VOXEL_L/0067.npz"
++    if suppress_event:
++        if grid_path.exists():
++            raise ValueError("Event grid unexpectedly exists in suppressed view")
++    else:
++        with np.load(str(grid_path), allow_pickle=False) as f:
++            if hashlib.sha256(f["voxel"].tobytes()).hexdigest() != GRID:
++                raise ValueError("Event grid integrity mismatch")
+     data = DSERTTrainingDataset(cfg.DATA_CONFIG, cfg.CLASS_NAMES, str(sample), training=False, logger=logger)
++    if interventions is not None:
++        from overlays.dsert import configure_dataset
++        configure_dataset(data, interventions)
+     if data.sweep_count != [0, 0] or data.sample_sequence_list != [SEQUENCE]:
+         raise ValueError("Expected the pinned single-frame sweep and curated validation sequence")
+     matches = [idx for idx, item in enumerate(data.infos)
+@@ -84,19 +99,24 @@ def prepare(source, private, reference, logger):
+     batch = data.collate_batch([item])
+     if batch["batch_size"] != 1 or int(batch["frame_id"][0]) != FRAME:
+         raise ValueError("Unexpected batched frame")
+-    if any(set(batch[key]) != set(CAMERAS) for key in ("images", "intrinsic", "extrinsic", "image_shape")):
++    active_cameras = {key: value for key, value in CAMERAS.items() if not (suppress_event and key == "camera_2")}
++    if any(set(batch[key]) != set(active_cameras) for key in ("images", "intrinsic", "extrinsic", "image_shape")):
+         raise ValueError("One or more camera inputs or calibrations are absent")
+     calibration = data.infos[index]["calibration"]
+-    for camera, channel in CAMERAS.items():
++    for camera, channel in active_cameras.items():
+         if not np.array_equal(batch["intrinsic"][camera][0], calibration[channel]["intrinsic"]):
+             raise ValueError("Camera intrinsic changed during collation")
+         if not np.array_equal(batch["extrinsic"][camera][0], calibration["Livox"][channel]):
+             raise ValueError("Camera extrinsic changed during collation")
+     for key in ("points", "points_radar"):
+-        if not batch[key].size or not np.isfinite(batch[key]).all():
++        if ((key != "points_radar" or not suppress_radar) and not batch[key].size
++                or not np.isfinite(batch[key]).all()):
+             raise ValueError("Invalid point tensor " + key)
+     if not all(np.isfinite(v).all() for v in batch["images"].values()):
+         raise ValueError("Invalid image or event tensor")
++    if suppress_radar and (batch["points_radar"].shape != (0, 5)
++                           or any(key in batch for key in ("voxels_radar", "voxel_coords_radar", "voxel_num_points_radar"))):
++        raise ValueError("Radar samples, sentinels or voxels reached the input batch")
+     input_hashes = {}
+     for key in ("points", "points_radar", "gt_boxes"):
+         if key in batch:
+@@ -124,7 +144,7 @@ def prepare(source, private, reference, logger):
+         "annotation_count": len(data.infos), "selected_annotation_index": index,
+         "original_frame": FRAME, "sequence": SEQUENCE, "batch_size": 1,
+         "input_shapes": {key: list(batch[key].shape) for key in ("points", "points_radar")},
+-        "camera_shapes": {key: list(batch["images"][key].shape) for key in CAMERAS},
++        "camera_shapes": {key: list(batch["images"][key].shape) for key in active_cameras},
+     }
+     return data, batch, receipt
+ 

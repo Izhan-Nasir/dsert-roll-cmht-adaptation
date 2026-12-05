@@ -1,0 +1,396 @@
+
+================================================
+STAGE: Preflight
+TIME: 2026-12-06T01:59:52+05:00
+================================================
+Python 3.6.15
+x86_64-conda-linux-gnu-c++ (conda-forge gcc 9.5.0-19) 9.5.0
+Copyright (C) 2019 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2020 NVIDIA Corporation
+Built on Mon_Oct_12_20:09:46_PDT_2020
+Cuda compilation tools, release 11.1, V11.1.105
+Build cuda_11.1.TC455_06.29190527_0
+Sun Dec  6 01:59:52 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.01              KMD Version: 610.88        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:01:00.0  On |                  N/A |
+|  0%   49C    P0            111W /  370W |    2030MiB /  10240MiB |      2%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A              32      G   /Xwayland                             N/A      |
++-----------------------------------------------------------------------------------------+
+
+================================================
+STAGE: Fetch pinned upstream detector
+TIME: 2026-12-06T01:59:52+05:00
+================================================
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint: 
+hint: 	git config --global init.defaultBranch <name>
+hint: 
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /home/khanh/dsert-build/source/.git/
+From https://github.com/Chohoonhee/DSERT-RoLL-3DOD
+ * branch            158d3e1dce94ce804405ffbc2291351231431541 -> FETCH_HEAD
+HEAD is now at 158d3e1 Add event voxel preprocessing script + README step (raw events -> VOXEL_L)
+
+================================================
+STAGE: Install PyTorch 1.10.0+cu111
+TIME: 2026-12-06T01:59:54+05:00
+================================================
+Collecting torch==1.10.0+cu111
+  Downloading https://download.pytorch.org/whl/cu111/torch-1.10.0%2Bcu111-cp36-cp36m-linux_x86_64.whl (2137.6 MB)
+Collecting dataclasses
+  Downloading dataclasses-0.8-py3-none-any.whl (19 kB)
+Collecting typing-extensions
+  Downloading typing_extensions-4.1.1-py3-none-any.whl (26 kB)
+Installing collected packages: typing-extensions, dataclasses, torch
+Successfully installed dataclasses-0.8 torch-1.10.0+cu111 typing-extensions-4.1.1
+
+================================================
+STAGE: Install torchvision 0.11.0+cu111
+TIME: 2026-12-06T02:03:55+05:00
+================================================
+Collecting torchvision==0.11.0+cu111
+  Downloading https://download.pytorch.org/whl/cu111/torchvision-0.11.0%2Bcu111-cp36-cp36m-linux_x86_64.whl (21.9 MB)
+Collecting pillow!=8.3.0,>=5.3.0
+  Downloading Pillow-8.4.0-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.1 MB)
+Collecting numpy
+  Downloading numpy-1.19.5-cp36-cp36m-manylinux2010_x86_64.whl (14.8 MB)
+Requirement already satisfied: torch==1.10.0+cu111 in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from torchvision==0.11.0+cu111) (1.10.0+cu111)
+Requirement already satisfied: dataclasses in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from torch==1.10.0+cu111->torchvision==0.11.0+cu111) (0.8)
+Requirement already satisfied: typing-extensions in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from torch==1.10.0+cu111->torchvision==0.11.0+cu111) (4.1.1)
+Installing collected packages: pillow, numpy, torchvision
+Successfully installed numpy-1.19.5 pillow-8.4.0 torchvision-0.11.0+cu111
+
+================================================
+STAGE: Verify PyTorch CUDA execution
+TIME: 2026-12-06T02:04:07+05:00
+================================================
+PyTorch: 1.10.0+cu111
+CUDA: 11.1
+GPU: NVIDIA GeForce RTX 3080
+CUDA tensor: 1.0
+
+================================================
+STAGE: Install sparse and metric packages
+TIME: 2026-12-06T02:04:13+05:00
+================================================
+Collecting spconv-cu111==2.1.25
+  Downloading spconv_cu111-2.1.25-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (34.2 MB)
+Collecting waymo-open-dataset-tf-2-0-0==1.3.1
+  Downloading waymo_open_dataset_tf_2_0_0-1.3.1-cp36-cp36m-manylinux2010_x86_64.whl (3.1 MB)
+Collecting pccm<0.4.0
+  Downloading pccm-0.3.4-py3-none-any.whl (64 kB)
+Collecting pybind11>=2.6.0
+  Downloading pybind11-2.12.1-py3-none-any.whl (236 kB)
+Collecting fire
+  Downloading fire-0.7.0.tar.gz (87 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Requirement already satisfied: numpy in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from spconv-cu111==2.1.25) (1.19.5)
+Collecting cumm-cu111<0.3.0,>=0.2.9
+  Downloading cumm_cu111-0.2.9-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.1 MB)
+Collecting ccimport<0.4.0
+  Downloading ccimport-0.3.7-py3-none-any.whl (27 kB)
+Collecting tensorflow-gpu==2.0.0
+  Downloading tensorflow_gpu-2.0.0-cp36-cp36m-manylinux2010_x86_64.whl (380.8 MB)
+Collecting google-pasta>=0.1.6
+  Downloading google_pasta-0.2.0-py3-none-any.whl (57 kB)
+Collecting grpcio>=1.8.6
+  Downloading grpcio-1.48.2-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.6 MB)
+Collecting tensorflow-estimator<2.1.0,>=2.0.0
+  Downloading tensorflow_estimator-2.0.1-py2.py3-none-any.whl (449 kB)
+Collecting gast==0.2.2
+  Downloading gast-0.2.2.tar.gz (10 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting keras-preprocessing>=1.0.5
+  Downloading Keras_Preprocessing-1.1.2-py2.py3-none-any.whl (42 kB)
+Collecting tensorboard<2.1.0,>=2.0.0
+  Downloading tensorboard-2.0.2-py3-none-any.whl (3.8 MB)
+Collecting keras-applications>=1.0.8
+  Downloading Keras_Applications-1.0.8-py3-none-any.whl (50 kB)
+Requirement already satisfied: wheel>=0.26 in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from tensorflow-gpu==2.0.0->waymo-open-dataset-tf-2-0-0==1.3.1) (0.37.1)
+Collecting wrapt>=1.11.1
+  Downloading wrapt-1.16.0-cp36-cp36m-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (77 kB)
+Collecting absl-py>=0.7.0
+  Downloading absl_py-1.4.0-py3-none-any.whl (126 kB)
+Collecting astor>=0.6.0
+  Downloading astor-0.8.1-py2.py3-none-any.whl (27 kB)
+Collecting termcolor>=1.1.0
+  Downloading termcolor-1.1.0.tar.gz (3.9 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting opt-einsum>=2.3.2
+  Downloading opt_einsum-3.3.0-py3-none-any.whl (65 kB)
+Collecting protobuf>=3.6.1
+  Downloading protobuf-3.19.6-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.1 MB)
+Collecting six>=1.10.0
+  Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting importlib-metadata>=2.0
+  Downloading importlib_metadata-4.8.3-py3-none-any.whl (17 kB)
+Collecting ninja
+  Downloading ninja-1.11.1.1-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl (307 kB)
+Collecting requests
+  Downloading requests-2.27.1-py2.py3-none-any.whl (63 kB)
+Requirement already satisfied: dataclasses in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from ccimport<0.4.0->spconv-cu111==2.1.25) (0.8)
+Collecting contextvars
+  Downloading contextvars-2.4.tar.gz (9.6 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting portalocker>=2.3.2
+  Downloading portalocker-2.7.0-py2.py3-none-any.whl (15 kB)
+Collecting lark>=1.0.0
+  Downloading lark-1.1.9-py3-none-any.whl (111 kB)
+Collecting zipp>=0.5
+  Downloading zipp-3.6.0-py3-none-any.whl (5.3 kB)
+Requirement already satisfied: typing-extensions>=3.6.4 in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from importlib-metadata>=2.0->ccimport<0.4.0->spconv-cu111==2.1.25) (4.1.1)
+Collecting h5py
+  Downloading h5py-3.1.0-cp36-cp36m-manylinux1_x86_64.whl (4.0 MB)
+Collecting google-auth<2,>=1.6.3
+  Downloading google_auth-1.35.0-py2.py3-none-any.whl (152 kB)
+Requirement already satisfied: setuptools>=41.0.0 in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from tensorboard<2.1.0,>=2.0.0->tensorflow-gpu==2.0.0->waymo-open-dataset-tf-2-0-0==1.3.1) (58.0.4)
+Collecting markdown>=2.6.8
+  Downloading Markdown-3.3.7-py3-none-any.whl (97 kB)
+Collecting google-auth-oauthlib<0.5,>=0.4.1
+  Downloading google_auth_oauthlib-0.4.6-py2.py3-none-any.whl (18 kB)
+Collecting werkzeug>=0.11.15
+  Downloading Werkzeug-2.0.3-py3-none-any.whl (289 kB)
+Collecting idna<4,>=2.5
+  Downloading idna-3.10-py3-none-any.whl (70 kB)
+Collecting charset-normalizer~=2.0.0
+  Downloading charset_normalizer-2.0.12-py3-none-any.whl (39 kB)
+Collecting urllib3<1.27,>=1.21.1
+  Downloading urllib3-1.26.20-py2.py3-none-any.whl (144 kB)
+Collecting certifi>=2017.4.17
+  Downloading certifi-2025.4.26-py3-none-any.whl (159 kB)
+Collecting immutables>=0.9
+  Downloading immutables-0.19-cp36-cp36m-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (116 kB)
+Collecting pyasn1-modules>=0.2.1
+  Downloading pyasn1_modules-0.3.0-py2.py3-none-any.whl (181 kB)
+Collecting cachetools<5.0,>=2.0.0
+  Downloading cachetools-4.2.4-py3-none-any.whl (10 kB)
+Collecting rsa<5,>=3.1.4
+  Downloading rsa-4.9.1-py3-none-any.whl (34 kB)
+Collecting requests-oauthlib>=0.7.0
+  Downloading requests_oauthlib-2.0.0-py2.py3-none-any.whl (24 kB)
+Collecting cached-property
+  Downloading cached_property-1.5.2-py2.py3-none-any.whl (7.6 kB)
+Collecting pyasn1<0.6.0,>=0.4.6
+  Downloading pyasn1-0.5.1-py2.py3-none-any.whl (84 kB)
+Collecting oauthlib>=3.0.0
+  Downloading oauthlib-3.2.2-py3-none-any.whl (151 kB)
+Building wheels for collected packages: gast, fire, termcolor, contextvars
+  Building wheel for gast (setup.py): started
+  Building wheel for gast (setup.py): finished with status 'done'
+  Created wheel for gast: filename=gast-0.2.2-py3-none-any.whl size=7554 sha256=e6694e389ec80a6a7a81ec4321ab5c8211f4dd8b4c921d24d497043885c7a3ed
+  Stored in directory: /tmp/pip-ephem-wheel-cache-8pfhecaz/wheels/19/a7/b9/0740c7a3a7d1d348f04823339274b90de25fbcd217b2ee1fbe
+  Building wheel for fire (setup.py): started
+  Building wheel for fire (setup.py): finished with status 'done'
+  Created wheel for fire: filename=fire-0.7.0-py3-none-any.whl size=114262 sha256=9beaea74596471240b6f0a1037aa956f5dbbc28643a0f4932fba641f4f99b8a5
+  Stored in directory: /tmp/pip-ephem-wheel-cache-8pfhecaz/wheels/b1/1e/57/781370e6c4341f5ce6e265af065828403f6c26b7366328d746
+  Building wheel for termcolor (setup.py): started
+  Building wheel for termcolor (setup.py): finished with status 'done'
+  Created wheel for termcolor: filename=termcolor-1.1.0-py3-none-any.whl size=4848 sha256=fb093d194c0c7b8fff32bd19fa313f4303699c6cd7ceaee0678d9caf4477abd5
+  Stored in directory: /tmp/pip-ephem-wheel-cache-8pfhecaz/wheels/93/2a/eb/e58dbcbc963549ee4f065ff80a59f274cc7210b6eab962acdc
+  Building wheel for contextvars (setup.py): started
+  Building wheel for contextvars (setup.py): finished with status 'done'
+  Created wheel for contextvars: filename=contextvars-2.4-py3-none-any.whl size=7681 sha256=824ace2ff085f8b085799df3486c134afda834d7e13d2d1f9664edf319141e44
+  Stored in directory: /tmp/pip-ephem-wheel-cache-8pfhecaz/wheels/41/11/53/911724983aa48deb94792432e14e518447212dd6c5477d49d3
+Successfully built gast fire termcolor contextvars
+Installing collected packages: urllib3, pyasn1, idna, charset-normalizer, certifi, zipp, six, rsa, requests, pyasn1-modules, oauthlib, cachetools, termcolor, requests-oauthlib, pybind11, ninja, importlib-metadata, google-auth, cached-property, werkzeug, protobuf, portalocker, markdown, lark, immutables, h5py, grpcio, google-auth-oauthlib, fire, ccimport, absl-py, wrapt, tensorflow-estimator, tensorboard, pccm, opt-einsum, keras-preprocessing, keras-applications, google-pasta, gast, contextvars, astor, tensorflow-gpu, cumm-cu111, waymo-open-dataset-tf-2-0-0, spconv-cu111
+Successfully installed absl-py-1.4.0 astor-0.8.1 cached-property-1.5.2 cachetools-4.2.4 ccimport-0.3.7 certifi-2025.4.26 charset-normalizer-2.0.12 contextvars-2.4 cumm-cu111-0.2.9 fire-0.7.0 gast-0.2.2 google-auth-1.35.0 google-auth-oauthlib-0.4.6 google-pasta-0.2.0 grpcio-1.48.2 h5py-3.1.0 idna-3.10 immutables-0.19 importlib-metadata-4.8.3 keras-applications-1.0.8 keras-preprocessing-1.1.2 lark-1.1.9 markdown-3.3.7 ninja-1.11.1.1 oauthlib-3.2.2 opt-einsum-3.3.0 pccm-0.3.4 portalocker-2.7.0 protobuf-3.19.6 pyasn1-0.5.1 pyasn1-modules-0.3.0 pybind11-2.12.1 requests-2.27.1 requests-oauthlib-2.0.0 rsa-4.9.1 six-1.17.0 spconv-cu111-2.1.25 tensorboard-2.0.2 tensorflow-estimator-2.0.1 tensorflow-gpu-2.0.0 termcolor-1.1.0 urllib3-1.26.20 waymo-open-dataset-tf-2-0-0-1.3.1 werkzeug-2.0.3 wrapt-1.16.0 zipp-3.6.0
+
+================================================
+STAGE: Install original project requirements
+TIME: 2026-12-06T02:08:13+05:00
+================================================
+Looking in links: https://data.pyg.org/whl/torch-1.10.0+cu111.html
+Collecting opencv-python==4.6.0.66
+  Downloading opencv_python-4.6.0.66-cp36-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (60.9 MB)
+Collecting opencv-python-headless==4.6.0.66
+  Downloading opencv_python_headless-4.6.0.66-cp36-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (48.3 MB)
+Collecting pickle5
+  Downloading pickle5-0.0.12-cp36-cp36m-manylinux_2_5_x86_64.manylinux1_x86_64.whl (259 kB)
+Collecting pycocotools
+  Downloading pycocotools-2.0.7.tar.gz (24 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: numpy in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from -r requirements.txt (line 14)) (1.19.5)
+Collecting numba
+  Downloading numba-0.53.1-cp36-cp36m-manylinux2014_x86_64.whl (3.4 MB)
+Collecting tensorboardX
+  Downloading tensorboardX-2.6.2.2-py2.py3-none-any.whl (101 kB)
+Collecting easydict
+  Downloading easydict-1.15-py3-none-any.whl (7.0 kB)
+Collecting pyyaml
+  Downloading PyYAML-6.0.1-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (677 kB)
+Collecting scikit-image
+  Downloading scikit_image-0.17.2-cp36-cp36m-manylinux1_x86_64.whl (12.4 MB)
+Collecting tqdm
+  Downloading tqdm-4.64.1-py2.py3-none-any.whl (78 kB)
+Collecting pandas
+  Downloading pandas-1.1.5-cp36-cp36m-manylinux1_x86_64.whl (9.5 MB)
+Collecting tabulate
+  Downloading tabulate-0.8.10-py3-none-any.whl (29 kB)
+Collecting SharedArray
+  Downloading SharedArray-3.2.4.tar.gz (19 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting icecream
+  Downloading icecream-2.3.0-py3-none-any.whl (11 kB)
+Collecting kornia
+  Downloading kornia-0.6.8-py2.py3-none-any.whl (551 kB)
+Collecting torch_scatter
+  Downloading https://data.pyg.org/whl/torch-1.10.0%2Bcu113/torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whl (7.9 MB)
+Collecting matplotlib>=2.1.0
+  Downloading matplotlib-3.3.4-cp36-cp36m-manylinux1_x86_64.whl (11.5 MB)
+Collecting llvmlite<0.37,>=0.36.0rc1
+  Downloading llvmlite-0.36.0-cp36-cp36m-manylinux2010_x86_64.whl (25.3 MB)
+Requirement already satisfied: setuptools in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from numba->-r requirements.txt (line 15)) (58.0.4)
+Collecting packaging
+  Downloading packaging-21.3-py3-none-any.whl (40 kB)
+Collecting protobuf>=3.20
+  Downloading protobuf-4.21.0-py3-none-any.whl (291 kB)
+Collecting tifffile>=2019.7.26
+  Downloading tifffile-2020.9.3-py3-none-any.whl (148 kB)
+Collecting networkx>=2.0
+  Downloading networkx-2.5.1-py3-none-any.whl (1.6 MB)
+Collecting imageio>=2.3.0
+  Downloading imageio-2.15.0-py3-none-any.whl (3.3 MB)
+Collecting PyWavelets>=1.1.1
+  Downloading PyWavelets-1.1.1-cp36-cp36m-manylinux1_x86_64.whl (4.4 MB)
+Collecting scipy>=1.0.1
+  Downloading scipy-1.5.4-cp36-cp36m-manylinux1_x86_64.whl (25.9 MB)
+Requirement already satisfied: pillow!=7.1.0,!=7.1.1,>=4.3.0 in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from scikit-image->-r requirements.txt (line 19)) (8.4.0)
+Collecting importlib-resources
+  Downloading importlib_resources-5.4.0-py3-none-any.whl (28 kB)
+Collecting python-dateutil>=2.7.3
+  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Collecting pytz>=2017.2
+  Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Collecting colorama>=0.3.9
+  Downloading colorama-0.4.5-py2.py3-none-any.whl (16 kB)
+Collecting asttokens>=2.0.1
+  Downloading asttokens-2.4.1-py2.py3-none-any.whl (27 kB)
+Collecting icecream
+  Downloading icecream-2.2.0-py3-none-any.whl (16 kB)
+  Downloading icecream-2.1.11-py3-none-any.whl (16 kB)
+  Downloading icecream-2.1.10-py3-none-any.whl (16 kB)
+  Downloading icecream-2.1.9-py3-none-any.whl (16 kB)
+  Downloading icecream-2.1.8-py3-none-any.whl (15 kB)
+  Downloading icecream-2.1.7-py3-none-any.whl (14 kB)
+  Downloading icecream-2.1.6-py3-none-any.whl (14 kB)
+  Downloading icecream-2.1.5-py3-none-any.whl (14 kB)
+  Downloading icecream-2.1.4-py3-none-any.whl (14 kB)
+  Downloading icecream-2.1.3-py2.py3-none-any.whl (8.4 kB)
+Collecting executing>=0.3.1
+  Downloading executing-2.0.1-py2.py3-none-any.whl (24 kB)
+Collecting pygments>=2.2.0
+  Downloading Pygments-2.14.0-py3-none-any.whl (1.1 MB)
+Requirement already satisfied: torch>=1.8.1 in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from kornia->-r requirements.txt (line 25)) (1.10.0+cu111)
+Requirement already satisfied: six>=1.12.0 in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from asttokens>=2.0.1->icecream->-r requirements.txt (line 24)) (1.17.0)
+Collecting cycler>=0.10
+  Downloading cycler-0.11.0-py3-none-any.whl (6.4 kB)
+Collecting pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.3
+  Downloading pyparsing-3.1.4-py3-none-any.whl (104 kB)
+Collecting kiwisolver>=1.0.1
+  Downloading kiwisolver-1.3.1-cp36-cp36m-manylinux1_x86_64.whl (1.1 MB)
+Collecting decorator<5,>=4.3
+  Downloading decorator-4.4.2-py2.py3-none-any.whl (9.2 kB)
+Collecting tzdata
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Requirement already satisfied: dataclasses in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from torch>=1.8.1->kornia->-r requirements.txt (line 25)) (0.8)
+Requirement already satisfied: typing-extensions in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from torch>=1.8.1->kornia->-r requirements.txt (line 25)) (4.1.1)
+Requirement already satisfied: zipp>=3.1.0 in /home/khanh/dsert-build/env/lib/python3.6/site-packages (from importlib-resources->tqdm->-r requirements.txt (line 20)) (3.6.0)
+WARNING: The candidate selected for download or install is a yanked version: 'protobuf' candidate (version 4.21.0 at https://files.pythonhosted.org/packages/27/82/986065ef305c0989c99d8ef3f29e58a03fac6e64bb2c36ffe64500cc6955/protobuf-4.21.0-py3-none-any.whl#sha256=4e78116673ba04e01e563f6a9cca2c72db0be8a3e1629094816357e81cc39d36 (from https://pypi.org/simple/protobuf/))
+Reason for being yanked: Required python version not configured correctly (https://github.com/protocolbuffers/protobuf/issues/10076)
+Building wheels for collected packages: pycocotools, SharedArray
+  Building wheel for pycocotools (pyproject.toml): started
+  Building wheel for pycocotools (pyproject.toml): finished with status 'error'
+  ERROR: Command errored out with exit status 1:
+   command: /home/khanh/dsert-build/env/bin/python /home/khanh/dsert-build/env/lib/python3.6/site-packages/pip/_vendor/pep517/in_process/_in_process.py build_wheel /tmp/tmp1v6i7a_1
+       cwd: /tmp/pip-install-vlfnxy_l/pycocotools_50f39b341a8143029818cca21eff08c2
+  Complete output (26 lines):
+  running bdist_wheel
+  running build
+  running build_py
+  creating build
+  creating build/lib.linux-x86_64-3.6
+  creating build/lib.linux-x86_64-3.6/pycocotools
+  copying pycocotools/__init__.py -> build/lib.linux-x86_64-3.6/pycocotools
+  copying pycocotools/mask.py -> build/lib.linux-x86_64-3.6/pycocotools
+  copying pycocotools/coco.py -> build/lib.linux-x86_64-3.6/pycocotools
+  copying pycocotools/cocoeval.py -> build/lib.linux-x86_64-3.6/pycocotools
+  running build_ext
+  Compiling pycocotools/_mask.pyx because it changed.
+  [1/1] Cythonizing pycocotools/_mask.pyx
+  building 'pycocotools._mask' extension
+  creating build/temp.linux-x86_64-3.6
+  creating build/temp.linux-x86_64-3.6/pycocotools
+  creating build/temp.linux-x86_64-3.6/common
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -I/tmp/pip-build-env-7buw14hv/overlay/lib/python3.6/site-packages/numpy/core/include -I./common -I/home/khanh/dsert-build/env/include/python3.6m -c pycocotools/_mask.c -o build/temp.linux-x86_64-3.6/pycocotools/_mask.o -Wno-cpp -Wno-unused-function -std=c99
+  In file included from pycocotools/_mask.c:47:
+  /home/khanh/dsert-build/env/include/python3.6m/Python.h:39:10: fatal error: crypt.h: No such file or directory
+     39 | #include <crypt.h>
+        |          ^~~~~~~~~
+  compilation terminated.
+  /tmp/pip-build-env-7buw14hv/overlay/lib/python3.6/site-packages/Cython/Compiler/Main.py:381: FutureWarning: Cython directive 'language_level' not set, using '3str' for now (Py3). This has changed from earlier releases! File: /tmp/pip-install-vlfnxy_l/pycocotools_50f39b341a8143029818cca21eff08c2/pycocotools/_mask.pyx
+    tree = Parsing.p_module(s, pxd, full_module_name)
+  error: command '/home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc' failed with exit status 1
+  ----------------------------------------
+  ERROR: Failed building wheel for pycocotools
+  Building wheel for SharedArray (pyproject.toml): started
+  Building wheel for SharedArray (pyproject.toml): finished with status 'error'
+  ERROR: Command errored out with exit status 1:
+   command: /home/khanh/dsert-build/env/bin/python /home/khanh/dsert-build/env/lib/python3.6/site-packages/pip/_vendor/pep517/in_process/_in_process.py build_wheel /tmp/tmpnygf3i5j
+       cwd: /tmp/pip-install-vlfnxy_l/sharedarray_3e33784bb2a246879a665a2236f6a7fd
+  Complete output (14 lines):
+  running bdist_wheel
+  running build
+  running build_ext
+  building 'SharedArray' extension
+  creating build
+  creating build/temp.linux-x86_64-3.6
+  creating build/temp.linux-x86_64-3.6/src
+  /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -I/tmp/pip-build-env-_1gxno3t/overlay/lib/python3.6/site-packages/numpy/core/include -I/home/khanh/dsert-build/env/include/python3.6m -c ./src/shared_array_list.c -o build/temp.linux-x86_64-3.6/./src/shared_array_list.o
+  In file included from ./src/shared_array_list.c:28:
+  /home/khanh/dsert-build/env/include/python3.6m/Python.h:39:10: fatal error: crypt.h: No such file or directory
+     39 | #include <crypt.h>
+        |          ^~~~~~~~~
+  compilation terminated.
+  error: command '/home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc' failed with exit status 1
+  ----------------------------------------
+  ERROR: Failed building wheel for SharedArray
+Failed to build pycocotools SharedArray
+ERROR: Could not build wheels for pycocotools, SharedArray, which is required to install pyproject.toml-based projects
+BUILD FAILED at line 97

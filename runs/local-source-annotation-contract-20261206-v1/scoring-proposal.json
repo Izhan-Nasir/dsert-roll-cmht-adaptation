@@ -1,0 +1,12 @@
+{
+  "status": "pending_scientific_approval",
+  "source": {"frames": 352, "sequences": 22, "revision": "a8e1162b1cc5c95e50ff2020d206af965758ddef", "modes": ["S5", "SE", "SER"]},
+  "target": {"frames": 8996, "excluded": 17, "event": "suppressed_all_drives", "radar": "retain_unscaled_original_vr_dusk_only"},
+  "class": {"source": ["Vehicle"], "target": ["Car", "Truck", "Van", "Bus", "LongVehicle"], "prediction": "Vehicle"},
+  "region": {"frame": "native_lidar", "coordinate": "box_center", "x_min_m": 0, "absolute_azimuth_max_deg": 35, "horizontal_radius_max_m": 70, "inclusive": true, "identical_gt_prediction_mask": true, "evaluator_fov_filter": false},
+  "evaluation": {"detector_commit": "158d3e1dce94ce804405ffbc2291351231431541", "waymo_open_dataset_tf_2_0_0": "1.3.1", "matcher": "Hungarian", "box_type": "3D", "vehicle_iou": 0.5, "raw_difficulty": 0, "output_difficulty_level": 1, "points_per_box_cutoff": null, "original_score_thresholds_nms_and_evaluator_score_cuts": true, "no_eligible_gt": "unestimable", "gt_present_no_predictions": "AP_zero", "retain_empty_frames": true, "units": "AP percentage points"},
+  "orientation": {"primary": "released_yaw", "keep_original_orientation": true, "tail_threshold_m_pending": 0.1, "tail_statistic": "max_corresponding_3d_corner_displacement", "sensitivity": "paired_same_minimal_diagnostic_matcher_all_gt_yaw_vs_full_rotation_for_tail_gt_only"},
+  "bootstrap": {"replicates": 1000, "seed": 2026, "interval": "percentile_95", "source_unit": "whole_sequence_paired_across_source_modes_and_same_draw_for_all_target_contrasts", "target_unit": "ordered_eligible_frame_blocks_within_each_drive_and_recording_segment", "target_block_frames": 100, "sensitivity_block_frames": [50, 200], "dusk_lidar_gap_ticks_strictly_greater_than": 200, "night_missing_lidar_id_starts_segment": true, "eligibility_exclusion_alone_starts_segment": false, "keep_partial_blocks": true, "paired_frozen_adapted_and_orientation": true, "new_evaluator_ids_for_duplicates": true, "aggregate": "fixed_equal_drive_mean", "record_unestimable_replicates": true},
+  "proposal_recall": {"class_agnostic_proposals": true, "gt": "eligible_vehicle", "rank_by": "original_proposal_score", "max_per_frame": 100, "iou_3d_min": 0.5},
+  "contrasts": {"primary_drop": "S5-Z_d", "dusk": ["S5-SE", "SE-Z_d"], "night": ["S5-SER", "SER-Z_d"], "recovery": "A_m,d-Z_d", "remaining_gap": "S5-A_m,d", "percent_loss_recovered": "100*(A_m,d-Z_d)/(S5-Z_d) only when estimated drop and entire CI are positive"}
+}

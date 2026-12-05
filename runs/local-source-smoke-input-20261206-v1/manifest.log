@@ -1,0 +1,2 @@
+{"actual_window": [67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82], "bytes": 125544, "errors": [], "expected_sha256": "b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674", "frames": 352, "seconds": 13.789, "sequences": 22, "sha256": "b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674", "stage": "manifest"}
+Exit status: 0

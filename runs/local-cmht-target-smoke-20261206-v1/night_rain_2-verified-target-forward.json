@@ -1,0 +1,140 @@
+{
+  "calibration_verified": true,
+  "detector_executed": true,
+  "drive": "night_rain_2",
+  "end_to_end_seconds": 9.698180149000109,
+  "flags": {
+    "suppress_event": true,
+    "suppress_radar": true
+  },
+  "hashes": {
+    "livox_path": "822511d134d47e8ddb233ec47fd4555cf6cfdf10a2063a631ebc2985a05e9296",
+    "rgb_left_path": "a3bcf6c4cc9cf954f6d326b4b8749cbd1a6cefea0be717feb979bfa3db5e9b54",
+    "thermal_left_path": "cf145ed93123aabc462513e2c950ce3aa820f9ba6c20da2be42684c9be51844d"
+  },
+  "initialization_seconds": 8.563780919999772,
+  "input_seconds": 0.10166007800035004,
+  "original_classes": [
+    "Car"
+  ],
+  "original_frame": 326,
+  "parameter_checks": "deferred with detector execution",
+  "point_features": {
+    "points": {
+      "attribute_min_max": [
+        0.0,
+        255.0
+      ],
+      "count": 29667,
+      "order": [
+        "batch",
+        "x",
+        "y",
+        "z",
+        "intensity"
+      ]
+    },
+    "points_radar": {
+      "attribute_min_max": [],
+      "count": 0,
+      "order": [
+        "batch",
+        "x",
+        "y",
+        "z",
+        "doppler"
+      ]
+    }
+  },
+  "processed_gt_count": 1,
+  "raw_annotation_sha256": "170b245f68081bad23c11b5cc7adc54146fd7be522fb50a140fa83969b53a240",
+  "source_gt_count": 1,
+  "state_after": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+  "state_before": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+  "state_unchanged": true,
+  "tensors": {
+    "extrinsic.camera_0": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        1,
+        4,
+        4
+      ]
+    },
+    "extrinsic.camera_1": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        1,
+        4,
+        4
+      ]
+    },
+    "gt_boxes": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1,
+        1,
+        8
+      ]
+    },
+    "images.camera_0": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1,
+        3,
+        320,
+        480
+      ]
+    },
+    "images.camera_1": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1,
+        3,
+        512,
+        640
+      ]
+    },
+    "intrinsic.camera_0": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        1,
+        3,
+        3
+      ]
+    },
+    "intrinsic.camera_1": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        1,
+        3,
+        3
+      ]
+    },
+    "points": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        29667,
+        5
+      ]
+    },
+    "points_radar": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        0,
+        5
+      ]
+    }
+  },
+  "vehicle_count": 1,
+  "vehicle_in_proposed_region": 1
+}

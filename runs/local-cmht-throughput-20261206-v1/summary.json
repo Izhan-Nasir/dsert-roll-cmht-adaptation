@@ -1,0 +1,185 @@
+{
+  "0": {
+    "first_input_seconds": 0.14212672699977702,
+    "frames": 16,
+    "full_fps": 0.5244182235332677,
+    "host_peak_rss_kib": 8436744,
+    "model_init_seconds": 10.773336620999544,
+    "peak_allocated_bytes": 776962560,
+    "peak_reserved_bytes": 864026624,
+    "process_cpu_percent": 86,
+    "process_seconds": 30.51,
+    "state_digest": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+    "steady_active_gpu": {
+      "at_least_80_percent": 0.0,
+      "compute": {
+        "mean": 51.214285714285715,
+        "median": 50.5,
+        "p95": 55.75,
+        "peak": 59
+      },
+      "device_vram_peak_mib": 5038,
+      "memory_activity": {
+        "mean": 20.642857142857142,
+        "median": 21.0,
+        "p95": 22.7,
+        "peak": 24
+      },
+      "samples": 14
+    },
+    "steady_cpu_percent": 107.45694818304842,
+    "steady_fps": 5.940308039455198,
+    "steady_frames": 12,
+    "steady_gpu": {
+      "at_least_80_percent": 0.0,
+      "compute": {
+        "mean": 51,
+        "median": 50.5,
+        "p95": 59.0,
+        "peak": 59
+      },
+      "device_vram_peak_mib": 5038,
+      "memory_activity": {
+        "mean": 20.55,
+        "median": 21.0,
+        "p95": 24.0,
+        "peak": 24
+      },
+      "samples": 20
+    },
+    "steady_seconds": 2.0200972610000463,
+    "timings": {
+      "consumer_seconds": {
+        "mean": 0.11891048066687897,
+        "median": 0.11426134500015905,
+        "p95": 0.14131769334981073,
+        "peak": 0.14138620300036564
+      },
+      "forward_seconds": {
+        "mean": 0.11384315908329275,
+        "median": 0.10967308149974997,
+        "p95": 0.13690695354989657,
+        "peak": 0.137539815999844
+      },
+      "input_seconds": {
+        "mean": 0.04893952349993924,
+        "median": 0.0471727109998028,
+        "p95": 0.05714265309989059,
+        "peak": 0.057968201999756275
+      },
+      "queue_wait_seconds": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "peak": 0.0
+      },
+      "transfer_seconds": {
+        "mean": 0.0025209864170392393,
+        "median": 0.0021521440003198222,
+        "p95": 0.004333531350221163,
+        "peak": 0.0058459339998080395
+      },
+      "validate_and_write_seconds": {
+        "mean": 0.0025463351665469722,
+        "median": 0.0025743559999682475,
+        "p95": 0.0031162545502411375,
+        "peak": 0.0032220080011029495
+      }
+    },
+    "warm_pass_seconds": 1.2158008139995218
+  },
+  "2": {
+    "first_input_seconds": 0.09497347999968042,
+    "frames": 16,
+    "full_fps": 0.602182913059842,
+    "host_peak_rss_kib": 9423724,
+    "model_init_seconds": 8.953506096999263,
+    "peak_allocated_bytes": 776962560,
+    "peak_reserved_bytes": 864026624,
+    "process_cpu_percent": 101,
+    "process_seconds": 26.57,
+    "state_digest": "c71e07a0f5d034782e97083a95edec22e0e589f4847210a9a716465839db7651",
+    "steady_active_gpu": {
+      "at_least_80_percent": 0.0,
+      "compute": {
+        "mean": 51.73684210526316,
+        "median": 51,
+        "p95": 57.0,
+        "peak": 57
+      },
+      "device_vram_peak_mib": 5019,
+      "memory_activity": {
+        "mean": 20.94736842105263,
+        "median": 21,
+        "p95": 24.0,
+        "peak": 24
+      },
+      "samples": 19
+    },
+    "steady_cpu_percent": 127.40220551134139,
+    "steady_fps": 6.273737866813511,
+    "steady_frames": 12,
+    "steady_gpu": {
+      "at_least_80_percent": 0.0,
+      "compute": {
+        "mean": 51.73684210526316,
+        "median": 51,
+        "p95": 57.0,
+        "peak": 57
+      },
+      "device_vram_peak_mib": 5019,
+      "memory_activity": {
+        "mean": 20.94736842105263,
+        "median": 21,
+        "p95": 24.0,
+        "peak": 24
+      },
+      "samples": 19
+    },
+    "steady_seconds": 1.9127353189996938,
+    "timings": {
+      "consumer_seconds": {
+        "mean": 0.15890474475008887,
+        "median": 0.15835102699929848,
+        "p95": 0.18729045905020028,
+        "peak": 0.19149737000043388
+      },
+      "forward_seconds": {
+        "mean": 0.15094968700016884,
+        "median": 0.15112965250045818,
+        "p95": 0.1764343084502798,
+        "peak": 0.17804277300092508
+      },
+      "input_seconds": {
+        "mean": 0.09165066883345692,
+        "median": 0.08681256000090798,
+        "p95": 0.12814984834940332,
+        "peak": 0.12913616500009084
+      },
+      "queue_wait_seconds": {
+        "mean": 7.58399983169511e-06,
+        "median": 7.109499165380839e-06,
+        "p95": 9.60990009843954e-06,
+        "peak": 9.83099926088471e-06
+      },
+      "transfer_seconds": {
+        "mean": 0.0049693992499063215,
+        "median": 0.004600432499501039,
+        "p95": 0.008897270800116527,
+        "peak": 0.010738683999079512
+      },
+      "validate_and_write_seconds": {
+        "mean": 0.002985658500013718,
+        "median": 0.0025320794993604068,
+        "p95": 0.005208882750503104,
+        "peak": 0.008156121000865824
+      }
+    },
+    "warm_pass_seconds": 0.8839335089996894
+  },
+  "absolute_peak_device_vram_mib": 5038,
+  "relative_percent": {
+    "end_to_end": 14.828754234098618,
+    "steady": 5.613005674852056
+  }
+}

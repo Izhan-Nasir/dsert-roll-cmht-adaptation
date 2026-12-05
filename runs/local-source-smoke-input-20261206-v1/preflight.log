@@ -1,0 +1,6 @@
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+/dev/sdd       1081101176832 288516374528 737592446976  29% /
+D:\             629145595904 337084248064 292061347840  54% /mnt/d
+dead71ed74a315050544a9e9f667f43c65f1ce93
+158d3e1dce94ce804405ffbc2291351231431541
+6829083817 /home/khanh/dsert-build/detector-v2/dsert-detector-env-cuda111-sm86.tar.gz

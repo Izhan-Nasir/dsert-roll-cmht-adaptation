@@ -1,0 +1,17 @@
+{
+  "raw_count": 982,
+  "source_fields": [
+    "x",
+    "y",
+    "z",
+    "vr"
+  ],
+  "raw_doppler_min_median_max": [
+    -2.9145,
+    -2.3846,
+    -0.7949
+  ],
+  "converted_xyz_and_velocity_equal_to_raw_float32": true,
+  "model_batch_count": 964,
+  "sign_and_units_verified": false
+}

@@ -1,0 +1,23 @@
+2026-12-06 03:34:04.234341: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcuda.so.1
+2026-12-06 03:34:04.278332: E tensorflow/stream_executor/cuda/cuda_driver.cc:318] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+2026-12-06 03:34:04.278388: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:156] kernel driver does not appear to be running on this host (DESKTOP-0QM9GQU): /proc/driver/nvidia/version does not exist
+2026-12-06 03:34:04.279041: I tensorflow/core/platform/cpu_feature_guard.cc:142] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+2026-12-06 03:34:04.289277: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 3686400000 Hz
+2026-12-06 03:34:04.290341: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x59b2e8effa10 executing computations on platform Host. Devices:
+2026-12-06 03:34:04.290393: I tensorflow/compiler/xla/service/service.cc:175]   StreamExecutor device (0): Host, Default Version
+2026-12-06 03:34:04.302833: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 3 predicted boxes.
+2026-12-06 03:34:04.302881: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [3,7][3]
+2026-12-06 03:34:04.302899: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [3,7][3]
+2026-12-06 03:34:04.305464: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 03:34:04.306229: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 0 predicted boxes.
+2026-12-06 03:34:04.306248: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [0,7][0]
+2026-12-06 03:34:04.306251: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 03:34:04.307315: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 03:34:04.307928: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 2 predicted boxes.
+2026-12-06 03:34:04.307942: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [2,7][2]
+2026-12-06 03:34:04.307948: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [2,7][2]
+2026-12-06 03:34:04.309000: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 03:34:04.309565: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 2 predicted boxes.
+2026-12-06 03:34:04.309578: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [2,7][2]
+2026-12-06 03:34:04.309583: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [4,7][4]
+2026-12-06 03:34:04.310649: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.

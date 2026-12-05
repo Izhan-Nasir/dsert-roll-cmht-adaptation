@@ -1,0 +1,53 @@
+{
+  "artifact_bytes": 1322,
+  "artifact_sha256": "1cc85a075dfebe5deee7fef2a1bd212ac4b32163e8a323b057555a78aebb3d51",
+  "autocast": false,
+  "classes": {
+    "Vehicle": 2
+  },
+  "count": 2,
+  "dtype": "FP32",
+  "elapsed_seconds": 0.2867313880005895,
+  "final_shapes": {
+    "pred_boxes": [
+      2,
+      7
+    ],
+    "pred_labels": [
+      2
+    ],
+    "pred_scores": [
+      2
+    ]
+  },
+  "finite_outputs": true,
+  "finite_proposals": true,
+  "frame": 67,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "gpu_memory_used_after_bytes": 3467116544,
+  "initial_free_bytes": 8106541056,
+  "peak_allocated_bytes": 685193728,
+  "peak_reserved_bytes": 801112064,
+  "proposal_count": 2,
+  "proposal_shape": [
+    1,
+    2,
+    7
+  ],
+  "roi_label_shape": [
+    1,
+    2
+  ],
+  "roi_score_shape": [
+    1,
+    2
+  ],
+  "setup_peak_reserved_bytes": 513802240,
+  "software": {
+    "cuda": "11.1",
+    "cudnn": 8005,
+    "torch": "1.10.0+cu111"
+  },
+  "tf32": false,
+  "total_bytes": 10736893952
+}

@@ -1,0 +1,14 @@
++ /home/khanh/dsert-build/env/bin/python /home/khanh/dsert-build/detector-v2-source/detection/tools/preprocess_event_voxel.py --data-root /home/khanh/dsert-build/private-source-smoke-20261206-v1/sample/processed_data --side L --workers 1
+Sequences : 1 (under /home/khanh/dsert-build/private-source-smoke-20261206-v1/sample/processed_data)
+Sides     : ['L']
+Voxel     : 5 bins x 704 H x 1152 W
+Workers   : 1
+Overwrite : False
+
+sequences:   0%|          | 0/1 [00:00<?, ?it/s]sequences: 100%|██████████| 1/1 [00:00<00:00,  3.91it/s]sequences: 100%|██████████| 1/1 [00:00<00:00,  3.91it/s]
+
+Wrote 1 voxel files, skipped 0 existing.
+
+real	0m0.525s
+user	0m0.560s
+sys	0m0.955s

@@ -1,0 +1,61 @@
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/build/temp.linux-x86_64-3.6/build.ninja
+ninja_required_version = 1.3
+cxx = /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++
+nvcc = /home/khanh/dsert-build/cuda-11.1/bin/nvcc
+
+cflags = -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -DWITH_CUDA -I/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/src -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c
+post_cflags = -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=MultiScaleDeformableAttention -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+cuda_cflags = -DWITH_CUDA -I/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/src -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c
+cuda_post_cflags = -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=MultiScaleDeformableAttention -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_86,code=sm_86 -ccbin /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -std=c++14
+ldflags = 
+
+rule compile
+  command = $cxx -MMD -MF $out.d $cflags -c $in -o $out $post_cflags
+  depfile = $out.d
+  deps = gcc
+
+rule cuda_compile
+  depfile = $out.d
+  deps = gcc
+  command = $nvcc  $cuda_cflags -c $in -o $out $cuda_post_cflags
+
+
+
+build /home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/build/temp.linux-x86_64-3.6/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/src/vision.o: compile /home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/src/vision.cpp
+build /home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/build/temp.linux-x86_64-3.6/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/src/cpu/ms_deform_attn_cpu.o: compile /home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/src/cpu/ms_deform_attn_cpu.cpp
+build /home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/build/temp.linux-x86_64-3.6/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/src/cuda/ms_deform_attn_cuda.o: cuda_compile /home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/ops/src/cuda/ms_deform_attn_cuda.cu
+
+
+
+
+
+/home/khanh/dsert-build/detector-v2-source/utils/build/temp.linux-x86_64-3.6/build.ninja
+ninja_required_version = 1.3
+cxx = /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-c++
+nvcc = /home/khanh/dsert-build/cuda-11.1/bin/nvcc
+
+cflags = -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -fPIC -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c
+post_cflags = -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=deform_conv_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++14
+cuda_cflags = -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/torch/csrc/api/include -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/TH -I/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/include/THC -I/home/khanh/dsert-build/cuda-11.1/include -I/home/khanh/dsert-build/env/include/python3.6m -c
+cuda_post_cflags = -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=deform_conv_cuda -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_86,code=sm_86 -ccbin /home/khanh/dsert-build/env/bin/x86_64-conda-linux-gnu-cc -std=c++14
+ldflags = 
+
+rule compile
+  command = $cxx -MMD -MF $out.d $cflags -c $in -o $out $post_cflags
+  depfile = $out.d
+  deps = gcc
+
+rule cuda_compile
+  depfile = $out.d
+  deps = gcc
+  command = $nvcc  $cuda_cflags -c $in -o $out $cuda_post_cflags
+
+
+
+build /home/khanh/dsert-build/detector-v2-source/utils/build/temp.linux-x86_64-3.6/al3d_utils/ops/dcn/src/deform_conv_cuda.o: compile /home/khanh/dsert-build/detector-v2-source/utils/al3d_utils/ops/dcn/src/deform_conv_cuda.cpp
+build /home/khanh/dsert-build/detector-v2-source/utils/build/temp.linux-x86_64-3.6/al3d_utils/ops/dcn/src/deform_conv_cuda_kernel.o: cuda_compile /home/khanh/dsert-build/detector-v2-source/utils/al3d_utils/ops/dcn/src/deform_conv_cuda_kernel.cu
+
+
+
+
+

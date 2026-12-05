@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "platform": "Ubuntu 24.04 WSL2",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "vram_mib": 10240,
+  "compute_capability": "8.6",
+  "python": "3.6.15",
+  "pip": "21.3.1",
+  "gcc": "9.5.0",
+  "cuda_toolkit": "11.1.1",
+  "nvcc": "11.1.105",
+  "cpu_compile_test": "passed",
+  "environment_restore_test": "passed",
+  "cuda_install_exit_code": 0,
+  "cuda_kernel_exit_code": 0,
+  "environment_archive_bytes": 287186662,
+  "environment_archive_sha256": "61e8110aca796f74ee6ec881a8da19ca3b2de277049db388b3a1fc75f602e080",
+  "cuda_installer_sha256": "3eae6727086024925ebbcef3e9a45ad379d8490768fd00f9c2d8b6fd9cd8dd8f",
+  "detector_compiled": false,
+  "detector_inference_verified": false,
+  "state": "toolchain_verified"
+}

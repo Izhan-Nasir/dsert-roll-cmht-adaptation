@@ -1,0 +1,14 @@
+2026-12-06T02:54:30+05:00
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+D:\             629145595904 324501336064 304644259840  52% /mnt/d
+C:\             393038786560 277892481024 115146305536  71% /mnt/c
+/dev/sdd       1081101176832 276270923776 749837897728  27% /
+-rwxrwxrwx 1 khanh khanh 261G Dec  6 02:54 /mnt/d/WSL/Ubuntu2404/ext4.vhdx
+2026-12-06T02:55:29+05:00
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+D:\             629145595904 333527478272 295618117632  54% /mnt/d
+/dev/sdd       1081101176832 286130466816 739978354688  28% /
+2026-12-06T02:58:11+05:00
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+D:\             629145595904 337084248064 292061347840  54% /mnt/d
+/dev/sdd       1081101176832 288516358144 737592463360  29% /

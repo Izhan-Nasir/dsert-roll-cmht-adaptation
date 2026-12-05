@@ -1,0 +1,10 @@
+===== PYTHON AND SSL =====
+3.6.15 | packaged by conda-forge | (default, Dec  3 2021, 18:49:41) 
+[GCC 9.4.0]
+===== PYTHON HEADER COMPILATION =====
+===== NATIVE CUDA COMPILATION =====
+===== PYTORCH CUDA =====
+PyTorch CUDA: PASS
+===== PACKAGE INTEGRITY =====
+No broken requirements found.
+ALL REGRESSION TESTS: PASS

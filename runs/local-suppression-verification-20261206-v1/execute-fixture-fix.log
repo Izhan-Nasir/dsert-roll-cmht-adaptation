@@ -1,0 +1,11 @@
+dead71ed74a315050544a9e9f667f43c65f1ce93
+158d3e1dce94ce804405ffbc2291351231431541
+               total        used        free      shared  buff/cache   available
+Mem:     16685137920   625766400 12288671744     2760704  4027990016 16059371520
+Swap:     4294967296    29544448  4265422848
+name, memory.total [MiB], memory.used [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 3080, 10240 MiB, 2792 MiB, 7262 MiB
++ for state in "$@"
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-suppression-verification-20261206-v1/SE-fixture-fix-process.log' /home/khanh/dsert-build/env/bin/python -u '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-suppression-verification-20261206-v1/verify.py' SE /home/khanh/dsert-build/private-source-smoke-20261206-v1/suppression-v1-SE-fixture-fix
++ for state in "$@"
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-suppression-verification-20261206-v1/SER-fixture-fix-process.log' /home/khanh/dsert-build/env/bin/python -u '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-suppression-verification-20261206-v1/verify.py' SER /home/khanh/dsert-build/private-source-smoke-20261206-v1/suppression-v1-SER-fixture-fix

@@ -1,0 +1,2 @@
+ M detection/al3d_det/version.py
+ M utils/al3d_utils/version.py

@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "scripts/convert_cmht_geometry.py", line 316, in <module>
+    main()
+  File "scripts/convert_cmht_geometry.py", line 312, in main
+    (args.evidence/"geometry.json").write_text(json.dumps(receipt,indent=2,allow_nan=False)+"\n")
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 430, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 404, in _iterencode_dict
+    yield from chunks
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 404, in _iterencode_dict
+    yield from chunks
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 404, in _iterencode_dict
+    yield from chunks
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 404, in _iterencode_dict
+    yield from chunks
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 437, in _iterencode
+    o = _default(o)
+  File "/home/khanh/dsert-build/env/lib/python3.6/json/encoder.py", line 180, in default
+    o.__class__.__name__)
+TypeError: Object of type 'int64' is not JSON serializable

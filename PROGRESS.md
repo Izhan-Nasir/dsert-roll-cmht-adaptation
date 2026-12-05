@@ -110,3 +110,362 @@ The collaborator attached the private producer in the Kaggle UI and reported nam
 GitHub main and private Kaggle progress snapshot v1 contain the notebook sources and planning records at commit `2f80c0b3fd270be783808e31d95f012e81ca4732`. Kaggle verified the archive checksum and every ZIP member. The receipt records the immutable version ID, digest and 14 files. At milestone end push the small run records and generate a new private snapshot of the pushed revision. [First verified snapshot](https://www.kaggle.com/code/izhannasir/dsert-cmht-progress-snapshots?scriptVersionId=378539002) · [Recovery and hardware receipt](runs/progress-backup-20261205/verification.json)
 
 The A100 notebook request was accepted, but yielded no hardware report during the short allocation check. Cancellation was acknowledged. The T4 request provisioned two Tesla T4 GPUs, each with 15,360 MiB, compute capability 7.5. An FP32 operation completed on each device in the stock Kaggle image. Quota immediately afterward showed 26.612 GPU seconds used and zero reserved. Request `NvidiaTeslaT4` as the verified fallback, and check stronger available shapes when detector work is authorized. Select the fastest compatible configuration by measured frames/s and update time with precision held fixed. The pinned legacy stack and detector have not been benchmarked. [T4 hardware probe](https://www.kaggle.com/code/izhannasir/dsert-cmht-t4-availability?scriptVersionId=378539774)
+
+## 2026-12-06 - Local toolchain verification
+
+Sameer's local WSL2 environment successfully provisioned
+Python 3.6.15, GCC/G++ 9.5.0 and CUDA Toolkit 11.1.1.
+
+CPU compilation, environment restoration and the CUDA
+kernel verification passed. The CUDA probe was compiled
+for sm_86 and executed on an RTX 3080.
+
+Evidence: runs/local-toolchain-20261206/summary.json
+
+Detector compilation, checkpoint loading and real-frame
+FP32 inference remain pending.
+
+## 2026-12-06 - Local detector build v1
+
+Build exit code: 1.
+
+Passed:
+- Pinned upstream checkout.
+- PyTorch 1.10.0+cu111 installation.
+- torchvision 0.11.0+cu111 installation.
+- PyTorch CUDA tensor verification.
+- spconv and Waymo package installation.
+
+Failure:
+- Original project requirements.
+- pycocotools and SharedArray wheel compilation.
+- Missing crypt.h referenced by Python.h.
+
+Additional compatibility concerns:
+- CUDA 11.3 torch_scatter wheel selected.
+- Yanked protobuf 4.21.0 selected.
+
+Evidence: runs/local-detector-build-v1/build.log
+
+No detector inference or training performed.
+
+## 2026-12-06 - Local detector diagnostic retry
+
+- Installed libxcrypt 4.4.38.
+- Recovered missing crypt.h.
+- Python header compilation passed (exit 0).
+- Requirements retry failed with HTTP 404 for the
+  proposed CUDA 11.1 torch_scatter wheel URL.
+- Existing package dependency check passed.
+- Remaining requirements were not installed.
+
+Proposed repair:
+Compile torch_scatter 2.0.9 from source using
+the verified CUDA 11.1.1 and GCC 9.5.0 toolchain.
+
+Evidence: runs/local-detector-retry-v1/
+
+## 2026-12-06 - torch_scatter source build v1
+
+Source: torch_scatter 2.0.9, SHA-256 verified.
+Build exit code: 1.
+
+Host C++ compilation progressed successfully.
+CUDA compilation failed in segment_csr_cuda.cu.
+
+Error:
+linux/types.h: expected initializer before __s128.
+
+Suspected cause:
+Legacy NVCC 11.1 incompatibility with modern
+Conda Linux 6.12 development headers.
+
+Evidence: runs/local-scatter-build-v1/
+
+No detector inference or training performed.
+
+## 2026-12-06 - Local sysroot compatibility repair
+
+Changed isolated compiler development packages:
+- kernel-headers_linux-64: 6.12.0 -> 3.10.0
+- sysroot_linux-64: 2.39 -> 2.17
+
+Previously failing CUDA header probe now passes.
+
+Regression tests passed:
+- Python and SSL.
+- Python header compilation.
+- Native CUDA compilation and execution.
+- PyTorch CUDA execution.
+- pip dependency integrity.
+
+Evidence: runs/local-sysroot-repair-v1/
+
+Full torch_scatter compilation remains pending.
+
+## 2026-12-06 - torch_scatter source build v2
+
+The existing v2 log shows that NVCC compiled the previously failing
+segment_csr_cuda.cu for sm_86. The first shared-library link failed
+with linker exit status 1 and pip reported wheel build failure.
+The enclosing build exit code was absent from the log.
+
+Python's distutils passed --sysroot=/ to ld. The selected glibc 2.17
+libpthread linker script's absolute entries were then resolved against
+the WSL root. A standalone shared-library probe reproduced the failure.
+A build-local LDFLAGS sysroot override passed the link and dynamic-load
+probe with the original PyTorch and CUDA link libraries.
+
+No dependencies changed during diagnosis. The next full build awaits
+approval. Wheel installation and CPU/CUDA scatter checks remain pending.
+
+Evidence: [v2 build and linker probe](runs/local-scatter-build-v2/README.md).
+
+## 2026-12-06 - torch_scatter 2.0.9 installed and verified locally
+
+Build v3 passed with exit code 0 in 5m10.607s. The approved
+build-local linker sysroot override resolved the v2 pthread link error.
+The build used the verified source archive, pinned PyTorch 1.10.0+cu111,
+CUDA 11.1.1, GCC/G++ 9.5.0, and sm_86.
+
+- Wheel: torch_scatter-2.0.9-cp36-cp36m-linux_x86_64.whl
+- Size: 1,776,588 bytes
+- SHA-256: b5839db81c47280bbfc316f3356e54317063589bab708ffe407b0d661b576621
+- Installed from the local wheel with --no-index and --no-deps.
+- CPU and RTX 3080 CUDA scatter_add returned 3.0.
+- Native scatter_max returned value 2.0 at index 1 on CPU and CUDA.
+- pip check and the PyTorch CUDA tensor smoke test passed.
+- Package inventory changed only by the addition of torch_scatter 2.0.9.
+
+All torch_scatter acceptance checks passed. Evidence:
+[build log](runs/local-scatter-build-v3/build.log) and
+[verification log](runs/local-scatter-build-v3/verification.log).
+
+## 2026-12-06 - Local detector requirements resumed
+
+The requirements install exited 0 in 1m26.559s at upstream commit
+158d3e1dce94ce804405ffbc2291351231431541. The install used the existing
+protobuf 3.19.6 constraint and v3 compiler/linker configuration. A
+derived requirements file omitted the installed torch_scatter. An
+inventory constraint protected all preinstalled versions. Pip added 35
+distributions and removed or changed none.
+
+pycocotools 2.0.7 and SharedArray 3.2.4 built from source and passed
+mask encode/decode and shared-memory create/attach checks. TensorBoardX
+2.6 wrote an event read back with protobuf 3.19.6. pip check passed.
+CPU and CUDA scatter_add returned 3.0, native scatter_max returned
+2.0 at index 1, and the RTX 3080 PyTorch smoke passed.
+
+The next stage awaits approval. al3d_det declares spconv, while the
+pinned CUDA distribution is named spconv-cu111. The build proposal
+records how to suppress the develop command's dependency fetch while
+validating the actual CUDA package and reporting the metadata mismatch.
+
+[Install evidence](runs/local-requirements-resume-v1/install.log) ·
+[Verification](runs/local-requirements-resume-v1/verification.log) ·
+[Detector build plan](runs/local-requirements-resume-v1/detector-build-plan.md).
+
+## 2026-12-06 - Local detector environment built and restore-tested
+
+The approved local detector build and isolated restore completed with
+exit code 0 at upstream revision
+158d3e1dce94ce804405ffbc2291351231431541. The pinned vision dependencies,
+Swin, al3d_utils, al3d_det, and deformable attention passed. The full
+pip check reports only the approved al3d_det metadata requirement on
+spconv. The pinned spconv-cu111 2.1.25 passed native sparse CUDA execution.
+
+The live and restored environments passed PyTorch, CPU and CUDA scatter,
+MMCV CUDA NMS, sparse convolution, detector IoU/NMS, ROI pooling,
+PointNet2, DCN, and deformable attention forward/backward checks. In a
+separate CPU process the Waymo native operator and pinned evaluator
+passed a synthetic Vehicle perfect-box match at Level 1.
+
+Archive: /home/khanh/dsert-build/detector-v2/dsert-detector-env-cuda111-sm86.tar.gz
+(6,829,083,817 bytes).
+SHA-256: 5281e91141368e6f0440382e075208494040966013c4b679d18fc845c717c956.
+The archive and exact member list remain outside Git. The restore matched
+the pip inventory and verified that native libraries resolved through
+the restored bind mounts. Total wall time was about 12m12s including
+the corrected preflight check and archive/restore. No datasets,
+checkpoints, real-frame inference or adaptation were used.
+
+[Run evidence](runs/local-detector-build-v2/README.md).
+
+## 2026-12-06 - Local source smoke inputs verified
+
+The original pilot manifest was reproduced from pinned directory
+metadata, matching the 125,544-byte digest for 352 frames across 22
+sequences. Local acquisition was limited to Clear/2025_04_15_08_25_27
+frame 67, its full sequence annotation, required metadata, and the
+pinned pretrained checkpoint. The pinned validation split and selected
+67–82 interval were confirmed.
+
+All six source members matched receipt sizes and hashes, totaling
+7,572,607 bytes. The left event voxel grid matched the original
+float32 shape, 345,705 nonzeros, array digest, and 1,425,896-byte
+compressed size. The 1,418,450,503-byte checkpoint matched the pinned
+SHA-256.
+
+The original dataset loader and collator prepared the five-modality
+batch in the active compiled checkout. The inference launcher, checkpoint
+coverage gate, and future default-overlay comparison are prepared.
+The checkpoint was not deserialized and no real detector forward
+was executed. The first forward awaits approval.
+
+[Local source input record](runs/local-source-smoke-input-20261206-v1/README.md).
+
+## 2026-12-06 - First real DSERT-RoLL source-frame forward passed
+
+One batch-one FP32 evaluation forward on original frame 67 completed
+with exit 0 and 0.740070 seconds synchronized forward time. All 1,320
+checkpoint state entries matched the released model, with no missing,
+unexpected or shape-incompatible keys. The calibrated five-modality
+input contained one GT annotation. The detector emitted three valid
+first-stage proposals and three finite final Vehicle detections. The
+saved private artifact was re-read and checksum verified. Peak PyTorch
+allocated and reserved memory were 700,635,648 and 828,375,040 bytes.
+
+This is a source infrastructure smoke test. Default-overlay parity
+remains pending. [Forward record](runs/local-source-forward-20261206-v1/README.md).
+
+## 2026-12-06 - Default-overlay parity passed on source frame 67
+
+Independent direct and default-overlay FP32 passes reproduced the saved
+reference within rtol=1e-5 and atol=1e-6. Both had three proposals and
+three Vehicle detections with identical ordered class IDs. Loaded state
+and collated inputs were exact and the state remained byte-identical
+after each pass. All five modalities ran. The active x_conv3 fusion
+executed and the density-query path stayed disabled. The floating
+outputs met tolerance and were not bit-identical across all runs.
+
+The overlay defaults delegate to the released detector. Event and
+radar suppression are disabled and await separate implementation and
+test approval. [Parity evidence and suppression plan](runs/local-default-overlay-parity-20261206-v1/README.md).
+
+## 2026-12-06 - Enabled source event and radar suppression verified
+
+Independent S5, SE and SER tests on source frame 67 passed the bounded
+missing-modality checks. Event file reads, encoder, projection and
+attention were bypassed. The event feature slice was exactly zero on
+both sides of the x_conv3 gate and in the isolated optional density-query
+fixture. Radar file reads, processing and feature branches were bypassed
+in SER; dense and all five sparse fusion inputs had exactly zero radar
+channels, and all LiDAR coordinates were retained without radar sentinels.
+
+S5 versus SE proposals retained three boxes, matching exact class IDs
+and numeric tolerances. SER produced two proposals. The final results
+were three, three and two Vehicle detections, respectively. State
+digests and input controls passed. Post-change S5 passed the original
+default-overlay parity comparator. No target inference or adaptation
+was performed. [Run evidence](runs/local-suppression-verification-20261206-v1/README.md).
+
+## 2026-12-06 - Bounded local CMHT conversion and geometry audit
+
+All four original extracted archives reproduced the audited manifests,
+covering 9,013 labels, 8,996 eligible IDs and 17 original
+missing-thermal exclusions. All 12 geometry samples were acquired,
+converted, visually audited and loaded on CPU in the pinned detector
+pipeline. The range body total was 29,891,125 bytes plus small
+reference metadata. Geometry reproduced two tilted cuboids in
+night_rain_1 and maximum yaw-only displacement of 0.273708573 m.
+Full rotation and audit fields remain private. Synthetic Waymo
+fixtures passed. No target detector forward ran.
+
+Night-drive time blocks remain blocked by absent extracted timestamps.
+Doppler interpretation, full eligible tilt prevalence, scoring region
+support and tilted-box treatment require review before scientific
+evaluation. The approved dusk/night radar policy and matched SE/SER
+controls remain in force.
+[Audit evidence and proposed target commands](runs/local-cmht-geometry-20261206-v1/README.md).
+
+## 2026-12-06 - Four approved CMHT target smoke forwards passed
+
+Exactly one FP32 forward ran for dusk_clear_0/90, night_rain_0/0,
+night_rain_1/0 and night_rain_2/326. Frozen checkpoint coverage and
+state digests matched. Event bypass and exact zeros passed for all
+four; radar bypass and exact zeros passed for the three night cases.
+The dusk case retained radar as released, with its Doppler convention
+still unverified. Proposal/final counts were 23/23, 20/20, 18/16 and
+12/11. Private overlays and full-precision artifacts were saved with
+checksums. The series completed in 99 seconds. No study AP was computed.
+
+[Run evidence](runs/local-cmht-target-smoke-20261206-v1/README.md) ·
+[Proposed label acquisition and scientific decisions](runs/local-cmht-target-smoke-20261206-v1/next-audits.md).
+
+## 2026-12-06 - CMHT annotation index-only gate passed
+
+All four central directories reproduced the frozen manifests, covering
+9,013 original label IDs, 8,996 eligible IDs and the original 17 exclusions.
+The bounded stage used 8,623,327 response-body bytes and no label payload.
+The recommended offline plan is 20 zero-gap requests and 3,691,619
+additional body bytes. The full label audit, scientific decisions and
+persistent-model benchmark are prepared and await separate approval.
+
+[Index and range plan evidence](runs/local-cmht-index-20261206-v1/README.md).
+
+## 2026-12-06 - Full eligible CMHT label-only audit complete
+
+The 20 zero-gap ranges retrieved exactly the frozen 8,996 files.
+CRC, expected size and SHA-256 reconciled for each member. The
+original 17 exclusions remain. Cumulative verified response bodies
+were 12,314,946 bytes including prior index transfer; the authorized
+extraction and prepared audit exited 0 in 27.72 s. No sensor payload
+or detector execution occurred.
+
+The eligible labels contain 18,885 annotations and 18,162 mapped
+Vehicles. The proposed common region contains 6,648 mapped Vehicles.
+There are 965 tilted Vehicles overall and 252 in the proposed region,
+using max absolute roll/pitch > 1e-6 rad. In-region per-box maximum
+corner displacement has p99 0.0822 m and max 0.2700 m. Complete
+distributions, empty frames and region-rule counts are in the audit.
+No evaluation treatment was finalized.
+
+[Audit evidence](runs/local-cmht-full-label-audit-20261206-v1/README.md).
+
+## 2026-12-06 - Persistent-model CMHT throughput benchmark passed
+
+Both approved variants completed all 32 single-frame forwards in the
+same order, with one resident model per variant and exact per-frame
+suppression checks. All outputs passed the existing tolerances against
+the independent references and frozen state digests matched. Depth
+two achieved 6.27 versus 5.94 audited steady frames/s (+5.6%) and
+0.602 versus 0.524 full-process frames/s (+14.8%) in this run.
+Steady device compute averaged about 51–52% over only two seconds per
+variant, too short to establish sustained utilization. No samples in
+the measured steady windows reached 80%. Production estimates remain
+conditional on representative I/O and the unchanged scientific gates.
+
+[Benchmark evidence](runs/local-cmht-throughput-20261206-v1/README.md).
+
+## 2026-12-06 - Source labels audited and scoring proposal prepared
+
+The bounded source acquisition transferred 3,077,267 HTTP body bytes
+and verified 22 pinned sequence labels, including one reused file.
+The audit matched every original selected ID and all five recorded sensor
+paths for the 352-frame pilot. It found 519 Vehicles and 80 Pedestrians,
+with 504 Vehicles in the proposed region and 64 frames without eligible
+Vehicle GT. Original difficulty was absent in both releases. The CMHT
+population remains 8,996 frames with 17 recorded exclusions.
+
+The label-only support comparison brackets the proposed region and
+quantifies calibration footprints without assuming complete annotation.
+The approval draft specifies yaw-only primary evaluation, a paired
+tilt-tail diagnostic with all GT retained, and frame-count bootstrap
+blocks. Scientific decisions remain pending. The offline bulk proposal
+selects 17,413,943,875 network body bytes across eleven shards and leaves
+unused night radar out. Measured Windows D: free space was 290,450,735,104
+bytes. No bulk sensor transfer, detector forward, evaluation or training
+was performed. The local milestone allowlist is ready for review.
+
+[Audit and scientific proposal](runs/local-source-annotation-contract-20261206-v1/README.md)
+[Bulk acquisition budget](runs/local-source-annotation-contract-20261206-v1/bulk-acquisition-proposal.md)
+[Milestone review](runs/local-source-annotation-contract-20261206-v1/milestone-review.md)
+
+## 2026-12-06 - Approved scoring contract sealed
+
+The approved contract records exact membership digests, the checkpoint
+identity, the original folds and contrasts, and all metric, tilt,
+bootstrap, coverage and modality decisions. The accompanying checksum
+was generated and verified before any production forward.
+
+[Contract checksum](runs/local-bulk-acquisition-20261206-v1/scoring-contract-v1.sha256)

@@ -1,0 +1,139 @@
+{
+  "modules": {
+    "backbone2d_radar": 1,
+    "backbone3d_radar": 1,
+    "dense_head": 1,
+    "img_backbone": 1,
+    "map_to_bev_radar": 1,
+    "thermal_backbone": 1,
+    "vfe_radar": 1
+  },
+  "radar": {
+    "dense_radar_channels": {
+      "finite": true,
+      "nonzero": 1332815,
+      "shape": [
+        1,
+        512,
+        96,
+        48
+      ]
+    },
+    "sparse_radar_channels": {
+      "out": {
+        "finite": true,
+        "nonzero": 21397,
+        "shape": [
+          1331,
+          128
+        ]
+      },
+      "x_conv1": {
+        "finite": true,
+        "nonzero": 7673,
+        "shape": [
+          7050,
+          16
+        ]
+      },
+      "x_conv2": {
+        "finite": true,
+        "nonzero": 54987,
+        "shape": [
+          9567,
+          32
+        ]
+      },
+      "x_conv3": {
+        "finite": true,
+        "nonzero": 81424,
+        "shape": [
+          5555,
+          64
+        ]
+      },
+      "x_conv4": {
+        "finite": true,
+        "nonzero": 73015,
+        "shape": [
+          2135,
+          128
+        ]
+      }
+    },
+    "sparse_radar_sites": {
+      "out": 416,
+      "x_conv1": 798,
+      "x_conv2": 1978,
+      "x_conv3": 1331,
+      "x_conv4": 689
+    }
+  },
+  "x_conv3": {
+    "after_gate": {
+      "camera_0": {
+        "finite": true,
+        "nonzero": 54336,
+        "shape": [
+          1696,
+          64
+        ]
+      },
+      "camera_1": {
+        "finite": true,
+        "nonzero": 35008,
+        "shape": [
+          1696,
+          64
+        ]
+      },
+      "camera_2": {
+        "finite": true,
+        "nonzero": 0,
+        "shape": [
+          1696,
+          64
+        ]
+      }
+    },
+    "attention": [
+      "camera_0",
+      "camera_1"
+    ],
+    "before_gate": {
+      "camera_0": {
+        "finite": true,
+        "nonzero": 54336,
+        "shape": [
+          1696,
+          64
+        ]
+      },
+      "camera_1": {
+        "finite": true,
+        "nonzero": 35008,
+        "shape": [
+          1696,
+          64
+        ]
+      },
+      "camera_2": {
+        "finite": true,
+        "nonzero": 0,
+        "shape": [
+          1696,
+          64
+        ]
+      }
+    },
+    "camera_order": [
+      "camera_0",
+      "camera_1",
+      "camera_2"
+    ],
+    "projection": [
+      "camera_0",
+      "camera_1"
+    ]
+  }
+}

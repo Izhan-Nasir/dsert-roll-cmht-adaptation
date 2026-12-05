@@ -1,0 +1,39 @@
+               total        used        free      shared  buff/cache   available
+Mem:     16685137920   621662208 15918333952     2768896   398278656 16063475712
+Swap:     4294967296    29544448  4265422848
+name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 3080, 610.88, 10240 MiB, 2656 MiB, 7398 MiB
+dead71ed74a315050544a9e9f667f43c65f1ce93
+158d3e1dce94ce804405ffbc2291351231431541
++ for test in dusk_clear_0:90 night_rain_0:0 night_rain_1:0 night_rain_2:326
++ drive=dusk_clear_0
++ frame=90
++ date -Iseconds
+2026-12-06T03:40:48+05:00
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-cmht-target-smoke-20261206-v1/dusk_clear_0-process.log' /home/khanh/dsert-build/env/bin/python -u scripts/cmht_target_smoke.py --converted /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/verified-products/converted --drive dusk_clear_0 --frame 90 --execute-forward --output /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/target-smoke-v1/dusk_clear_0
++ date -Iseconds
+2026-12-06T03:41:15+05:00
++ for test in dusk_clear_0:90 night_rain_0:0 night_rain_1:0 night_rain_2:326
++ drive=night_rain_0
++ frame=0
++ date -Iseconds
+2026-12-06T03:41:15+05:00
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-cmht-target-smoke-20261206-v1/night_rain_0-process.log' /home/khanh/dsert-build/env/bin/python -u scripts/cmht_target_smoke.py --converted /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/verified-products/converted --drive night_rain_0 --frame 0 --execute-forward --output /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/target-smoke-v1/night_rain_0
++ date -Iseconds
+2026-12-06T03:41:38+05:00
++ for test in dusk_clear_0:90 night_rain_0:0 night_rain_1:0 night_rain_2:326
++ drive=night_rain_1
++ frame=0
++ date -Iseconds
+2026-12-06T03:41:38+05:00
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-cmht-target-smoke-20261206-v1/night_rain_1-process.log' /home/khanh/dsert-build/env/bin/python -u scripts/cmht_target_smoke.py --converted /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/verified-products/converted --drive night_rain_1 --frame 0 --execute-forward --output /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/target-smoke-v1/night_rain_1
++ date -Iseconds
+2026-12-06T03:42:03+05:00
++ for test in dusk_clear_0:90 night_rain_0:0 night_rain_1:0 night_rain_2:326
++ drive=night_rain_2
++ frame=326
++ date -Iseconds
+2026-12-06T03:42:03+05:00
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-cmht-target-smoke-20261206-v1/night_rain_2-process.log' /home/khanh/dsert-build/env/bin/python -u scripts/cmht_target_smoke.py --converted /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/verified-products/converted --drive night_rain_2 --frame 326 --execute-forward --output /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/target-smoke-v1/night_rain_2
++ date -Iseconds
+2026-12-06T03:42:27+05:00

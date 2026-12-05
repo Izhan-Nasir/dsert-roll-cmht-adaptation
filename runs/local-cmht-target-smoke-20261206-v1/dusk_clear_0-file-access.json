@@ -1,0 +1,46 @@
+[
+  {
+    "api": "open",
+    "path": "ImageSets/final/val.txt"
+  },
+  {
+    "api": "open",
+    "path": "processed_data/dusk_clear_0/label.pkl"
+  },
+  {
+    "api": "open",
+    "path": "processed_data/night_rain_0/label.pkl"
+  },
+  {
+    "api": "open",
+    "path": "processed_data/night_rain_1/label.pkl"
+  },
+  {
+    "api": "open",
+    "path": "processed_data/night_rain_2/label.pkl"
+  },
+  {
+    "api": "numpy.load",
+    "path": "processed_data/dusk_clear_0/LIDAR_LIVOX_Tilted/0090.npy"
+  },
+  {
+    "api": "open",
+    "path": "processed_data/dusk_clear_0/LIDAR_LIVOX_Tilted/0090.npy"
+  },
+  {
+    "api": "numpy.load",
+    "path": "processed_data/dusk_clear_0/RADAR_Tilted/0090.npy"
+  },
+  {
+    "api": "open",
+    "path": "processed_data/dusk_clear_0/RADAR_Tilted/0090.npy"
+  },
+  {
+    "api": "cv2.imread",
+    "path": "processed_data/dusk_clear_0/rectified_crop_RGB_L/0090.png"
+  },
+  {
+    "api": "cv2.imread",
+    "path": "processed_data/dusk_clear_0/rectified_THERMAL_L/0090.png"
+  }
+]

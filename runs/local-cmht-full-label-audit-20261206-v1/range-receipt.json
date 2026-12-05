@@ -1,0 +1,279 @@
+{
+  "index_body_bytes": 8623327,
+  "label_body_bytes": 3691619,
+  "drives": {
+    "dusk_clear_0": {
+      "archive": "drive_dusk_clear_0.zip",
+      "archive_bytes": 7283020768,
+      "body_bytes": 1209070,
+      "verified_members": 3377,
+      "excluded": {},
+      "journal_sha256": "c223859f5270f45d73a950fac57e843c977619a8720ed4fac30c2d3c6e2656eb",
+      "ranges": [
+        {
+          "start": 7278567520,
+          "stop": 7279615808,
+          "gap_bytes": 0,
+          "members": 2929,
+          "start_inclusive": 7278567520,
+          "end_inclusive": 7279615807,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 7279615808,
+          "stop": 7279776590,
+          "gap_bytes": 0,
+          "members": 448,
+          "start_inclusive": 7279615808,
+          "end_inclusive": 7279776589,
+          "verified_by_completed_extractor": true
+        }
+      ]
+    },
+    "night_rain_0": {
+      "archive": "drive_night_rain_0_bag.zip",
+      "archive_bytes": 8789376433,
+      "body_bytes": 1182384,
+      "verified_members": 3108,
+      "excluded": {
+        "630": [
+          "missing_ir"
+        ],
+        "631": [
+          "missing_ir"
+        ],
+        "632": [
+          "missing_ir"
+        ],
+        "633": [
+          "missing_ir"
+        ],
+        "1510": [
+          "missing_ir"
+        ],
+        "1511": [
+          "missing_ir"
+        ],
+        "1512": [
+          "missing_ir"
+        ],
+        "1513": [
+          "missing_ir"
+        ],
+        "3220": [
+          "missing_ir"
+        ],
+        "3221": [
+          "missing_ir"
+        ],
+        "3222": [
+          "missing_ir"
+        ],
+        "3223": [
+          "missing_ir"
+        ],
+        "4531": [
+          "missing_ir"
+        ]
+      },
+      "journal_sha256": "414b75f3575c77d7be2a61d0cdf44799afc39a96d9836f7e8617da3d16195e74",
+      "ranges": [
+        {
+          "start": 8784653223,
+          "stop": 8784707640,
+          "gap_bytes": 0,
+          "members": 139,
+          "start_inclusive": 8784653223,
+          "end_inclusive": 8784707639,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8784707963,
+          "stop": 8784744884,
+          "gap_bytes": 0,
+          "members": 102,
+          "start_inclusive": 8784707963,
+          "end_inclusive": 8784744883,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8784745011,
+          "stop": 8784808003,
+          "gap_bytes": 0,
+          "members": 162,
+          "start_inclusive": 8784745011,
+          "end_inclusive": 8784808002,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8784808130,
+          "stop": 8784812050,
+          "gap_bytes": 0,
+          "members": 9,
+          "start_inclusive": 8784808130,
+          "end_inclusive": 8784812049,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8784812374,
+          "stop": 8784880917,
+          "gap_bytes": 0,
+          "members": 178,
+          "start_inclusive": 8784812374,
+          "end_inclusive": 8784880916,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8784881239,
+          "stop": 8785004749,
+          "gap_bytes": 0,
+          "members": 328,
+          "start_inclusive": 8784881239,
+          "end_inclusive": 8785004748,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8785005073,
+          "stop": 8785012421,
+          "gap_bytes": 0,
+          "members": 18,
+          "start_inclusive": 8785005073,
+          "end_inclusive": 8785012420,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8785012744,
+          "stop": 8785038261,
+          "gap_bytes": 0,
+          "members": 64,
+          "start_inclusive": 8785012744,
+          "end_inclusive": 8785038260,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8785038388,
+          "stop": 8785171145,
+          "gap_bytes": 0,
+          "members": 336,
+          "start_inclusive": 8785038388,
+          "end_inclusive": 8785171144,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8785171470,
+          "stop": 8785184812,
+          "gap_bytes": 0,
+          "members": 33,
+          "start_inclusive": 8785171470,
+          "end_inclusive": 8785184811,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8785185136,
+          "stop": 8785324735,
+          "gap_bytes": 0,
+          "members": 372,
+          "start_inclusive": 8785185136,
+          "end_inclusive": 8785324734,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8785325058,
+          "stop": 8785410617,
+          "gap_bytes": 0,
+          "members": 227,
+          "start_inclusive": 8785325058,
+          "end_inclusive": 8785410616,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8785410941,
+          "stop": 8785821505,
+          "gap_bytes": 0,
+          "members": 1094,
+          "start_inclusive": 8785410941,
+          "end_inclusive": 8785821504,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 8785821632,
+          "stop": 8785839027,
+          "gap_bytes": 0,
+          "members": 46,
+          "start_inclusive": 8785821632,
+          "end_inclusive": 8785839026,
+          "verified_by_completed_extractor": true
+        }
+      ]
+    },
+    "night_rain_1": {
+      "archive": "drive_night_rain_1.zip",
+      "archive_bytes": 3742185917,
+      "body_bytes": 986127,
+      "verified_members": 1864,
+      "excluded": {
+        "575": [
+          "missing_ir"
+        ],
+        "576": [
+          "missing_ir"
+        ],
+        "577": [
+          "missing_ir"
+        ],
+        "578": [
+          "missing_ir"
+        ]
+      },
+      "journal_sha256": "c0e20119ea3a32dbd15fac3cfbfdb46200477e6062be2185e9c475cae58f1767",
+      "ranges": [
+        {
+          "start": 2176656073,
+          "stop": 2176818914,
+          "gap_bytes": 0,
+          "members": 304,
+          "start_inclusive": 2176656073,
+          "end_inclusive": 2176818913,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 2176820051,
+          "stop": 2177324105,
+          "gap_bytes": 0,
+          "members": 965,
+          "start_inclusive": 2176820051,
+          "end_inclusive": 2177324104,
+          "verified_by_completed_extractor": true
+        },
+        {
+          "start": 2177325269,
+          "stop": 2177644501,
+          "gap_bytes": 0,
+          "members": 595,
+          "start_inclusive": 2177325269,
+          "end_inclusive": 2177644500,
+          "verified_by_completed_extractor": true
+        }
+      ]
+    },
+    "night_rain_2": {
+      "archive": "drive_night_rain_2.zip",
+      "archive_bytes": 1226427405,
+      "body_bytes": 314038,
+      "verified_members": 647,
+      "excluded": {},
+      "journal_sha256": "b9d3d24c69ff37af48384bd71ab8df98de722d917966e1e21937171cb1b221c4",
+      "ranges": [
+        {
+          "start": 718656759,
+          "stop": 718970797,
+          "gap_bytes": 0,
+          "members": 647,
+          "start_inclusive": 718656759,
+          "end_inclusive": 718970796,
+          "verified_by_completed_extractor": true
+        }
+      ]
+    }
+  }
+}

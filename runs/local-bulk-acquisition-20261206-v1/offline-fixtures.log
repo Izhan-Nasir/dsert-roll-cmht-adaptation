@@ -1,0 +1,15 @@
+test_corrupt_crc (__main__.Fixtures) ... ok
+test_exact_range (__main__.Fixtures) ... ok
+test_immutable_completed_shard (__main__.Fixtures) ... ok
+test_interruption_is_charged (__main__.Fixtures) ... ok
+test_manifest_mismatch (__main__.Fixtures) ... ok
+test_network_and_storage_caps (__main__.Fixtures) ... ok
+test_partial_recovery_and_no_duplicate (__main__.Fixtures) ... ok
+test_whole_archive_rejected (__main__.Fixtures) ... ok
+test_wrong_content_range (__main__.Fixtures) ... ok
+test_wrong_sha (__main__.Fixtures) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.145s
+
+OK

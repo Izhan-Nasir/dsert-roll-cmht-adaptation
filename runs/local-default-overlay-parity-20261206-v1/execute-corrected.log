@@ -1,0 +1,14 @@
+/home/khanh/dsert-build/private-source-smoke-20261206-v1/forward-v1/private-outputs.npz: OK
+dead71ed74a315050544a9e9f667f43c65f1ce93
+158d3e1dce94ce804405ffbc2291351231431541
+detection/al3d_det/version.py
+utils/al3d_utils/version.py
+               total        used        free      shared  buff/cache   available
+Mem:     16685137920   621117440 12340285440     2760704  3981021184 16064020480
+Swap:     4294967296    29544448  4265422848
+name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 3080, 610.88, 10240 MiB, 2481 MiB, 7573 MiB
++ for route in baseline overlay
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-default-overlay-parity-20261206-v1/baseline-corrected-process.log' /home/khanh/dsert-build/env/bin/python -u '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-default-overlay-parity-20261206-v1/parity-run.py' baseline /home/khanh/dsert-build/private-source-smoke-20261206-v1/parity-v1-corrected-baseline
++ for route in baseline overlay
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-default-overlay-parity-20261206-v1/overlay-corrected-process.log' /home/khanh/dsert-build/env/bin/python -u '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-default-overlay-parity-20261206-v1/parity-run.py' overlay /home/khanh/dsert-build/private-source-smoke-20261206-v1/parity-v1-corrected-overlay

@@ -1,0 +1,118 @@
+{
+  "dusk_clear_0": {
+    "blocks": {
+      "50": {
+        "blocks": 139,
+        "median_frames": 19.0,
+        "min_frames": 1,
+        "partial": 96
+      },
+      "100": {
+        "blocks": 109,
+        "median_frames": 15.0,
+        "min_frames": 1,
+        "partial": 96
+      },
+      "200": {
+        "blocks": 99,
+        "median_frames": 12.0,
+        "min_frames": 1,
+        "partial": 97
+      }
+    },
+    "eligible_frames": 3377,
+    "in_region_tail_boxes": {
+      "0.05": 55,
+      "0.1": 31,
+      "0.15": 26
+    },
+    "segments": 97
+  },
+  "night_rain_0": {
+    "blocks": {
+      "50": {
+        "blocks": 63,
+        "median_frames": 50.0,
+        "min_frames": 8,
+        "partial": 1
+      },
+      "100": {
+        "blocks": 32,
+        "median_frames": 100.0,
+        "min_frames": 8,
+        "partial": 1
+      },
+      "200": {
+        "blocks": 16,
+        "median_frames": 200.0,
+        "min_frames": 108,
+        "partial": 1
+      }
+    },
+    "eligible_frames": 3108,
+    "in_region_tail_boxes": {
+      "0.05": 3,
+      "0.1": 1,
+      "0.15": 0
+    },
+    "segments": 1
+  },
+  "night_rain_1": {
+    "blocks": {
+      "50": {
+        "blocks": 38,
+        "median_frames": 50.0,
+        "min_frames": 14,
+        "partial": 1
+      },
+      "100": {
+        "blocks": 19,
+        "median_frames": 100.0,
+        "min_frames": 64,
+        "partial": 1
+      },
+      "200": {
+        "blocks": 10,
+        "median_frames": 200.0,
+        "min_frames": 64,
+        "partial": 1
+      }
+    },
+    "eligible_frames": 1864,
+    "in_region_tail_boxes": {
+      "0.05": 37,
+      "0.1": 20,
+      "0.15": 1
+    },
+    "segments": 1
+  },
+  "night_rain_2": {
+    "blocks": {
+      "50": {
+        "blocks": 13,
+        "median_frames": 50.0,
+        "min_frames": 47,
+        "partial": 1
+      },
+      "100": {
+        "blocks": 7,
+        "median_frames": 100.0,
+        "min_frames": 47,
+        "partial": 1
+      },
+      "200": {
+        "blocks": 4,
+        "median_frames": 200.0,
+        "min_frames": 47,
+        "partial": 1
+      }
+    },
+    "eligible_frames": 647,
+    "in_region_tail_boxes": {
+      "0.05": 8,
+      "0.1": 3,
+      "0.15": 0
+    },
+    "segments": 1
+  }
+}

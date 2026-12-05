@@ -1,0 +1,84 @@
+Waymo metric operator load: PASS /home/khanh/dsert-build/env/lib/python3.6/site-packages/waymo_open_dataset/metrics/ops/py_metrics_ops.py
+Waymo fixture shape: (1, 7) expected Vehicle LEVEL_1 AP and APH: 1.0
+Start the waymo evaluation...
+Number: (pd, 1) VS. (gt, 1)
+Level 1: 1, Level2: 0)
+WARNING:tensorflow:From /home/khanh/dsert-build/env/lib/python3.6/site-packages/tensorflow_core/python/ops/resource_variable_ops.py:1630: calling BaseResourceVariable.__init__ (from tensorflow.python.ops.resource_variable_ops) with constraint is deprecated and will be removed in a future version.
+Instructions for updating:
+If using Keras pass *_constraint arguments to layers.
+WARNING:tensorflow:From /home/khanh/dsert-build/env/lib/python3.6/contextlib.py:60: TensorFlowTestCase.test_session (from tensorflow.python.framework.test_util) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `self.session()` or `self.cached_session()` instead.
+2026-12-06 02:46:57.709059: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcuda.so.1
+2026-12-06 02:46:57.737737: E tensorflow/stream_executor/cuda/cuda_driver.cc:318] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+2026-12-06 02:46:57.737809: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:156] kernel driver does not appear to be running on this host (DESKTOP-0QM9GQU): /proc/driver/nvidia/version does not exist
+2026-12-06 02:46:57.738580: I tensorflow/core/platform/cpu_feature_guard.cc:142] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+2026-12-06 02:46:57.748059: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 3686400000 Hz
+2026-12-06 02:46:57.749762: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x6045b4c90f50 executing computations on platform Host. Devices:
+2026-12-06 02:46:57.749812: I tensorflow/compiler/xla/service/service.cc:175]   StreamExecutor device (0): Host, Default Version
+2026-12-06 02:46:57.813918: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.813977: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.813996: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.817160: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.831405: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.831502: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.831518: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.833116: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.843416: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.843490: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.843505: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.844980: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.856041: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.856100: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.856113: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.857353: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.866101: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.866190: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.866208: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.867685: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.875942: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.875988: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.875999: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.877068: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.886068: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.886150: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.886163: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.887344: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.895867: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.895918: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.895930: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.897098: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.907829: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.907895: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.907905: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.908926: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.917883: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.917951: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.917963: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.919274: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.928405: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.928461: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.928472: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.929578: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.938694: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.938751: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.938763: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.939886: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.949936: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.950018: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.950033: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.951604: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.960439: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.960491: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.960503: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.961740: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.971295: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.971355: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.971367: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.972720: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+2026-12-06 02:46:57.982682: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:157] Computing detection metrics for 1 predicted boxes.
+2026-12-06 02:46:57.982751: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:159] Parsing prediction [1,7][1]
+2026-12-06 02:46:57.982766: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:168] Parsing ground truth [1,7][1]
+2026-12-06 02:46:57.984443: I waymo_open_dataset/metrics/ops/detection_metrics_ops.cc:214] Done with computing detection metrics.
+Waymo results: {'OBJECT_TYPE_TYPE_VEHICLE_LEVEL_1/AP': [1.0000001], 'OBJECT_TYPE_TYPE_VEHICLE_LEVEL_1/APH': [1.0000001], 'OBJECT_TYPE_TYPE_VEHICLE_LEVEL_2/AP': [1.0000001], 'OBJECT_TYPE_TYPE_VEHICLE_LEVEL_2/APH': [1.0000001], 'OBJECT_TYPE_TYPE_PEDESTRIAN_LEVEL_1/AP': [0.0], 'OBJECT_TYPE_TYPE_PEDESTRIAN_LEVEL_1/APH': [0.0], 'OBJECT_TYPE_TYPE_PEDESTRIAN_LEVEL_2/AP': [0.0], 'OBJECT_TYPE_TYPE_PEDESTRIAN_LEVEL_2/APH': [0.0], 'OBJECT_TYPE_TYPE_SIGN_LEVEL_1/AP': [0.0], 'OBJECT_TYPE_TYPE_SIGN_LEVEL_1/APH': [0.0], 'OBJECT_TYPE_TYPE_SIGN_LEVEL_2/AP': [0.0], 'OBJECT_TYPE_TYPE_SIGN_LEVEL_2/APH': [0.0], 'OBJECT_TYPE_TYPE_CYCLIST_LEVEL_1/AP': [0.0], 'OBJECT_TYPE_TYPE_CYCLIST_LEVEL_1/APH': [0.0], 'OBJECT_TYPE_TYPE_CYCLIST_LEVEL_2/AP': [0.0], 'OBJECT_TYPE_TYPE_CYCLIST_LEVEL_2/APH': [0.0]}
+Pinned Waymo perfect-box match: PASS

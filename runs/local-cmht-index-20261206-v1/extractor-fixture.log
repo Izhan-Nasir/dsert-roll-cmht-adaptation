@@ -1,0 +1,1 @@
+PASS: stored/deflate, seekable/data descriptor ZIPs, wrong CRC rejection, zero-gap grouping; no network

@@ -1,0 +1,10 @@
+-e git+file:///home/khanh/dsert-build/source@158d3e1dce94ce804405ffbc2291351231431541#egg=MultiScaleDeformableAttention&subdirectory=detection/al3d_det/models/ops
+-e git+file:///home/khanh/dsert-build/source@158d3e1dce94ce804405ffbc2291351231431541#egg=al3d_det&subdirectory=detection
+-e git+file:///home/khanh/dsert-build/source@158d3e1dce94ce804405ffbc2291351231431541#egg=al3d_utils&subdirectory=utils
+-e git+file:///home/khanh/dsert-build/source@158d3e1dce94ce804405ffbc2291351231431541#egg=mmdet&subdirectory=detection/al3d_det/models/image_modules/swin_model
+Cython==0.29.33
+addict==2.4.0
+mmcv-full @ file:///home/khanh/dsert-build/detector-v2/mmcv_full-1.4.0-cp36-cp36m-manylinux1_x86_64.whl
+terminaltables==3.1.10
+timm==0.5.4
+yapf==0.32.0

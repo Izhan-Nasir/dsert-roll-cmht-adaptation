@@ -1,0 +1,19 @@
+               total        used        free      shared  buff/cache   available
+Mem:     16685137920   589533184 15972454400     2768896   340979712 16095604736
+Swap:     4294967296    29544448  4265422848
+name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 3080, 610.88, 10240 MiB, 3325 MiB, 6729 MiB
+dead71ed74a315050544a9e9f667f43c65f1ce93
+158d3e1dce94ce804405ffbc2291351231431541
++ for depth in 0 2
++ date -Iseconds
+2026-12-06T03:58:46+05:00
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-cmht-throughput-20261206-v1/depth-0-process.log' /home/khanh/dsert-build/env/bin/python -u scripts/cmht_persistent_benchmark.py --execute --prefetch 0 --repeats 4 --output /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/throughput-v1/depth-0
++ date -Iseconds
+2026-12-06T03:59:17+05:00
++ for depth in 0 2
++ date -Iseconds
+2026-12-06T03:59:17+05:00
++ /usr/bin/time -v -o '/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-cmht-throughput-20261206-v1/depth-2-process.log' /home/khanh/dsert-build/env/bin/python -u scripts/cmht_persistent_benchmark.py --execute --prefetch 2 --repeats 4 --output /home/khanh/dsert-build/private-cmht-geometry-20261206-v1/throughput-v1/depth-2
++ date -Iseconds
+2026-12-06T03:59:43+05:00

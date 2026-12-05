@@ -1,0 +1,13 @@
+2026-12-06T03:08:19+05:00
+               total        used        free      shared  buff/cache   available
+Mem:     16685137920   575574016 16087625728     2760704   234045440 16109563904
+Swap:     4294967296    29544448  4265422848
+name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 3080, 610.88, 10240 MiB, 2714 MiB, 7340 MiB
+158d3e1dce94ce804405ffbc2291351231431541
+Python 3.6.15
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2020 NVIDIA Corporation
+Built on Mon_Oct_12_20:09:46_PDT_2020
+Cuda compilation tools, release 11.1, V11.1.105
+Build cuda_11.1.TC455_06.29190527_0

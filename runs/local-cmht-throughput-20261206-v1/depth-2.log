@@ -1,0 +1,432 @@
+2026-12-06 03:59:30,650   INFO  Loading DSERT dataset
+2026-12-06 03:59:30,651   INFO  Total skipped info 0
+2026-12-06 03:59:30,651   INFO  Total samples for DSERT dataset: 12
+/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/functional.py:445: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  ../aten/src/ATen/native/TensorShape.cpp:2157.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+2026-12-06 03:59:39,699   INFO  Loading DSERT dataset
+2026-12-06 03:59:39,699   INFO  Loading DSERT dataset
+2026-12-06 03:59:39,700   INFO  Total skipped info 0
+2026-12-06 03:59:39,700   INFO  Total skipped info 0
+2026-12-06 03:59:39,700   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:39,700   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:39,776   INFO  Loading DSERT dataset
+2026-12-06 03:59:39,776   INFO  Loading DSERT dataset
+2026-12-06 03:59:39,776   INFO  Loading DSERT dataset
+2026-12-06 03:59:39,778   INFO  Total skipped info 0
+2026-12-06 03:59:39,778   INFO  Total skipped info 0
+2026-12-06 03:59:39,778   INFO  Total skipped info 0
+2026-12-06 03:59:39,778   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:39,778   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:39,778   INFO  Total samples for DSERT dataset: 12
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/modules/backbone_3d/backbone3d_align.py:455: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  b = uniq_h // (Z*Y*X); rem = uniq_h % (Z*Y*X)
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/modules/backbone_3d/backbone3d_align.py:456: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  z = rem // (Y*X);       rem = rem % (Y*X)
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/modules/backbone_3d/backbone3d_align.py:457: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  y = rem // X;           x = rem % X
+PASS dusk_clear_0 90 pass 1
+2026-12-06 03:59:40,091   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,091   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,091   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,091   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,093   INFO  Total skipped info 0
+2026-12-06 03:59:40,093   INFO  Total skipped info 0
+2026-12-06 03:59:40,093   INFO  Total skipped info 0
+2026-12-06 03:59:40,093   INFO  Total skipped info 0
+2026-12-06 03:59:40,093   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,093   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,093   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,093   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_0 0 pass 1
+2026-12-06 03:59:40,241   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,241   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,241   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,241   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,241   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,242   INFO  Total skipped info 0
+2026-12-06 03:59:40,242   INFO  Total skipped info 0
+2026-12-06 03:59:40,242   INFO  Total skipped info 0
+2026-12-06 03:59:40,242   INFO  Total skipped info 0
+2026-12-06 03:59:40,242   INFO  Total skipped info 0
+2026-12-06 03:59:40,242   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,242   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,242   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,242   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,242   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_1 0 pass 1
+2026-12-06 03:59:40,433   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,433   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,433   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,433   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,433   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,433   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,434   INFO  Total skipped info 0
+2026-12-06 03:59:40,434   INFO  Total skipped info 0
+2026-12-06 03:59:40,434   INFO  Total skipped info 0
+2026-12-06 03:59:40,434   INFO  Total skipped info 0
+2026-12-06 03:59:40,434   INFO  Total skipped info 0
+2026-12-06 03:59:40,434   INFO  Total skipped info 0
+2026-12-06 03:59:40,434   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,434   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,434   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,434   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,434   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,434   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_2 326 pass 1
+2026-12-06 03:59:40,583   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,583   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,583   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,583   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,583   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,583   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,583   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,584   INFO  Total skipped info 0
+2026-12-06 03:59:40,584   INFO  Total skipped info 0
+2026-12-06 03:59:40,584   INFO  Total skipped info 0
+2026-12-06 03:59:40,584   INFO  Total skipped info 0
+2026-12-06 03:59:40,584   INFO  Total skipped info 0
+2026-12-06 03:59:40,584   INFO  Total skipped info 0
+2026-12-06 03:59:40,584   INFO  Total skipped info 0
+2026-12-06 03:59:40,584   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,584   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,584   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,584   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,584   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,584   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,584   INFO  Total samples for DSERT dataset: 12
+PASS dusk_clear_0 90 pass 2
+2026-12-06 03:59:40,767   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,767   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,767   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,767   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,767   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,767   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,767   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,767   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,769   INFO  Total skipped info 0
+2026-12-06 03:59:40,769   INFO  Total skipped info 0
+2026-12-06 03:59:40,769   INFO  Total skipped info 0
+2026-12-06 03:59:40,769   INFO  Total skipped info 0
+2026-12-06 03:59:40,769   INFO  Total skipped info 0
+2026-12-06 03:59:40,769   INFO  Total skipped info 0
+2026-12-06 03:59:40,769   INFO  Total skipped info 0
+2026-12-06 03:59:40,769   INFO  Total skipped info 0
+2026-12-06 03:59:40,769   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,769   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,769   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,769   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,769   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,769   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,769   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,769   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_0 0 pass 2
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,939   INFO  Loading DSERT dataset
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total skipped info 0
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:40,940   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_1 0 pass 2
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,121   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total skipped info 0
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,123   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_2 326 pass 2
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,268   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total skipped info 0
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,269   INFO  Total samples for DSERT dataset: 12
+PASS dusk_clear_0 90 pass 3
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,460   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total skipped info 0
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,461   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_0 0 pass 3
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,607   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total skipped info 0
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,608   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_1 0 pass 3
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,785   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total skipped info 0
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,787   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_2 326 pass 3
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,945   INFO  Loading DSERT dataset
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,946   INFO  Total skipped info 0
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:41,947   INFO  Total samples for DSERT dataset: 12
+PASS dusk_clear_0 90 pass 4
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,100   INFO  Loading DSERT dataset
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total skipped info 0
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+2026-12-06 03:59:42,102   INFO  Total samples for DSERT dataset: 12
+PASS night_rain_0 0 pass 4
+PASS night_rain_1 0 pass 4
+PASS night_rain_2 326 pass 4

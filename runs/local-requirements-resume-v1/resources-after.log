@@ -1,0 +1,9 @@
+7512210423	/home/khanh/dsert-build/env
+5704945880	/home/khanh/dsert-build/cuda-11.1
+8146708	/home/khanh/dsert-build/source
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+/dev/sdd       1081101176832 267390746624 758718074880  27% /
+C:\             393038786560 275188039680 117850746880  71% /mnt/c
+               total        used        free      shared  buff/cache   available
+Mem:     16685137920   638861312 12870713344     3129344  3433201664 16046276608
+Swap:     4294967296      274432  4294692864

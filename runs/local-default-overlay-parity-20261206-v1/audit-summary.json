@@ -1,0 +1,14 @@
+{
+  "baseline_forward_seconds": 0.4494393509994552,
+  "lowest_available_host_ram_kib": 8751364,
+  "overlay_forward_seconds": 0.45964937999997346,
+  "peak_total_gpu_used_mib": 5094,
+  "trace_exact": {
+    "RGB": true,
+    "event": true,
+    "proposal_head": false,
+    "radar_3d": true,
+    "thermal": true,
+    "x_conv3_fusion": false
+  }
+}

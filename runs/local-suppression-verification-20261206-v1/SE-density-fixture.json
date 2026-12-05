@@ -1,0 +1,75 @@
+{
+  "after_gate": {
+    "camera_0": {
+      "finite": true,
+      "nonzero": 128,
+      "shape": [
+        2,
+        64
+      ]
+    },
+    "camera_1": {
+      "finite": true,
+      "nonzero": 128,
+      "shape": [
+        2,
+        64
+      ]
+    },
+    "camera_2": {
+      "finite": true,
+      "nonzero": 0,
+      "shape": [
+        2,
+        64
+      ]
+    }
+  },
+  "attention": [
+    "camera_0",
+    "camera_1"
+  ],
+  "before_gate": {
+    "camera_0": {
+      "finite": true,
+      "nonzero": 128,
+      "shape": [
+        2,
+        64
+      ]
+    },
+    "camera_1": {
+      "finite": true,
+      "nonzero": 128,
+      "shape": [
+        2,
+        64
+      ]
+    },
+    "camera_2": {
+      "finite": true,
+      "nonzero": 0,
+      "shape": [
+        2,
+        64
+      ]
+    }
+  },
+  "camera_order": [
+    "camera_0",
+    "camera_1",
+    "camera_2"
+  ],
+  "output": {
+    "finite": true,
+    "nonzero": 62,
+    "shape": [
+      2,
+      64
+    ]
+  },
+  "projection": [
+    "camera_0",
+    "camera_1"
+  ]
+}
