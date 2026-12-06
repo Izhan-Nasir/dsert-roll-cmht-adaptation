@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "script_version_id": "378872309",
+  "frames": [
+    {
+      "drive": "dusk_clear_0",
+      "original_frame": 3064,
+      "points": {
+        "lidar": {
+          "count": 53043,
+          "finite": 53043,
+          "fields": [
+            "x",
+            "y",
+            "z",
+            "intensity"
+          ],
+          "attribute_min_median_max": [
+            0,
+            9,
+            230
+          ]
+        },
+        "radar": {
+          "count": 1254,
+          "finite": 1254,
+          "fields": [
+            "x",
+            "y",
+            "z",
+            "vr"
+          ],
+          "attribute_min_median_max": [
+            -28.1298,
+            -26.3634,
+            6.4032
+          ]
+        }
+      },
+      "vehicles": 1,
+      "pedestrians": 0
+    },
+    {
+      "drive": "night_rain_0",
+      "original_frame": 1880,
+      "points": {
+        "lidar": {
+          "count": 51723,
+          "finite": 51723,
+          "fields": [
+            "x",
+            "y",
+            "z",
+            "intensity"
+          ],
+          "attribute_min_median_max": [
+            0,
+            5,
+            250
+          ]
+        }
+      },
+      "vehicles": 4,
+      "pedestrians": 0
+    },
+    {
+      "drive": "night_rain_1",
+      "original_frame": 954,
+      "points": {
+        "lidar": {
+          "count": 57868,
+          "finite": 57868,
+          "fields": [
+            "x",
+            "y",
+            "z",
+            "intensity"
+          ],
+          "attribute_min_median_max": [
+            0,
+            11,
+            255
+          ]
+        }
+      },
+      "vehicles": 1,
+      "pedestrians": 0
+    },
+    {
+      "drive": "night_rain_2",
+      "original_frame": 326,
+      "points": {
+        "lidar": {
+          "count": 58910,
+          "finite": 58910,
+          "fields": [
+            "x",
+            "y",
+            "z",
+            "intensity"
+          ],
+          "attribute_min_median_max": [
+            0,
+            8,
+            255
+          ]
+        }
+      },
+      "vehicles": 1,
+      "pedestrians": 0
+    }
+  ]
+}
