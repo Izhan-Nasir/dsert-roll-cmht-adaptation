@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Local captures contain private research imagery; keep outside commits.
+screenshots/

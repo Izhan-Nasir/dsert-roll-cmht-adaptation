@@ -1,0 +1,152 @@
+{
+  "bootstrap": {
+    "aggregate": "fixed_equal_drive_mean",
+    "dusk_lidar_gap_ticks_strictly_greater_than": 200,
+    "eligibility_exclusion_alone_starts_segment": false,
+    "interval": "percentile_95",
+    "keep_partial_blocks": true,
+    "new_evaluator_ids_for_duplicates": true,
+    "night_missing_lidar_id_starts_segment": true,
+    "paired_frozen_adapted_and_orientation": true,
+    "record_unestimable_replicates": true,
+    "replicates": 1000,
+    "seed": 2026,
+    "sensitivity_block_frames": [
+      50,
+      200
+    ],
+    "source_unit": "whole_sequence_paired_across_source_modes_and_same_draw_for_all_target_contrasts",
+    "target_block_frames": 100,
+    "target_unit": "ordered_eligible_frame_blocks_within_each_drive_and_recording_segment"
+  },
+  "checkpoint_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034",
+  "class": {
+    "keep_native_pretrained_heads": true,
+    "prediction": "Vehicle",
+    "source": [
+      "Vehicle"
+    ],
+    "target": [
+      "Car",
+      "Truck",
+      "Van",
+      "Bus",
+      "LongVehicle"
+    ]
+  },
+  "contrasts": {
+    "dusk": [
+      "S5-SE",
+      "SE-Z_d"
+    ],
+    "night": [
+      "S5-SER",
+      "SER-Z_d"
+    ],
+    "percent_loss_recovered": "100*(A_m,d-Z_d)/(S5-Z_d) only when estimated drop and entire CI are positive",
+    "primary_drop": "S5-Z_d",
+    "recovery": "A_m,d-Z_d",
+    "remaining_gap": "S5-A_m,d"
+  },
+  "evaluation": {
+    "box_type": "3D",
+    "detector_commit": "158d3e1dce94ce804405ffbc2291351231431541",
+    "gt_present_no_predictions": "AP_zero",
+    "matcher": "Hungarian",
+    "no_eligible_gt": "unestimable",
+    "original_score_thresholds_nms_and_evaluator_score_cuts": true,
+    "output_difficulty_level": 1,
+    "points_per_box_cutoff": null,
+    "raw_difficulty": 0,
+    "retain_empty_frames": true,
+    "units": "AP percentage points",
+    "vehicle_iou": 0.5,
+    "waymo_open_dataset_tf_2_0_0": "1.3.1"
+  },
+  "folds": [
+    {
+      "holdout": "dusk_clear_0",
+      "train": [
+        "night_rain_0",
+        "night_rain_1",
+        "night_rain_2"
+      ]
+    },
+    {
+      "holdout": "night_rain_0",
+      "train": [
+        "dusk_clear_0",
+        "night_rain_1",
+        "night_rain_2"
+      ]
+    },
+    {
+      "holdout": "night_rain_1",
+      "train": [
+        "dusk_clear_0",
+        "night_rain_0",
+        "night_rain_2"
+      ]
+    },
+    {
+      "holdout": "night_rain_2",
+      "train": [
+        "dusk_clear_0",
+        "night_rain_0",
+        "night_rain_1"
+      ]
+    }
+  ],
+  "orientation": {
+    "keep_original_orientation": true,
+    "primary": "released_yaw",
+    "sensitivity": "paired_same_minimal_diagnostic_matcher_all_gt_yaw_vs_full_rotation_for_tail_gt_only",
+    "tail_statistic": "max_corresponding_3d_corner_displacement",
+    "tail_threshold_m": 0.1,
+    "validation": "Require yaw-only fixtures against pinned Waymo before accepting secondary results. A failed validation leaves primary scoring and GT unchanged."
+  },
+  "proposal_recall": {
+    "class_agnostic_proposals": true,
+    "gt": "eligible_vehicle",
+    "iou_3d_min": 0.5,
+    "max_per_frame": 100,
+    "rank_by": "original_proposal_score"
+  },
+  "region": {
+    "absolute_azimuth_max_deg": 35,
+    "coordinate": "box_center",
+    "evaluator_fov_filter": false,
+    "frame": "native_lidar",
+    "horizontal_radius_max_m": 70,
+    "identical_gt_prediction_mask": true,
+    "inclusive": true,
+    "x_min_m": 0
+  },
+  "scope": "Comparison against released annotations. Equivalent completeness and annotation support out to 70 m remain unverified. Transfer loss is not attributable to missing modalities alone, and weather and lighting effects are not separately identified. Stop AP reporting for a material annotation-support failure and return for review. Freeze the region before examining detector accuracy.",
+  "source": {
+    "frames": 352,
+    "manifest_sha256": "b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674",
+    "modes": [
+      "S5",
+      "SE",
+      "SER"
+    ],
+    "revision": "a8e1162b1cc5c95e50ff2020d206af965758ddef",
+    "sequences": 22
+  },
+  "status": "approved",
+  "target": {
+    "event": "suppressed_all_drives",
+    "excluded": 17,
+    "exclusion_reason": "missing_thermal",
+    "frames": 8996,
+    "membership_receipts": {
+      "dusk_clear_0": "15f21c0134a3a369604a15d41e81a05ac44c98647e84e2f791bc9deb1740b577",
+      "night_rain_0": "c3c25604f3b5e21e073797b823e6b89fb51aeb72d0ffbbf8c57512c37289c6d2",
+      "night_rain_1": "1ce4337174a6939d5252db30936b2854dbe9705efa844442ae9e3d166a91e6af",
+      "night_rain_2": "4c832cc624cd589f13d7b95afe65bbda89531325b0ab3917a5e0024f28b50724"
+    },
+    "radar": "retain_unscaled_original_vr_dusk_only"
+  },
+  "version": 1
+}
