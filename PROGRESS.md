@@ -706,3 +706,24 @@ is 38 minutes before contingency, with a proposed 60-minute CPU ceiling.
 Adapted scoring awaits scientific confirmation and execution approval.
 
 [Timing, evidence and output plan](runs/local-m4-recovery-timing-20261206-v1/README.md)
+
+## 2026-12-06 - Final paired M4 recovery evaluation sealed
+
+The authorized CPU-only evaluation completed in 37:46.73, with
+670,420 KiB peak RSS and exit status 0. Completed 1,000 draws per
+block width at 50, 100 and 200 frames and verified all 22 source
+and 549 target leave-one-unit cases. All primary recovery and
+ratio replicates were valid. Verified the archive in a fresh process.
+
+The equal-drive mean fell from 86.918 S5 AP to 59.134 frozen
+target AP, a loss of 27.783 points. A3 reached 57.726 AP and A4
+58.351 AP. Their paired mean recoveries were −1.408 [−2.542, −0.276]
+and −0.783 [−1.284, −0.292] AP points. The direct A3−A4 difference
+was −0.625 [−1.414, 0.151] AP points. Both methods fell below the
+frozen mean and the paired interval for the method comparison includes
+zero. A3 increased AP on night_rain_0 by 3.040 [0.323, 6.366] points.
+Top-100 proposal recall was unchanged in all four held-out drives.
+All results preserve the 682 documented proposal tolerance misses.
+
+[Final tables](runs/local-m4-recovery-final-20261206-v1/tables.md) ·
+[Execution and seal record](runs/local-m4-recovery-final-20261206-v1/README.md)

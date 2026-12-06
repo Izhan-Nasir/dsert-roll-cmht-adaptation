@@ -1,0 +1,1 @@
+bash runs/local-m4-recovery-timing-20261206-v1/run-full.sh runs/local-m4-recovery-final-20261206-v1/approval.json ~/dsert-build/private-M4-recovery-final-20261206-v1

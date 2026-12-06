@@ -479,3 +479,25 @@ The full runner requires documented adjudication for the verified seal
 and separately authorized scoring scope.
 
 [Scientific adjudication proposal](runs/local-m4-recovery-timing-20261206-v1/adjudication.md)
+
+## 2026-12-06 - Sealed independent predictions approved for final recovery
+
+Sameer confirmed using the sealed independent adapted predictions
+subject to the documented scientific approval authority and authorized
+a 60-minute CPU-only evaluation. The approval record is separate from
+the immutable input and measurement seals. Keep the 682 strict box
+tolerance misses, unchanged proposal score tolerance and per-GT recall,
+and unresolved per-discrepancy causes visible in the interpretation.
+Keep shared-stage S5–SE equality by construction distinct from
+independent full-forward compatibility.
+
+The sealed analysis shows negative equal-drive recovery for both
+methods across the three tested block widths. The primary paired
+A3−A4 interval includes zero, so the data do not establish an
+overall winner or equivalence. A4 used 3,072 trainable parameters
+per fit versus 73,728 for A3. The large reduction in trainable
+parameters did not establish an AP gain or faster measured execution.
+Keep the scoring contract and scientific limitations unchanged.
+
+[Approval and exact scope](runs/local-m4-recovery-final-20261206-v1/approval.json) ·
+[Measurement and limitations](runs/local-m4-recovery-final-20261206-v1/README.md)

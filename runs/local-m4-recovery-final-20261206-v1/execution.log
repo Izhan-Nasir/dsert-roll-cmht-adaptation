@@ -1,0 +1,59 @@
+M3-record.json: OK
+baseline/bootstrap-timing.json: OK
+baseline/evaluate.py: OK
+baseline/input-audit.json: OK
+baseline/point-estimates.json: OK
+code/adaptation_recipe.py: OK
+code/bootstrap.py: OK
+code/dsert.py: OK
+code/event_fusion.py: OK
+code/production-paired-v1.py: OK
+code/score.py: OK
+code/validate.py: OK
+contract/scoring-contract-v1.json: OK
+execution/CMHT-resources.log: OK
+execution/CMHT.log: OK
+execution/S5-resources.log: OK
+execution/S5.log: OK
+execution/SER-resources.log: OK
+execution/SER.log: OK
+execution/gpu.csv: OK
+inputs/bulk-budget.json: OK
+inputs/implementation-sha256.txt: OK
+inputs/scoring-inputs.json: OK
+tilt/check.py: OK
+tilt/dusk_clear_0.json: OK
+tilt/fixture-validation.json: OK
+tilt/night_rain_0.json: OK
+tilt/night_rain_1.json: OK
+tilt/night_rain_2.json: OK
+tilt/status.json: OK
+uncertainty/complete.json: OK
+uncertainty/confidence-intervals.json: OK
+uncertainty/leave-one-unit.json: OK
+uncertainty/replicates-1000.npz: OK
+uncertainty/sensitivity-summary.json: OK
+uncertainty/uncertainty.py: OK
+	Command being timed: "/home/khanh/dsert-build/env/bin/python runs/local-m4-heldout-20261206-v1/recovery.py --approval /home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-m4-recovery-final-20261206-v1/approval.json --output /home/khanh/dsert-build/private-M4-recovery-final-20261206-v1"
+	User time (seconds): 10961.99
+	System time (seconds): 161.85
+	Percent of CPU this job got: 490%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 37:46.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 670420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 112
+	Minor (reclaiming a frame) page faults: 30309674
+	Voluntary context switches: 1056088
+	Involuntary context switches: 172217
+	Swaps: 0
+	File system inputs: 13408
+	File system outputs: 8456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
