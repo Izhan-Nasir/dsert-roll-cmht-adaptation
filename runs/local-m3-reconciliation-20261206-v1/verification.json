@@ -1,0 +1,13 @@
+{
+  "verified_receipts": 26,
+  "verified_prediction_counts": {
+    "S5": 352,
+    "SE": 352,
+    "SER": 352,
+    "CMHT": 8996
+  },
+  "paired_proposals": 352,
+  "exclusions": 17,
+  "shared_stage_formal_approval": "requires_documented_confirmation",
+  "training_updates": 0
+}

@@ -1,0 +1,476 @@
+{
+  "50": {
+    "S5": {
+      "minimum": 85.57800054550171,
+      "maximum": 89.81161713600159,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "SE": {
+      "minimum": 85.91423034667969,
+      "maximum": 90.14304280281067,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "SER": {
+      "minimum": 82.14702606201172,
+      "maximum": 86.15999221801758,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "additional_radar_loss": {
+      "minimum": 3.3270835876464844,
+      "maximum": 4.226332902908325,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "combined_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0": {
+      "minimum": 65.29185175895691,
+      "maximum": 68.53178143501282,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/matched_modality_loss": {
+      "minimum": -0.3772854804992676,
+      "maximum": 0.008374452590942383,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/residual_loss": {
+      "minimum": 18.69109869003296,
+      "maximum": 23.702865839004517,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/total_loss": {
+      "minimum": 18.385732173919678,
+      "maximum": 23.371440172195435,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/ap": {
+      "minimum": 57.83712789416313,
+      "maximum": 61.357925087213516,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/matched_modality_loss": {
+      "minimum": 2.1680355072021484,
+      "maximum": 2.9276281595230103,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/residual_loss": {
+      "minimum": 22.98741415143013,
+      "maximum": 28.02128866314888,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/total_loss": {
+      "minimum": 25.55958852171898,
+      "maximum": 30.677150934934616,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "event_loss": {
+      "minimum": -0.3772854804992676,
+      "maximum": 0.008374452590942383,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_0": {
+      "minimum": 34.64669585227966,
+      "maximum": 39.03326690196991,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/residual_loss": {
+      "minimum": 44.35289204120636,
+      "maximum": 49.21713173389435,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/total_loss": {
+      "minimum": 47.884246706962585,
+      "maximum": 52.86875665187836,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_1": {
+      "minimum": 66.38875603675842,
+      "maximum": 70.32371163368225,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/residual_loss": {
+      "minimum": 13.062447309494019,
+      "maximum": 18.019819259643555,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/total_loss": {
+      "minimum": 16.593801975250244,
+      "maximum": 21.671444177627563,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_2": {
+      "minimum": 59.82530117034912,
+      "maximum": 73.90848994255066,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/residual_loss": {
+      "minimum": 9.47766900062561,
+      "maximum": 23.56085777282715,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/total_loss": {
+      "minimum": 13.009023666381836,
+      "maximum": 27.092212438583374,
+      "estimable_cases": 275,
+      "unestimable_cases": 0
+    }
+  },
+  "100": {
+    "S5": {
+      "minimum": 85.57800054550171,
+      "maximum": 89.81161713600159,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "SE": {
+      "minimum": 85.91423034667969,
+      "maximum": 90.14304280281067,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "SER": {
+      "minimum": 82.14702606201172,
+      "maximum": 86.15999221801758,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "additional_radar_loss": {
+      "minimum": 3.3270835876464844,
+      "maximum": 4.226332902908325,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "combined_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0": {
+      "minimum": 64.16739225387573,
+      "maximum": 69.57750916481018,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/matched_modality_loss": {
+      "minimum": -0.3772854804992676,
+      "maximum": 0.008374452590942383,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/residual_loss": {
+      "minimum": 17.645370960235596,
+      "maximum": 23.702865839004517,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/total_loss": {
+      "minimum": 17.340004444122314,
+      "maximum": 23.371440172195435,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/ap": {
+      "minimum": 57.538289576768875,
+      "maximum": 61.375001817941666,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/matched_modality_loss": {
+      "minimum": 2.1680355072021484,
+      "maximum": 2.9276281595230103,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/residual_loss": {
+      "minimum": 22.97033742070198,
+      "maximum": 28.02128866314888,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/total_loss": {
+      "minimum": 25.54251179099083,
+      "maximum": 30.677150934934616,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "event_loss": {
+      "minimum": -0.3772854804992676,
+      "maximum": 0.008374452590942383,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_0": {
+      "minimum": 33.85051488876343,
+      "maximum": 39.80008661746979,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/residual_loss": {
+      "minimum": 43.58607232570648,
+      "maximum": 49.53564405441284,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/total_loss": {
+      "minimum": 47.11742699146271,
+      "maximum": 53.06699872016907,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_1": {
+      "minimum": 65.94197750091553,
+      "maximum": 71.02236151695251,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/residual_loss": {
+      "minimum": 12.363797426223755,
+      "maximum": 18.019819259643555,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/total_loss": {
+      "minimum": 15.89515209197998,
+      "maximum": 21.671444177627563,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_2": {
+      "minimum": 58.629947900772095,
+      "maximum": 73.97679686546326,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/residual_loss": {
+      "minimum": 9.409362077713013,
+      "maximum": 24.756211042404175,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/total_loss": {
+      "minimum": 12.940716743469238,
+      "maximum": 28.2875657081604,
+      "estimable_cases": 189,
+      "unestimable_cases": 0
+    }
+  },
+  "200": {
+    "S5": {
+      "minimum": 85.57800054550171,
+      "maximum": 89.81161713600159,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "SE": {
+      "minimum": 85.91423034667969,
+      "maximum": 90.14304280281067,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "SER": {
+      "minimum": 82.14702606201172,
+      "maximum": 86.15999221801758,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "additional_radar_loss": {
+      "minimum": 3.3270835876464844,
+      "maximum": 4.226332902908325,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "combined_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0": {
+      "minimum": 62.28336691856384,
+      "maximum": 69.51751112937927,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/matched_modality_loss": {
+      "minimum": -0.3772854804992676,
+      "maximum": 0.008374452590942383,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/residual_loss": {
+      "minimum": 17.705368995666504,
+      "maximum": 24.939513206481934,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "dusk_clear_0/total_loss": {
+      "minimum": 17.400002479553223,
+      "maximum": 24.634146690368652,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/ap": {
+      "minimum": 57.31165334582329,
+      "maximum": 61.01747527718544,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/matched_modality_loss": {
+      "minimum": 2.1680355072021484,
+      "maximum": 2.9276281595230103,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/residual_loss": {
+      "minimum": 23.327863961458206,
+      "maximum": 28.02128866314888,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "equal_drive_mean/total_loss": {
+      "minimum": 25.900038331747055,
+      "maximum": 30.677150934934616,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "event_loss": {
+      "minimum": -0.3772854804992676,
+      "maximum": 0.008374452590942383,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_0": {
+      "minimum": 31.424584984779358,
+      "maximum": 40.67328870296478,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/residual_loss": {
+      "minimum": 42.71287024021149,
+      "maximum": 51.96157395839691,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_0/total_loss": {
+      "minimum": 46.24422490596771,
+      "maximum": 55.49292862415314,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_1": {
+      "minimum": 64.43781852722168,
+      "maximum": 71.32251858711243,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/residual_loss": {
+      "minimum": 12.063640356063843,
+      "maximum": 18.94834041595459,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_1/total_loss": {
+      "minimum": 15.594995021820068,
+      "maximum": 22.479695081710815,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_2": {
+      "minimum": 57.723402976989746,
+      "maximum": 72.54669070243835,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/matched_modality_loss": {
+      "minimum": 2.9998064041137695,
+      "maximum": 3.900712728500366,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/residual_loss": {
+      "minimum": 10.839468240737915,
+      "maximum": 25.662755966186523,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    },
+    "night_rain_2/total_loss": {
+      "minimum": 14.37082290649414,
+      "maximum": 29.19411063194275,
+      "estimable_cases": 151,
+      "unestimable_cases": 0
+    }
+  }
+}

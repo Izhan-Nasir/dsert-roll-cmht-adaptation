@@ -1,0 +1,55 @@
+58:        unq_coords, unq_inv, unq_cnt = torch.unique(merge_coords, return_inverse=True, return_counts=True)
+60:        points_mean = torch_scatter.scatter_mean(points_data, unq_inv, dim=0)
+125:        unq_coords, unq_inv, unq_cnt = torch.unique(merge_coords, return_inverse=True, return_counts=True)
+127:        points_mean = torch_scatter.scatter_mean(points_data, unq_inv, dim=0)
+    11	    index = broadcast(index, src, dim)
+    12	    if out is None:
+    13	        size = list(src.size())
+    14	        if dim_size is not None:
+    15	            size[dim] = dim_size
+    16	        elif index.numel() == 0:
+    17	            size[dim] = 0
+    18	        else:
+    19	            size[dim] = int(index.max()) + 1
+    20	        out = torch.zeros(size, dtype=src.dtype, device=src.device)
+    21	        return out.scatter_add_(dim, index, src)
+    22	    else:
+    23	        return out.scatter_add_(dim, index, src)
+    24	
+    25	
+    26	def scatter_add(src: torch.Tensor, index: torch.Tensor, dim: int = -1,
+    27	                out: Optional[torch.Tensor] = None,
+    28	                dim_size: Optional[int] = None) -> torch.Tensor:
+    29	    return scatter_sum(src, index, dim, out, dim_size)
+    30	
+    31	
+    32	def scatter_mul(src: torch.Tensor, index: torch.Tensor, dim: int = -1,
+    33	                out: Optional[torch.Tensor] = None,
+    34	                dim_size: Optional[int] = None) -> torch.Tensor:
+    35	    return torch.ops.torch_scatter.scatter_mul(src, index, dim, out, dim_size)
+    36	
+    37	
+    38	def scatter_mean(src: torch.Tensor, index: torch.Tensor, dim: int = -1,
+    39	                 out: Optional[torch.Tensor] = None,
+    40	                 dim_size: Optional[int] = None) -> torch.Tensor:
+    41	    out = scatter_sum(src, index, dim, out, dim_size)
+    42	    dim_size = out.size(dim)
+    43	
+    44	    index_dim = dim
+    45	    if index_dim < 0:
+    46	        index_dim = index_dim + src.dim()
+    47	    if index.dim() <= index_dim:
+    48	        index_dim = index.dim() - 1
+    49	
+    50	    ones = torch.ones(index.size(), dtype=src.dtype, device=src.device)
+    51	    count = scatter_sum(ones, index, index_dim, None, dim_size)
+    52	    count[count < 1] = 1
+    53	    count = broadcast(count, out, dim)
+    54	    if out.is_floating_point():
+    55	        out.true_divide_(count)
+    56	    else:
+    57	        out.div_(count, rounding_mode='floor')
+    58	    return out
+Note:
+    This operation may behave nondeterministically when given tensors on a CUDA device. See :doc:`/notes/randomness` for more information.
+

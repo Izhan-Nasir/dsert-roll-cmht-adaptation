@@ -1,0 +1,788 @@
+{
+  "50": {
+    "S5": {
+      "estimate": 86.9175136089325,
+      "ci95": [
+        79.21749621629715,
+        93.91232818365097
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "SE": {
+      "estimate": 87.22288012504578,
+      "ci95": [
+        79.63456407189369,
+        94.10659670829773
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "SER": {
+      "estimate": 83.38615894317627,
+      "ci95": [
+        75.42981192469597,
+        90.56662276387215
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "additional_radar_loss": {
+      "estimate": 3.836721181869507,
+      "ci95": [
+        2.2140631079673767,
+        5.987296998500823
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "combined_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0": {
+      "estimate": 66.44017696380615,
+      "ci95": [
+        56.80464655160904,
+        76.81803032755852
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/matched_modality_loss": {
+      "estimate": -0.30536651611328125,
+      "ci95": [
+        -1.2726640701293945,
+        0.17953425645828244
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/residual_loss": {
+      "estimate": 20.782703161239624,
+      "ci95": [
+        8.261788338422775,
+        33.020559549331665
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/total_loss": {
+      "estimate": 20.477336645126343,
+      "ci95": [
+        7.775309979915619,
+        32.6059167087078
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/ap": {
+      "estimate": 59.13446620106697,
+      "ci95": [
+        53.00821419805288,
+        66.60209726542234
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/matched_modality_loss": {
+      "estimate": 2.572174370288849,
+      "ci95": [
+        1.1098234355449677,
+        4.386568032205105
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/residual_loss": {
+      "estimate": 25.210873037576675,
+      "ci95": [
+        14.05223473906517,
+        34.20760240405797
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/total_loss": {
+      "estimate": 27.783047407865524,
+      "ci95": [
+        16.9963688403368,
+        36.487790420651436
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "event_loss": {
+      "estimate": -0.30536651611328125,
+      "ci95": [
+        -1.2726640701293945,
+        0.17953425645828244
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0": {
+      "estimate": 36.94286048412323,
+      "ci95": [
+        25.100256204605103,
+        49.91322807967663
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/residual_loss": {
+      "estimate": 46.44329845905304,
+      "ci95": [
+        30.88446334004402,
+        61.10431853681803
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/total_loss": {
+      "estimate": 49.974653124809265,
+      "ci95": [
+        34.75633218884468,
+        64.56720553338528
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1": {
+      "estimate": 68.14017295837402,
+      "ci95": [
+        60.39325386285782,
+        75.62610566616058
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/residual_loss": {
+      "estimate": 15.245985984802246,
+      "ci95": [
+        3.7542472779750824,
+        25.294459760189056
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/total_loss": {
+      "estimate": 18.77734065055847,
+      "ci95": [
+        7.5611647963523865,
+        28.929972350597378
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2": {
+      "estimate": 65.01465439796448,
+      "ci95": [
+        46.676973924040794,
+        83.86802360415459
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/residual_loss": {
+      "estimate": 18.371504545211792,
+      "ci95": [
+        -2.3097808659076686,
+        38.220023512840264
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/total_loss": {
+      "estimate": 21.902859210968018,
+      "ci95": [
+        1.267024725675583,
+        41.73245944082737
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    }
+  },
+  "100": {
+    "S5": {
+      "estimate": 86.9175136089325,
+      "ci95": [
+        79.21749621629715,
+        93.91232818365097
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "SE": {
+      "estimate": 87.22288012504578,
+      "ci95": [
+        79.63456407189369,
+        94.10659670829773
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "SER": {
+      "estimate": 83.38615894317627,
+      "ci95": [
+        75.42981192469597,
+        90.56662276387215
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "additional_radar_loss": {
+      "estimate": 3.836721181869507,
+      "ci95": [
+        2.2140631079673767,
+        5.987296998500823
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "combined_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0": {
+      "estimate": 66.44017696380615,
+      "ci95": [
+        54.44114699959755,
+        77.98878952860832
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/matched_modality_loss": {
+      "estimate": -0.30536651611328125,
+      "ci95": [
+        -1.2726640701293945,
+        0.17953425645828244
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/residual_loss": {
+      "estimate": 20.782703161239624,
+      "ci95": [
+        6.282590180635452,
+        34.766682982444756
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/total_loss": {
+      "estimate": 20.477336645126343,
+      "ci95": [
+        6.135375648736955,
+        34.64726686477661
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/ap": {
+      "estimate": 59.13446620106697,
+      "ci95": [
+        51.64570554159582,
+        67.14601097628474
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/matched_modality_loss": {
+      "estimate": 2.572174370288849,
+      "ci95": [
+        1.1098234355449677,
+        4.386568032205105
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/residual_loss": {
+      "estimate": 25.210873037576675,
+      "ci95": [
+        14.123531226068735,
+        35.55909372866153
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/total_loss": {
+      "estimate": 27.783047407865524,
+      "ci95": [
+        16.95897677913308,
+        38.06899355724454
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "event_loss": {
+      "estimate": -0.30536651611328125,
+      "ci95": [
+        -1.2726640701293945,
+        0.17953425645828244
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0": {
+      "estimate": 36.94286048412323,
+      "ci95": [
+        23.03064662963152,
+        51.78176611661911
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/residual_loss": {
+      "estimate": 46.44329845905304,
+      "ci95": [
+        29.602798968553543,
+        62.534237429499626
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/total_loss": {
+      "estimate": 49.974653124809265,
+      "ci95": [
+        33.53477247059345,
+        66.065289452672
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1": {
+      "estimate": 68.14017295837402,
+      "ci95": [
+        60.43514758348465,
+        76.60543397068977
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/residual_loss": {
+      "estimate": 15.245985984802246,
+      "ci95": [
+        3.456328809261322,
+        25.76888859272003
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/total_loss": {
+      "estimate": 18.77734065055847,
+      "ci95": [
+        7.328602373600006,
+        29.13853600621223
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2": {
+      "estimate": 65.01465439796448,
+      "ci95": [
+        43.520110845565796,
+        85.60494154691696
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/residual_loss": {
+      "estimate": 18.371504545211792,
+      "ci95": [
+        -2.954752296209335,
+        41.32169656455516
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/total_loss": {
+      "estimate": 21.902859210968018,
+      "ci95": [
+        0.8699566125869753,
+        45.27587629854679
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    }
+  },
+  "200": {
+    "S5": {
+      "estimate": 86.9175136089325,
+      "ci95": [
+        79.21749621629715,
+        93.91232818365097
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "SE": {
+      "estimate": 87.22288012504578,
+      "ci95": [
+        79.63456407189369,
+        94.10659670829773
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "SER": {
+      "estimate": 83.38615894317627,
+      "ci95": [
+        75.42981192469597,
+        90.56662276387215
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "additional_radar_loss": {
+      "estimate": 3.836721181869507,
+      "ci95": [
+        2.2140631079673767,
+        5.987296998500823
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "combined_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0": {
+      "estimate": 66.44017696380615,
+      "ci95": [
+        53.77675250172615,
+        78.97154346108437
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/matched_modality_loss": {
+      "estimate": -0.30536651611328125,
+      "ci95": [
+        -1.2726640701293945,
+        0.17953425645828244
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/residual_loss": {
+      "estimate": 20.782703161239624,
+      "ci95": [
+        5.625413209199905,
+        35.977767407894135
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "dusk_clear_0/total_loss": {
+      "estimate": 20.477336645126343,
+      "ci95": [
+        5.41903555393219,
+        35.75075402855873
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/ap": {
+      "estimate": 59.13446620106697,
+      "ci95": [
+        52.35314819961786,
+        67.0365752093494
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/matched_modality_loss": {
+      "estimate": 2.572174370288849,
+      "ci95": [
+        1.1098234355449677,
+        4.386568032205105
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/residual_loss": {
+      "estimate": 25.210873037576675,
+      "ci95": [
+        13.973654303699732,
+        35.22318763658404
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "equal_drive_mean/total_loss": {
+      "estimate": 27.783047407865524,
+      "ci95": [
+        16.439202446490526,
+        38.112244522199035
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "event_loss": {
+      "estimate": -0.30536651611328125,
+      "ci95": [
+        -1.2726640701293945,
+        0.17953425645828244
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0": {
+      "estimate": 36.94286048412323,
+      "ci95": [
+        19.770254977047443,
+        58.121735751628876
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/residual_loss": {
+      "estimate": 46.44329845905304,
+      "ci95": [
+        25.51107630133629,
+        65.43756145983934
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_0/total_loss": {
+      "estimate": 49.974653124809265,
+      "ci95": [
+        28.76059263944626,
+        68.84581785649061
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1": {
+      "estimate": 68.14017295837402,
+      "ci95": [
+        60.69818362593651,
+        77.89831966161728
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/residual_loss": {
+      "estimate": 15.245985984802246,
+      "ci95": [
+        1.941610425710678,
+        26.186261922121048
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_1/total_loss": {
+      "estimate": 18.77734065055847,
+      "ci95": [
+        6.044073551893235,
+        29.181629866361618
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2": {
+      "estimate": 65.01465439796448,
+      "ci95": [
+        52.02012062072754,
+        83.87399315834045
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/matched_modality_loss": {
+      "estimate": 3.5313546657562256,
+      "ci95": [
+        1.78171306848526,
+        5.88245153427124
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/residual_loss": {
+      "estimate": 18.371504545211792,
+      "ci95": [
+        -1.3277046382427213,
+        33.77575308084488
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    },
+    "night_rain_2/total_loss": {
+      "estimate": 21.902859210968018,
+      "ci95": [
+        1.3905377686023717,
+        37.2088123857975
+      ],
+      "valid_replicates": 1000,
+      "valid_fraction": 1.0,
+      "unestimable_replicates": 0
+    }
+  }
+}

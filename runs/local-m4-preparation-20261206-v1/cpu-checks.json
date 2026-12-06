@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "torch": "1.10.0+cu111",
+  "checkpoint_shapes": {
+    "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": [
+      64,
+      64
+    ],
+    "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": [
+      64,
+      64
+    ],
+    "lidar.roi_head.shared_fc_layer.4": [
+      256,
+      256,
+      1
+    ]
+  },
+  "folds": {
+    "dusk_clear_0": {
+      "schedule_sha256": "4c2d075983b8981298b6442e410b5e40763546adff2bcfc767f1d36c1253ef32",
+      "exposures": 1024,
+      "counts": {
+        "night_rain_0": 343,
+        "night_rain_1": 350,
+        "night_rain_2": 331
+      }
+    },
+    "night_rain_0": {
+      "schedule_sha256": "eac59aed9d94c5c3626dfe896d7318a2ad5622c39d0ed0579c43955894da7b28",
+      "exposures": 1024,
+      "counts": {
+        "dusk_clear_0": 341,
+        "night_rain_1": 357,
+        "night_rain_2": 326
+      }
+    },
+    "night_rain_1": {
+      "schedule_sha256": "ea6cf0cc86b087bc4eadddef3f15c6de915e069e5fd90dc9e987fbf5570c1932",
+      "exposures": 1024,
+      "counts": {
+        "dusk_clear_0": 348,
+        "night_rain_0": 365,
+        "night_rain_2": 311
+      }
+    },
+    "night_rain_2": {
+      "schedule_sha256": "a2ec4c1068b4037a941a9ad9d2fe6efeb50d102c92bae966aa2b83b260b89121",
+      "exposures": 1024,
+      "counts": {
+        "dusk_clear_0": 343,
+        "night_rain_0": 368,
+        "night_rain_1": 313
+      }
+    }
+  },
+  "overlap": "no cross-drive retained sensor hash matches; night timestamps absent",
+  "backward": 0,
+  "optimizer_updates": 0
+}

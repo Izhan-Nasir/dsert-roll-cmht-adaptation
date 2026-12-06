@@ -308,3 +308,109 @@ cross-release sign and unit equivalence unverified.
 
 [Sealed contract](runs/local-bulk-acquisition-20261206-v1/scoring-contract-v1.json)
 [Original A3/A4 proposal](runs/local-bulk-acquisition-20261206-v1/adaptation-recipe.md)
+
+## 2026-12-06 - Bulk acquisition paused at the accounting gate
+
+The approved envelope requires verifiable cumulative HTTP body bytes.
+The initial Requests configuration could consume redirects before
+metering. Acquisition was stopped before source shard 1 completed.
+Preserve verified partial artifacts and the initial network ledger.
+The verified redirect-meter correction does not recover the missing
+historical byte count. Resume requires review of the cumulative
+accounting basis. The scoring contract, populations and modality
+policies are unchanged by the acquisition stop.
+
+[Accounting evidence](runs/local-bulk-acquisition-20261206-v1/accounting-stop.md)
+
+## 2026-12-06 - Prospective transfer accounting approved
+
+Sameer approved a fresh 17,500,000,000-byte HTTP response-body ceiling.
+The prior 341,712,201 metered bytes and the 1,058,617-byte in-flight
+reservation remain separate. The reservation is capacity rather than
+confirmed consumption. Prior redirect-body bytes remain unknown and
+the original 18 GB cumulative ceiling cannot be certified. Preserve the
+historical ledger and track newly consumed bodies in a separate ledger.
+The combined acquisition/conversion time remains limited to six hours,
+including the 254.66-second prior attempt. Other storage, modality and
+scientific conditions are unchanged.
+
+[Resumption preflight](runs/local-bulk-acquisition-20261206-v1/resume-preflight.json)
+[Live transfer receipt](runs/local-bulk-acquisition-20261206-v1/resume-live.json)
+
+## 2026-12-06 - CMHT download concurrency amendment
+
+Sameer approved up to four request workers after completing and sealing
+the current shard. Preserve the prospective meter, one active shard,
+the original rosters and all caps. Return to two on repeated timeout,
+rate limiting, accounting error or storage pressure. Four-worker
+results must precede any review of higher concurrency.
+
+The shard 6 converter encountered an original non-Vehicle class outside
+its smoke-sample class map. Retain those original class names,
+annotations and rotations while using the sealed mapping for the
+approved classes. The pinned loader selects its native classes.
+The scientific Vehicle mapping and scoring configuration are unchanged.
+
+## 2026-12-06 - CMHT download limit increased to 16
+
+Sameer approved up to sixteen concurrent requests only after the active
+four-worker shard is sealed and reopened. Keep one active shard,
+the serial verified converter, the same prospective ledger and all
+original bounds. On provider throttling, repeated delivery failures,
+memory pressure or comparable throughput regression, step down to eight,
+four or two. Respect valid provider retry delays. The sealed scoring
+contract and production inference approval gate are unchanged.
+
+The sixteen-worker window measured 3.372 MB/s against 0.881 MB/s in
+the four-worker window and 0.538 MB/s over a two-worker shard download.
+The sample conditions differ in range-size mix. After a TLS timeout
+and a corrected retry handler, the remaining work completed with eight
+workers. This was an acquisition setting only. The approved scoring,
+annotation scope, class mapping, modality policy and inference limits
+remain unchanged. The historical unmetered redirect prefix remains
+unknown. Production and study evaluation await explicit approval.
+
+[Concurrency outcomes](runs/local-bulk-acquisition-20261206-v1/concurrency-results.md)
+
+## 2026-12-06 - M3 proposal equivalence gate remains in force
+
+The S5/SE paired comparison failed on source frame 76 at the original
+rtol 1e-5 and atol 1e-6. The approved depth-zero fallback did not resolve
+it. Keep sealed predictions and exact scientific tolerances. A
+stage-level diagnostic requires review before further work. No
+interpretation of transfer loss, uncertainty or training feasibility
+is drawn from incomplete data.
+
+## 2026-12-06 - Proposal drift localized to LiDAR voxel aggregation
+
+The same-mode discrepancy, identical reduction inputs and exact
+offline rounding witness support order-dependent CUDA sum rounding.
+The diagnosis needs no further forward. Review a narrowly scoped
+fixed-order FP32 LiDAR voxel reduction and its compatibility with
+sealed results separately before resuming M3. The original contract
+and tolerances remain in force.
+
+[Diagnostic execution](runs/local-m3-frame76-diagnostic-20261206-v1/execute.log)
+
+## 2026-12-06 - Fixed-order candidate requires native compatibility review
+
+The approved candidate uses original filtered point-row order within
+each LiDAR voxel. Internal proposal equivalence passed. Sealed native
+frame-76 S5 compatibility failed under the existing tolerance, so
+the correction remains opt-in and unapproved for production. Preserve
+the original scoring contract and 367 prediction artifacts separately.
+A proposed four-frame target check, a consistent execution version
+and rebaselining are pending explicit review.
+
+[Per-tensor comparisons](runs/local-fixed-voxel-20261206-v1/comparison.json)
+
+## 2026-12-06 - Native shared-stage M3 seal verified, confirmation pending
+
+The authoritative seal contains final numerical measurements under
+native shared-stage v1. The paired source states share the pre-ROI
+range features and proposals while camera and ROI processing are
+separate. Equality is by construction. The historical independent
+proposal failure and fixed-order failures are preserved. Do not infer
+method approval from numerical completion. Confirm this protocol
+explicitly and record approval outside the immutable seal before
+authorizing bounded M4 execution. The eight-fit budget remains open.

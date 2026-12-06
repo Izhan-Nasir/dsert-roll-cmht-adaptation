@@ -469,3 +469,157 @@ bootstrap, coverage and modality decisions. The accompanying checksum
 was generated and verified before any production forward.
 
 [Contract checksum](runs/local-bulk-acquisition-20261206-v1/scoring-contract-v1.sha256)
+
+## 2026-12-06 - Local milestone committed and bulk acquisition stopped
+
+Local commit `4e64b1123d31aaf218847db5cb9bed27fec20acb` on
+`sameer/full-study` records the sealed contract and reviewed evidence.
+Acquisition stopped in source shard 1 after finding that the installed
+HTTP client reads redirect bodies outside the initial byte meter.
+The meter recorded 341,712,201 bytes with a 1,058,617-byte reservation.
+The actual cumulative total is unverified. An offline audit rechecked
+359 raw members and 64 event grids for four complete source sequences.
+Zero shards were sealed and no target acquisition started. The
+corrected runner passed eleven offline fixtures and is held at the
+accounting gate. The four production dry plans match the 10,052 frozen
+frame-forwards. No forward was executed.
+
+[Stop record](runs/local-bulk-acquisition-20261206-v1/accounting-stop.md)
+[Partial measurements](runs/local-bulk-acquisition-20261206-v1/partial-summary.json)
+[Production plan](runs/local-bulk-acquisition-20261206-v1/production-plan.md)
+
+## 2026-12-06 - Corrected byte meter verified live and acquisition resumed
+
+Reverified the previous private partial inventory. The repriced payload
+was 17,072,363,545 bytes, leaving 427,636,455 bytes for response overhead
+under the approved prospective cap. Twelve offline fixtures passed.
+The live check retrieved one required thermal member and verified its
+190,090-byte pinned LFS object, plus a metered 1,080-byte redirect.
+Both responses reconcile to the prospective ledger. The member is kept
+for the incomplete first shard. Both Windows D: and WSL free space
+were verified before the live request and monitored during the run.
+
+[Offline fixtures](runs/local-bulk-acquisition-20261206-v1/resume-fixtures.log)
+[Live receipt](runs/local-bulk-acquisition-20261206-v1/resume-live.json)
+
+Both source shards sealed and a fresh consumer verified 352 original
+frames and 352 FP32 event grids. The first target shard had a socket
+read timeout after a host clock discontinuity. The prospective ledger
+settled cleanly and the continuation verified both sealed source
+shards and existing target members. Only missing target ranges were
+requested. Active time is charged conservatively across attempts.
+
+[Transport recovery record](runs/local-bulk-acquisition-20261206-v1/transport-recovery.md)
+
+The original two-worker phase finished downloading shard 6 at 0.538 MB/s
+but stopped on a non-Vehicle original class. Retaining unmapped
+original names allowed offline conversion, fresh-consumer verification
+and a clean boundary at shard 6. It used no additional HTTP bodies.
+The approved four-worker stage then opened shard 7. A fail-closed
+boundary guard prevents that in-memory runner opening shard 8 before
+the approved 16-worker switch.
+
+[Two-worker download measured baseline](runs/local-bulk-acquisition-20261206-v1/two-worker-rate.json)
+
+## 2026-12-06 - All eleven bulk-acquisition shards sealed
+
+A fresh consumer validated all eleven sealed shards, all 352 source
+frames and their 352 finite FP32 event grids, and all 8,996 eligible
+CMHT frames with the original 17 exclusions. CMHT counts are 3,377 dusk,
+3,108 night rain 0, 1,864 night rain 1 and 647 night rain 2. The
+final check compared converted label records with the original classes,
+boxes and rotations and checked radar/event path selection.
+
+The unchanged prospective ledger closed at 17,084,886,319 response-body
+bytes, leaving 415,113,681 bytes. The original prefix remains separately
+recorded at 341,712,201 metered bytes, a 1,058,617-byte in-flight
+reservation and unknown redirect bytes. The combined active-time charge
+was 16,527.95 seconds, including a conservative allowance for the
+host-discontinuity attempt. The successful conversion and event-grid
+verification timers sum to 700.279 seconds. Aggregate unique allocated
+shard storage was 39,979,511,808 bytes. Peak sampled shard storage plus
+scratch and reserve was 6,219,678,848 bytes.
+
+Four workers sustained 0.881 MB/s over five minutes and 1.014 MB/s over
+the whole shard 7 download. Sixteen sustained 3.372 MB/s in the
+predeclared window. A TLS timeout in shard 10 exposed a handler naming
+collision. After the fix, eight workers finished the remaining ranges
+and the final shard without resetting the meter. All sixteen fixtures
+passed after the retry fix.
+
+The scoring contract checksum and original local milestone were
+reverified. Production roster-only dry plans cover 10,052 frame-forwards
+and retain the proposed 69-minute ceiling. No detector forward,
+study AP, adaptation or training was run.
+
+[Final population checks](runs/local-bulk-acquisition-20261206-v1/final-population.json)
+[Final storage and time](runs/local-bulk-acquisition-20261206-v1/final-resource-summary.json)
+[Concurrency evidence](runs/local-bulk-acquisition-20261206-v1/concurrency-results.md)
+[Production commands](runs/local-bulk-acquisition-20261206-v1/production-plan.md)
+
+## 2026-12-06 - M3 stopped at S5/SE proposal equivalence
+
+S5 sealed 352 predictions and SE verified 15 frames. SE frame 76 of
+Clear/2025_04_01_16_11_05 exceeded the approved elementwise proposal
+tolerance. The one bounded depth-zero attempt repeated the same
+coordinate discrepancy. Prediction checksums and diagnostic tensors
+are preserved privately. No verified frame was repeated, and SER and
+CMHT did not start. No study AP or training ran.
+
+The pinned Waymo CPU fixtures passed. The bootstrap block sampler,
+timing gate, deterministic neutral example selection, private render
+script and post-M3 A3/A4 parameter recipe are prepared. The next
+request is a bounded stage-level diagnostic on frame 76, followed by
+a decision on scientific execution if the integrity failure persists.
+
+[M3 stop and recovery evidence](runs/local-m3-20261206-v1/README.md)
+
+## 2026-12-06 - Frame 76 proposal divergence localized
+
+Two approved diagnostic forwards completed in 25.00 seconds. Raw
+range inputs, shared calibration and preprocessing, voxel coordinates
+and counts agreed exactly. The first range divergence was the LiDAR
+FP32 scatter mean. Offline permutations of the three captured inputs
+reproduced both means exactly. NMS and ordered proposal classes agreed
+with ten proposals per mode. One box value exceeded tolerance.
+Diagnostic S5 also failed the same-mode check against the sealed S5
+reference. All 367 production artifacts remain preserved.
+
+[Tensor comparison](runs/local-m3-frame76-diagnostic-20261206-v1/comparison.json)
+[Operator evidence](runs/local-m3-frame76-diagnostic-20261206-v1/operator-evidence.log)
+
+## 2026-12-06 - Fixed-order LiDAR mean verified on two source frames
+
+All synthetic fixtures matched the independent FP32 reference across
+eight repetitions. Six approved forwards completed in 50.80 seconds.
+Corrected proposals were bitwise identical across frame-76 repetitions
+and S5/SE comparisons on both frames. Frame 67 passed against both
+native references. Frame 76 passed against instrumented native S5
+but exceeded the established tolerance against sealed production S5
+on one proposal box and one final box element in each corrected S5 run.
+The frozen checkpoint digest matched before and after all six forwards.
+
+The corrected reduction added about 89.27 ms and 2,489,344 B of peak
+allocated memory on the captured frame-76 input. All original
+predictions remain immutable. Production stays paused for review.
+
+[Verification record](runs/local-fixed-voxel-20261206-v1/README.md)
+[Draft execution amendment](runs/local-fixed-voxel-20261206-v1/numerical-amendment-draft.json)
+
+## 2026-12-06 - M3 reconciled and M4 CPU preparation complete
+
+Reopened the immutable native-shared-stage M3 seal, verified 26
+receipts and 10,052 prediction artifacts, and checked all 352 paired
+proposals for exact agreement. The complete sealed point estimates,
+bootstrap and tilt results were recovered without rerunning them.
+Formal confirmation of shared-stage v1 is still pending.
+
+Implemented an opt-in native-objective A3/A4 path, fold-restricted
+paired scheduling and integrity-checked checkpoint save/restore.
+CPU checks passed against the original checkpoint entries and a
+matching synthetic module, and found no retained sensor hash overlap
+between drives. Zero backward passes and optimizer updates. The next
+execution is bounded feasibility after the two approvals.
+
+[M3 reconciliation](runs/local-m3-reconciliation-20261206-v1/README.md)
+[M4 preparation](runs/local-m4-preparation-20261206-v1/README.md)
