@@ -3,16 +3,15 @@ import json
 from pathlib import Path
 
 import numpy as np
-import torch
-
-from al3d_det.models import load_data_to_gpu
 from waymo_vehicle_eval import evaluate
 
 
-def score_pilot(model, dataset, sample, out, control="S5"):
+def score_pilot(model, dataset, sample, out, control="S5", score=True):
     import hashlib
     import os
     import pickle
+    import torch
+    from al3d_det.models import load_data_to_gpu
 
     if control not in ("S5", "SE", "SER"):
         raise ValueError("Unknown source control")
@@ -34,8 +33,16 @@ def score_pilot(model, dataset, sample, out, control="S5"):
     if len(set(wanted)) != 352 or len(wanted) != 352 or not set(wanted).issubset(index):
         raise ValueError("Pilot membership mismatch")
     predicted, truth = [], []
+    saved = out / "pilot-frames.pkl"
+    if saved.exists():
+        with saved.open("rb") as stream:
+            keys, predicted, truth = pickle.load(stream)
+        if keys != wanted[:len(keys)] or len(keys) != len(predicted) or len(keys) != len(truth):
+            raise ValueError("Saved frame checkpoint does not match the pilot")
+        print("RESUME_SOURCE", control, len(keys), flush=True)
     classes = np.asarray(dataset.class_names)
-    for n, key in enumerate(wanted, 1):
+    start = len(predicted)
+    for n, key in enumerate(wanted[start:], start + 1):
         i = index[key]
         batch = dataset.collate_batch([dataset[i]])
         if dataset.suppress_event and "camera_2" in batch["images"]:
@@ -60,7 +67,9 @@ def score_pilot(model, dataset, sample, out, control="S5"):
                 pickle.dump((wanted[:n], predicted, truth), stream, protocol=4)
             os.replace(str(partial), str(out / "pilot-frames.pkl"))
             print("FROZEN_SOURCE_FRAMES", n, flush=True)
-    # Score on CPU in a fresh process so TensorFlow cannot reserve detector GPU memory.
+    if not score:
+        return
+    # Some callers score in a separate step after the detector process has exited.
     import subprocess
     import sys
     env = dict(os.environ, CUDA_VISIBLE_DEVICES="")
