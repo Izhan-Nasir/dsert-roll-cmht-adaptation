@@ -8,6 +8,8 @@ All three source AP estimates for Step 7 are available. SE scored 87.22% and SER
 
 The target sample forward saved predictions for one frame per drive after the thermal input repair. The full-target inference notebook reads original members from bounded ZIP shards and retains proposal scores for analysis. Run the held-out fit notebooks after all frozen target scores have been saved. [Sample receipt](runs/cmht-target-forward-v2/summary.json) · [Fold notebook generator](scripts/build_cmht_fold_notebook.py)
 
+The full-target interactive run has started with all eight inputs attached, according to the notebook owner. Completion requires four `FROZEN_TARGET_AP` lines and a saved version containing `frozen-target-ap.json` and the six `*-frames.pkl` files. [Frozen Target Predictions](https://www.kaggle.com/code/izhannasir/dsert-cmht-frozen-target-predictions)
+
 | Step | Work | Evidence required to finish |
 |---|---|---|
 | 1. Pin inputs | Pin upstream code, model release and dataset revisions. Select the validation-only pilot and audit original target archives. | A reproducible 352-frame pilot manifest, 8,996 complete target IDs and 17 documented exclusions. The pilot plan and target membership audit are complete. |
