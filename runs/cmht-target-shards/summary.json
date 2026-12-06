@@ -1,0 +1,66 @@
+{
+  "total_frames": 8996,
+  "total_zip_bytes": 16020103633,
+  "shards": [
+    {
+      "drive": "dusk_clear_0",
+      "group": 1,
+      "frames": 3115,
+      "members": 15582,
+      "zip_bytes": 4840050467,
+      "notebook": "izhannasir/cmht-dusk-clear-0-shard-1",
+      "script_version_id": "378957122",
+      "sha256": "2a300045673bae854f4997818cac7738be095af282b6ebbed95e6f8b26d5ca7f"
+    },
+    {
+      "drive": "dusk_clear_0",
+      "group": 2,
+      "frames": 262,
+      "members": 1317,
+      "zip_bytes": 389247128,
+      "notebook": "izhannasir/cmht-dusk-clear-0-shard-2",
+      "script_version_id": "378956978",
+      "sha256": "2b9e22fbf7a84915c9fed1100215dbc9f2b0ef27af9c02b34d07ad42645ad545"
+    },
+    {
+      "drive": "night_rain_0",
+      "group": 1,
+      "frames": 2552,
+      "members": 10211,
+      "zip_bytes": 5110540923,
+      "notebook": "izhannasir/cmht-night-rain-0-shard-1",
+      "script_version_id": "378957817",
+      "sha256": "286d374a658cd2cb74979fc92d54b3dc8b69744cfe86027b816553d36b280feb"
+    },
+    {
+      "drive": "night_rain_0",
+      "group": 2,
+      "frames": 556,
+      "members": 2227,
+      "zip_bytes": 973539468,
+      "notebook": "izhannasir/cmht-night-rain-0-shard-2",
+      "script_version_id": "378957070",
+      "sha256": "85126023d1b085523ee79a704e89aae73e3ba977d0e2e364bdcef7bdcb553933"
+    },
+    {
+      "drive": "night_rain_1",
+      "group": 1,
+      "frames": 1864,
+      "members": 7459,
+      "zip_bytes": 3479108262,
+      "notebook": "izhannasir/cmht-night-rain-1-shard-1",
+      "script_version_id": "378956917",
+      "sha256": "295dd3aff9f3affd8c89760da1b0ddf8abb0c82db36a3f3044dd44b9194de697"
+    },
+    {
+      "drive": "night_rain_2",
+      "group": 1,
+      "frames": 647,
+      "members": 2591,
+      "zip_bytes": 1227617385,
+      "notebook": "izhannasir/cmht-night-rain-2-shard-1",
+      "script_version_id": "378955596",
+      "sha256": "44cd8d30b1e309e0af4f38ccd86a7cc727667a0a7ccb018aba5a4b7c4a7f8a29"
+    }
+  ]
+}
