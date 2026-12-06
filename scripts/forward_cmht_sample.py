@@ -2,17 +2,18 @@
 import json
 import os
 import pickle
+import tempfile
 from pathlib import Path
 
 import numpy as np
 import torch
 from al3d_det.datasets.dsert.dsert_dataset import DSERTTrainingDataset
 from al3d_det.models import load_data_to_gpu
+from cmht_thermal import prepare_thermal
 
 
 def prepare_dataset(converted, cfg, logger):
-    root = Path("/tmp/cmht-sample-loader")
-    root.mkdir()
+    root = Path(tempfile.mkdtemp(prefix="cmht-sample-loader-"))
     records = json.loads((converted / "target-conversion.json").read_text())
     split = root / "ImageSets/final/val.txt"
     split.parent.mkdir(parents=True)
@@ -44,7 +45,7 @@ def run_samples(model, dataset, out):
     for idx, info in enumerate(dataset.infos):
         drive = info["sequence_name"]
         dataset.suppress_radar = drive != "dusk_clear_0"
-        batch = dataset.collate_batch([dataset[idx]])
+        batch = dataset.collate_batch([prepare_thermal(dataset[idx])])
         if "camera_2" in batch["images"] or (dataset.suppress_radar and len(batch["points_radar"])):
             raise ValueError("Unexpected suppressed sensor on " + drive)
         load_data_to_gpu(batch)

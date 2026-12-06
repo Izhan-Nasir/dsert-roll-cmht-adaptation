@@ -1,5 +1,7 @@
 # Decisions and proposed study
 
+CMHT thermal grayscale inputs are replicated to three identical channels after upstream intensity normalization and resizing, immediately before collation. Existing three-channel inputs pass through. The frozen thermal backbone expects a three-channel tensor. This representation retains each normalized intensity and avoids introducing a color map. Apply the same rule to all target methods.
+
 Izhan approved the whole project plan after the three source AP results were verified. This includes the bounded CMHT acquisition, scoring contract, frozen comparisons, uncertainty analysis, the A3/A4 recipe and all eight fits. Earlier pending-approval statements are historical. Preserve the Kaggle-only data rule, per-producer disk cap, eligible IDs, held-out splits and frozen-results-before-training order.
 
 Izhan approved yaw-only Vehicle scoring on 6 December 2026. Retain all eligible Vehicle observations with their original center, dimensions and yaw and preserve roll and pitch in the audit. This resolves the earlier recommendation below.

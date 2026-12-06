@@ -7,7 +7,7 @@ from pathlib import Path
 def build():
     root = Path(__file__).resolve().parents[1]
     notebook = json.loads((root / "notebooks/dsert_cmht_target_forward.ipynb").read_text(encoding="utf-8"))
-    _, driver, runtime = notebook["cells"]
+    driver, runtime = notebook["cells"][-2:]
     source = "".join(driver["source"]).replace(
         "from forward_cmht_sample import prepare_dataset, run_samples",
         "from cmht_shard_dataset import CMHTShardDataset\n    from run_target_shard import run_shard"
@@ -35,7 +35,7 @@ def build():
     pcd = "import re\nimport numpy as np\nfrom pathlib import PurePosixPath\n" + "\n\n".join(
         ast.get_source_segment(audit, n) for n in nodes)
     cells = []
-    for name in ("cmht_pcd", "cmht_shard_dataset", "run_target_shard"):
+    for name in ("cmht_pcd", "cmht_thermal", "cmht_shard_dataset", "run_target_shard"):
         body = pcd if name == "cmht_pcd" else (root / "scripts" / (name + ".py")).read_text(encoding="utf-8")
         ast.parse(body, feature_version=(3, 6))
         cells.append(dict(id=name, cell_type="code", metadata={}, outputs=[], execution_count=None,

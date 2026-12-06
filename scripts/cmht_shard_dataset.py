@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 from al3d_det.datasets.dsert.dsert_dataset import DSERTTrainingDataset
 from cmht_pcd import MODES, member_index, read_cloud
+from cmht_thermal import prepare_thermal
 
 
 class CMHTShardDataset(DSERTTrainingDataset):
@@ -86,7 +87,7 @@ class CMHTShardDataset(DSERTTrainingDataset):
             for i, name in enumerate(fields):
                 array[name] = points[:, i]
             np.save(str(self.files / (mode + ".npy")), array, allow_pickle=False)
-        return super().__getitem__(idx)
+        return prepare_thermal(super().__getitem__(idx))
 
     def close(self):
         self.zip.close()
