@@ -1,5 +1,7 @@
 # Project progress
 
+The [IEEE-format PDF](reports/ieee/dsert-cmht.pdf) and [editable conference manuscript](reports/ieee/dsert-cmht.tex) credit Sameer Khan, Izhan Nasir and Ali Asjad. The report explains the released detector architecture, diagrams the adaptation sites, and distinguishes four-drive frozen results from the single completed adaptation holdout. No frozen bootstrap result file was available at report preparation.
+
 Both night_rain_2 fits are now scored. A3 scored 60.85% and A4 scored 63.42%, compared with 65.01% frozen AP. Their changes were −4.17 and −1.59 points on the same 647 frames. A4 passed its initialization check. The report presents the four frozen transfer results and the completed matched adaptation fold. The frozen bootstrap and six additional fits remain pending. [Report](reports/dsert-roll-cmht-report.md) · [Adaptation receipt](runs/adapted-night-rain-2/summary.json)
 
 A4 Night Rain 2 still failed initial prediction parity after RNG replay. The revised check compares a repeated frozen forward and the adapter forward. It requires one-to-one matches with identical classes, absolute box-component differences within 0.001 and score differences within 0.0001. Exact initial weight equality remains required. The notebook logs and saves the comparison before any optimizer update. Kaggle verification is pending.

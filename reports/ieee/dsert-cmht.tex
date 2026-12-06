@@ -1,0 +1,97 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,booktabs}
+\usepackage[hidelinks]{hyperref}
+\title{Cross-Dataset Transfer of a Multimodal 3D Vehicle Detector: Frozen Performance and Held-Out Adaptation}
+\author{\IEEEauthorblockN{Sameer Khan (23i-2521), Izhan Nasir (23i-2517), and Ali Asjad (23i-2648)}
+\IEEEauthorblockA{Department of Artificial Intelligence and Data Science\\
+FAST National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad, Pakistan\\
+i232521@isb.nu.edu.pk, i232517@isb.nu.edu.pk, i232648@isb.nu.edu.pk}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We measured how a released DSERT-RoLL 3D detector transfers to CMHT and whether supervised updates to its region-of-interest head recover lost vehicle detection accuracy. We evaluated 352 source validation frames and 8,996 eligible target frames from four drives. After matching active sensor types, frozen Vehicle 3D average precision (AP) fell by 15.25 to 46.44 percentage points across drives. On the completed held-out rainy night drive, partial fine-tuning achieved 60.85\% AP and rank-four adaptation achieved 63.42\%, compared with 65.01\% for the frozen model on the same 647 frames. Rank-four adaptation used 24 times fewer trainable weights and incurred the smaller loss. Neither method recovered performance on this drive. Results are point estimates from one checkpoint and one training seed.
+\end{abstract}
+\begin{IEEEkeywords}
+3D object detection, domain adaptation, multimodal perception, sensor fusion
+\end{IEEEkeywords}
+\section{Introduction}
+A vehicle detector can lose accuracy when the platform, sensors and annotation conventions change together. A comparison with all source sensors active conflates the loss of an input with the remaining transfer gap. We therefore evaluate the same checkpoint on the source pilot under the sensor configurations available for each target drive.
+
+DSERT-RoLL combines stereo RGB, thermal and event cameras with 4D radar and dual LiDAR [1]. CMHT records urban driving in Hamilton, Ontario, with LiDAR, radar, RGB and infrared imagery [2]. We ask how much Vehicle AP is lost after matching sensor types, and how much of that loss can be recovered by updating late fusion and box refinement. Recovery requires adapted AP to exceed the frozen score on the same held-out frames. Comparing the two adapted models alone would miss that distinction.
+\section{Detector Architecture}
+\subsection{Range sensors generate proposals}
+We used the released checkpoint and its pinned configuration [3]. The five active inputs are a Livox LiDAR cloud, radar returns, one RGB image, one thermal image and an event representation. LiDAR points carry position and intensity. Radar points carry position and Doppler. Separate sparse 3D backbones encode the two range streams. Height compression produces bird's-eye-view (BEV) features, which pass through 2D backbones and a learned fusion projection. A center-based dense head predicts class heatmaps and regresses horizontal center offsets, height, dimensions and orientation. The proposals produced by this stage provide the starting boxes for refinement [3], [4].
+\subsection{Camera features refine candidate boxes}
+Separate Swin Transformer backbones [5] encode RGB, thermal and event inputs. Each backbone has stage depths of 2, 2, 6 and 2. Each feature pyramid [6] produces multiscale features, and a selected 256-channel map is projected to 64 channels. Range-voxel locations are projected into the calibrated camera views. Deformable cross-attention samples image features near each projected location. Cho et al. describe confidence-based fusion of the resulting modality features [1]. The released implementation uses the enriched features in its second-stage region-of-interest (ROI) head [3].
+
+The LoGoHead configuration pools from two sparse backbone levels on a 6-by-6-by-6 grid within each ROI. Shared 256-channel layers feed classification and box regression. This placement determines what adaptation can change: the two methods can adjust camera fusion, scores and box refinement, while the range proposal generator stays frozen.
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{architecture.png}
+\caption{Detector signal flow. The adaptation experiments update two attention projections and one shared ROI convolution.}
+\end{figure}
+\section{Experimental Design}
+\subsection{Cohorts and matched sensor controls}
+The source pilot used 16 contiguous frames from each of 22 validation sequences across six weather categories. These 352 frames contain 504 eligible Vehicle labels. We scored identical frames with all inputs (S5), with events suppressed (SE), and with events and radar suppressed (SER).
+
+The target cohort contains 8,996 frames from four drives after excluding 17 frames missing thermal images. Dusk retains radar and uses SE as its source control. The night drives use SER because verified radar timing aligned to LiDAR is unavailable in the extracted night release. Inactive sensor encoders are bypassed and zeros supplied to the corresponding fusion slots. Grayscale thermal images are replicated across three channels after normalization and resizing.
+\subsection{Scoring}
+Car, Truck, Van, Bus and LongVehicle map to Vehicle on CMHT. The same scoring mask retains predictions and ground-truth centers within 70 m horizontal range and 35 degrees of forward azimuth on either side. Upright target boxes preserve original centers, dimensions and yaw. Roll and pitch are retained for audit. The released Waymo evaluator [3], [7] uses a Vehicle 3D intersection-over-union threshold of 0.50. All eligible labels enter the Level-1 AP output.
+
+We define transfer loss as matched source AP minus frozen target AP. Adaptation recovery equals adapted target AP minus frozen target AP on the same drive. Both differences are reported in percentage points and calculated before rounding. Proposal recall is the fraction of eligible labels covered at 0.50 3D IoU by at least one of the top 100 class-agnostic proposals per frame.
+\subsection{Matched adaptation budget}
+Both completed fits trained on dusk clear 0 and night rain drives 0 and 1. Night rain 2 was reserved for evaluation. Both methods used the same frame order, seed 2026, equal expected sampling weight per training drive and 256 optimizer updates. Each AdamW update accumulated gradients from four single-frame examples, with a learning rate of 0.0001 and zero weight decay. Normalization statistics and stochastic layers retained their evaluation behavior.
+
+A3 trains three full weight matrices: the 64-by-64 value and output projections in the active ROI camera-fusion attention and the second shared 256-by-256 pointwise ROI convolution. This gives 73,728 trainable parameters. A4 freezes these matrices and learns a rank-four additive update at each location, following the low-rank parameterization of Hu et al. [8]. Its two factors per matrix require 3,072 parameters in total. One zero-initialized factor per pair gives exactly zero initial weight change. All biases and other weights stay frozen.
+
+The A4 initialization audit compared the frozen and adapted detector on one training frame. Repeated frozen GPU forwards showed small floating-point differences. We required one-to-one matches for all detections, identical classes, absolute box-component differences within 0.001 and score differences within 0.0001. Both comparisons passed for 18 detections. The largest nearest-box component difference was approximately 0.0000019 across frozen repeats and 0.0000038 after installing the adapters [9].
+\section{Results}
+\subsection{Frozen transfer}
+Source Vehicle AP was 86.92\% for S5, 87.22\% for SE and 83.39\% for SER. Suppressing radar with events already off reduced source AP by 3.84 points. Table I compares each drive to the source configuration with matching active sensors. The equal-drive mean transfer loss was 25.21 points.
+\begin{table}[t]
+\caption{Frozen CMHT transfer. GT counts eligible Vehicle labels. Drop is in AP points. PR is proposal recall.}
+\centering\begin{tabular}{lrrrrr}\toprule
+Drive & Frames & GT & AP (\%) & Drop & PR (\%)\\ \midrule
+Dusk clear 0 & 3,377 & 1,694 & 66.44 & 20.78 & 76.51\\
+Night rain 0 & 3,108 & 2,892 & 36.94 & 46.44 & 67.22\\
+Night rain 1 & 1,864 & 1,542 & 68.14 & 15.25 & 86.12\\
+Night rain 2 & 647 & 520 & 65.01 & 18.37 & 78.08\\ \bottomrule
+\end{tabular}\end{table}
+
+Night rain 0 had both the largest transfer loss and the lowest proposal recall. Night rain 1 had the highest target AP and proposal recall despite using the same sensor configuration. This within-category variation limits what can be attributed to rain or lighting alone.
+\subsection{Adaptation on the held-out drive}
+The three models in Table II were scored on identical original frame IDs and annotations. A3 reduced AP by 4.17 points and A4 reduced it by 1.59 points. A4 outperformed A3 by 2.57 points while training one twenty-fourth as many parameters. The frozen detector retained the highest observed AP.
+\begin{table}[t]
+\caption{Held-out adaptation on Night rain 2: 647 frames and 520 eligible Vehicle labels.}
+\centering\begin{tabular}{lrrr}\toprule
+Method & Trainable weights & AP (\%) & Recovery (pts)\\ \midrule
+Frozen & 0 & 65.01 & 0.00\\
+A3, partial tuning & 73,728 & 60.85 & -4.17\\
+A4, rank four & 3,072 & 63.42 & -1.59\\ \bottomrule
+\end{tabular}\end{table}
+\section{Discussion and Limitations}
+Night rain 2 already showed an 18.37-point matched transfer gap before adaptation. Training the late head on the other three drives widened that gap under both update rules. A smaller decline under A4 is consistent with a more constrained update preserving pretrained behavior. One fold and one seed cannot establish that parameter count caused the difference.
+
+On this holdout, the proposal stage covered 406 of 520 eligible Vehicle labels at 0.50 IoU. That leaves 114 labels without a matching top-100 proposal at the selected threshold. This helps explain why updating only the refinement stage may have limited reach. Proposal recall is not a strict ceiling on final AP because box regression can move a candidate across the IoU threshold.
+
+The transfer comparison controls sensor availability, while hardware, scene composition, calibration and annotation conventions differ between datasets. Adjacent frames can show the same vehicle repeatedly. The frozen bootstrap resamples source sequences and contiguous target blocks to account for this dependence. Dusk uses timestamp blocks, and the three night drives use frame-count blocks because the extracted data lack aligned timestamps. Confidence intervals were unavailable at the reporting cutoff. The six additional fits needed for a complete four-drive adaptation comparison also remain pending.
+\begin{figure*}[t]
+\centering\includegraphics[width=0.94\textwidth]{../dsert-roll-cmht-results.png}
+\caption{Frozen transfer loss on all four drives (left) and absolute AP on the completed adaptation holdout (right). Each loss uses its sensor-matched source control.}
+\end{figure*}
+\section{Conclusion}
+Across all four CMHT drives, the released detector lost Vehicle AP relative to source evaluations with the same active modalities. On the completed rainy night holdout, both adaptation methods finished below the frozen baseline. Rank-four adaptation preserved more AP than partial fine-tuning on this drive. The evidence supports a four-drive transfer finding and a single-drive adaptation finding.
+\section*{Reproducibility}
+Data, predictions and training checkpoints were kept on private Kaggle storage. The study used 2.125 GB of selected source inputs and 24.978 GB of target inputs before compression. The public repository records the source manifest, checkpoint hash, six target shard hashes, adaptation code, scoring receipts and private Kaggle run identifiers [9].
+\begin{thebibliography}{9}
+\bibitem{cho} H. Cho, J.-Y. Kang, Y. Jeong, Y. Yang, W. Lee, Y. Kim, and K.-J. Yoon, “DSERT-RoLL: Robust multi-modal perception for diverse driving conditions with stereo event-RGB-thermal cameras, 4D radar, and dual-LiDAR,” in \emph{Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition}, 2026, pp. 33022--33035.
+\bibitem{cmht} H. Zhang, A. Liu, S. Habibi, M. v. Mohrenschildt, and R. Ahmed, “CMHT autonomous dataset: A multi-sensor dataset including radar and IR for autonomous driving,” \emph{Data in Brief}, vol. 60, art. 111552, 2025, doi: 10.1016/j.dib.2025.111552.
+\bibitem{code} H. Cho et al., “DSERT-RoLL-3DOD,” released detector configuration, commit 158d3e1, 2026. \href{https://github.com/Chohoonhee/DSERT-RoLL-3DOD/blob/158d3e1dce94ce804405ffbc2291351231431541/detection/tools/cfgs/det_model_cfgs/dsert/ours.yaml}{[Online]. Pinned model configuration.}
+\bibitem{center} T. Yin, X. Zhou, and P. Krähenbühl, “Center-based 3D object detection and tracking,” in \emph{Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition}, 2021, pp. 11784--11793.
+\bibitem{swin} Z. Liu et al., “Swin Transformer: Hierarchical vision transformer using shifted windows,” in \emph{Proc. IEEE/CVF Int. Conf. Computer Vision}, 2021, pp. 10012--10022.
+\bibitem{fpn} T.-Y. Lin, P. Dollár, R. Girshick, K. He, B. Hariharan, and S. Belongie, “Feature pyramid networks for object detection,” in \emph{Proc. IEEE Conf. Computer Vision and Pattern Recognition}, 2017, pp. 2117--2125.
+\bibitem{waymo} P. Sun et al., “Scalability in perception for autonomous driving: Waymo Open Dataset,” in \emph{Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition}, 2020, pp. 2446--2454.
+\bibitem{lora} E. J. Hu et al., “LoRA: Low-rank adaptation of large language models,” in \emph{Proc. Int. Conf. Learning Representations}, 2022.
+\bibitem{repo} S. Khan, I. Nasir, and A. Asjad, “DSERT-RoLL to CMHT transfer experiment,” project code and run records, 2026. \href{https://github.com/Izhan-Nasir/dsert-roll-cmht-adaptation/tree/144991f}{[Online]. Archived experimental results.}
+\end{thebibliography}
+\end{document}

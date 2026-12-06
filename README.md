@@ -1,5 +1,7 @@
 # DSERT-RoLL to CMHT
 
+Read the [IEEE-format project report](reports/ieee/dsert-cmht.pdf) or edit its [IEEEtran source](reports/ieee/dsert-cmht.tex). It covers frozen transfer on all four CMHT drives and the two completed adaptation fits on Night rain 2.
+
 Follow the [step-by-step implementation plan](IMPLEMENTATION_PLAN.md) from input verification through frozen evaluation, adaptation and the final paper.
 
 This study measures cross-dataset degradation of a frozen multimodal 3D detector before evaluating parameter-efficient adaptation. The [proposal](DECISIONS.md), [progress record](PROGRESS.md) and [run evidence](runs/) give the current state.
