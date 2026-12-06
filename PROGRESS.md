@@ -1,5 +1,7 @@
 # Project progress
 
+A3 Night Rain 2 v1 was submitted privately on Kaggle T4. It trains on the other three drives for 256 optimizer updates and evaluates the 647 eligible frames of night_rain_2. The training code checks for identical RGB, thermal and LiDAR file signatures across drives before sampling. Kaggle omitted all nine requested private inputs from the saved metadata. Owner attachment is pending, and the first optimizer update is unverified. The CPU bootstrap can proceed independently. [First adaptation fold](https://www.kaggle.com/code/izhannasir/dsert-cmht-a3-night-rain-2)
+
 Frozen Bootstrap failed during evaluator setup because Kaggle could not resolve `micro.mamba.pm`. The repaired final cell restores the private detector runtime and calls the same CPU Waymo evaluator used for the frozen AP. In the existing Kaggle editor, retain the four inputs, add CPU Detector Build v3 and replace the final cell with the offline runner. Offline bootstrap execution remains pending. [Offline runner](scripts/run_frozen_bootstrap_offline.py)
 
 Izhan approved frame-block uncertainty for the three night drives. The private Frozen Bootstrap v1 notebook uses whole source sequences, timestamp blocks for dusk and consecutive frame-ID blocks for night. It reuses the same source draws for all four drive contrasts. The connector saved the code with CPU and Internet enabled and omitted the private inputs. The owner attachment is pending. [Frozen Bootstrap](https://www.kaggle.com/code/izhannasir/dsert-cmht-frozen-bootstrap)

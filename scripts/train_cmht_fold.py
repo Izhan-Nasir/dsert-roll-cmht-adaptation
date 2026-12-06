@@ -27,12 +27,17 @@ def train_fold(model, shards, method, holdout, out):
     out.mkdir(parents=True, exist_ok=True)
     ids = {}
     seen = set()
+    content_drives = {}
     for shard in shards:
         for idx, frame in enumerate(shard.frame_ids):
             identity = (shard.drive, frame)
             if identity in seen:
                 raise ValueError("Duplicate drive/frame in training mounts")
             seen.add(identity)
+            fingerprint = tuple((shard.streams[key][frame].CRC, shard.streams[key][frame].file_size)
+                                for key in ("rgb", "ir", "lidar"))
+            if content_drives.setdefault(fingerprint, shard.drive) != shard.drive:
+                raise ValueError("Identical RGB, thermal and LiDAR file signatures across drives")
             ids.setdefault(shard.drive, []).append((shard, idx))
     counts = {d: len(v) for d, v in ids.items()}
     if counts != {"dusk_clear_0":3377, "night_rain_0":3108, "night_rain_1":1864, "night_rain_2":647}:
