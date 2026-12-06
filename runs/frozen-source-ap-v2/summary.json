@@ -1,0 +1,14 @@
+{
+  "vehicle_ap": 0.869175136089325,
+  "frame_count": 352,
+  "predicted_boxes": 1887,
+  "gt_boxes": 504,
+  "source_control": "S5",
+  "notebook": "izhannasir/dsert-cmht-frozen-source-ap",
+  "version": 2,
+  "script_version_id": "378862318",
+  "manifest_sha256": "b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674",
+  "iou_3d": 0.5,
+  "max_range_m": 70,
+  "max_abs_azimuth_deg": 35
+}

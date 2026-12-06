@@ -2,7 +2,7 @@
 
 The primary deliverable is the frozen detector’s change in Vehicle 3D AP from the source validation pilot to each CMHT drive. The second deliverable is the AP recovered by A3 and A4 on held-out drives. Use this file for execution order, [DECISIONS.md](DECISIONS.md) for the exact recipes and approval history, and [PROGRESS.md](PROGRESS.md) for current evidence and blockers.
 
-Run the approved frozen S5 part of Step 7 as soon as the source pilot is staged. The one-frame overlay and missing-sensor checks can proceed independently. Target comparisons require their matching source controls.
+The frozen S5 part of Step 7 is complete. The 352-frame source pilot scored 86.92% Vehicle 3D AP. The remaining frozen comparisons require source SE/SER and the four corresponding CMHT drive evaluations. [S5 receipt](runs/frozen-source-ap-v2/summary.json)
 
 | Step | Work | Evidence required to finish |
 |---|---|---|
