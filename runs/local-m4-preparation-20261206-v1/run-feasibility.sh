@@ -29,5 +29,7 @@ for method in A3 A4; do
     /usr/bin/time -v -o "$3/$method-resources.log" "$1" -u "$2/feasibility.py" \
         --held night_rain_0 --method "$method" --approval "$4" --output "$3/$method" \
         > "$3/$method.log" 2>&1
+    /usr/bin/time -v -o "$3/$method-restore-resources.log" "$1" -u "$2/restore-feasibility.py" \
+        "$3/$method" > "$3/$method-restore.log" 2>&1
 done
 ' smoke "$python" "$run" "$output" "$approval"

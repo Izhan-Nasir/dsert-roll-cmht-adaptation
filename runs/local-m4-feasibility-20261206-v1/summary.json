@@ -1,0 +1,601 @@
+{
+  "aggregate_gpu": {
+    "compute_percent": {
+      "mean": 27.482412060301506,
+      "peak": 71,
+      "samples": 398
+    },
+    "memory_activity_percent": {
+      "mean": 11.638190954773869,
+      "peak": 53,
+      "samples": 398
+    },
+    "used_mib": {
+      "mean": 2228.8718592964824,
+      "peak": 7674,
+      "samples": 398
+    }
+  },
+  "holdout": "night_rain_0",
+  "methods": {
+    "A3": {
+      "checkpoint_bytes": 903172,
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": 0.006398359313607216,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": 0.006398267578333616,
+        "lidar.roi_head.shared_fc_layer.4": 0.024584351107478142
+      },
+      "execution_resources": {
+        "exit_code": 0,
+        "peak_rss_kib": 8383440,
+        "seconds": 26.66
+      },
+      "expected_trainable_parameters": 73728,
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight": 0.02767455391585827,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight": 0.01682533696293831,
+        "lidar.roi_head.shared_fc_layer.4.weight": 0.20257046818733215
+      },
+      "identity": {
+        "base_config_sha256": "440384b44bd34c2f1dc9d463a35986ec779186aca0ba01c0e5582b5de11acf0f",
+        "checkpoint_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034",
+        "code_sha256": {
+          "overlay": "83b82071b69fb1bc759e2c2e34b70f63c894e6f37a8c74c00e73061de4457824",
+          "recipe": "976bc0401bb636d83fec74aaa689953e0b9917166e9d83b9d4177a7dc6515c1a",
+          "runner": "80f3aa81b876189ad6608f8e00939fe654872e55b2b500c9c33bd105c238ea62"
+        },
+        "config_sha256": "a675dcbb542bc6ffb368a2eda2ef19e8e1c074a1f4911e41d35a9c3e5f1e1c84",
+        "contract": "8b2d0cddeb5e07bda8ba25588820f89d2c4dc638354e699dddd799248a7fa488",
+        "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "holdout": "night_rain_0",
+        "method": "A3",
+        "schedule": [
+          {
+            "drive": "dusk_clear_0",
+            "frame": 2351,
+            "input_receipt_sha256": "244f2a95ba945fe98d5087c18278dd4085c68d70c9081403efa7d2998f012e77",
+            "roi_seed": 2390402793,
+            "shard": 3
+          },
+          {
+            "drive": "night_rain_2",
+            "frame": 582,
+            "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+            "roi_seed": 1894488586,
+            "shard": 11
+          },
+          {
+            "drive": "dusk_clear_0",
+            "frame": 3936,
+            "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+            "roi_seed": 346705521,
+            "shard": 4
+          },
+          {
+            "drive": "night_rain_1",
+            "frame": 1697,
+            "input_receipt_sha256": "81eff8b253a8b2a64d9889aa8c355d081416c75ede26ad0100a491caac2ac832",
+            "roi_seed": 421128506,
+            "shard": 10
+          }
+        ],
+        "torch": "1.10.0+cu111",
+        "upstream": "158d3e1dce94ce804405ffbc2291351231431541"
+      },
+      "optimizer_s": 0.38179686500370735,
+      "parameter_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight": 0.006398359313607216,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight": 0.006398267578333616,
+        "lidar.roi_head.shared_fc_layer.4.weight": 0.024584351107478142
+      },
+      "parameters_total": 121712405,
+      "peak_allocated": 3477519360,
+      "peak_reserved": 4766826496,
+      "records": [
+        {
+          "backward_s": 0.057560786997783,
+          "components": {
+            "hm_loss_head_0": 0.29046058654785156,
+            "loc_loss_head_0": 4.937014579772949,
+            "rcnn_loss": 0.36479878425598145,
+            "rcnn_loss_cls": 0.05191085487604141,
+            "rcnn_loss_corner": 0.05246606469154358,
+            "rcnn_loss_reg": 0.26042187213897705,
+            "rpn_loss": 5.227475166320801
+          },
+          "exposure": {
+            "drive": "dusk_clear_0",
+            "frame": 2351,
+            "input_receipt_sha256": "244f2a95ba945fe98d5087c18278dd4085c68d70c9081403efa7d2998f012e77",
+            "roi_seed": 2390402793,
+            "shard": 3
+          },
+          "flags": {
+            "suppress_event": true,
+            "suppress_radar": false
+          },
+          "forward_s": 1.0174585889981245,
+          "loss": 5.592273712158203,
+          "prep_s": 0.03084513700014213,
+          "suppression": {
+            "module_calls": {
+              "backbone2d_radar": 1,
+              "backbone3d_radar": 1,
+              "img_backbone": 1,
+              "map_to_bev_radar": 1,
+              "thermal_backbone": 1,
+              "vfe_radar": 1
+            },
+            "nonzero_counts": {
+              "event_after": 0,
+              "event_before": 0,
+              "radar_dense": 1334842,
+              "radar_sparse_0": 4398,
+              "radar_sparse_1": 20047,
+              "radar_sparse_2": 23572,
+              "radar_sparse_3": 20272,
+              "radar_sparse_4": 12606
+            }
+          }
+        },
+        {
+          "backward_s": 0.032739852998929564,
+          "components": {
+            "hm_loss_head_0": 0.19244442880153656,
+            "loc_loss_head_0": 3.2648229598999023,
+            "rcnn_loss": 0.30660760402679443,
+            "rcnn_loss_cls": 0.08130641281604767,
+            "rcnn_loss_corner": 0.04635325074195862,
+            "rcnn_loss_reg": 0.17894794046878815,
+            "rpn_loss": 3.4572672843933105
+          },
+          "exposure": {
+            "drive": "night_rain_2",
+            "frame": 582,
+            "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+            "roi_seed": 1894488586,
+            "shard": 11
+          },
+          "flags": {
+            "suppress_event": true,
+            "suppress_radar": true
+          },
+          "forward_s": 0.1695729439961724,
+          "loss": 3.7638750076293945,
+          "prep_s": 0.08851063200563658,
+          "suppression": {
+            "module_calls": {
+              "img_backbone": 1,
+              "thermal_backbone": 1
+            },
+            "nonzero_counts": {
+              "event_after": 0,
+              "event_before": 0,
+              "radar_dense": 0,
+              "radar_sparse_0": 0,
+              "radar_sparse_1": 0,
+              "radar_sparse_2": 0,
+              "radar_sparse_3": 0,
+              "radar_sparse_4": 0
+            }
+          }
+        },
+        {
+          "backward_s": 0.034641399994143285,
+          "components": {
+            "hm_loss_head_0": 0.319823682308197,
+            "loc_loss_head_0": 1.380342721939087,
+            "rcnn_loss": 0.4804842174053192,
+            "rcnn_loss_cls": 0.02560318261384964,
+            "rcnn_loss_corner": 0.1564299762248993,
+            "rcnn_loss_reg": 0.2984510660171509,
+            "rpn_loss": 1.7001664638519287
+          },
+          "exposure": {
+            "drive": "dusk_clear_0",
+            "frame": 3936,
+            "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+            "roi_seed": 346705521,
+            "shard": 4
+          },
+          "flags": {
+            "suppress_event": true,
+            "suppress_radar": false
+          },
+          "forward_s": 0.1489895120030269,
+          "loss": 2.1806507110595703,
+          "prep_s": 0.13326144400343765,
+          "suppression": {
+            "module_calls": {
+              "backbone2d_radar": 1,
+              "backbone3d_radar": 1,
+              "img_backbone": 1,
+              "map_to_bev_radar": 1,
+              "thermal_backbone": 1,
+              "vfe_radar": 1
+            },
+            "nonzero_counts": {
+              "event_after": 0,
+              "event_before": 0,
+              "radar_dense": 1357378,
+              "radar_sparse_0": 6267,
+              "radar_sparse_1": 40705,
+              "radar_sparse_2": 61058,
+              "radar_sparse_3": 51937,
+              "radar_sparse_4": 15537
+            }
+          }
+        },
+        {
+          "backward_s": 0.02934318399638869,
+          "components": {
+            "hm_loss_head_0": 2.2420780658721924,
+            "loc_loss_head_0": 2.794891834259033,
+            "rcnn_loss": 0.8729851245880127,
+            "rcnn_loss_cls": 0.14375510811805725,
+            "rcnn_loss_corner": 0.329120397567749,
+            "rcnn_loss_reg": 0.4001096487045288,
+            "rpn_loss": 5.036970138549805
+          },
+          "exposure": {
+            "drive": "night_rain_1",
+            "frame": 1697,
+            "input_receipt_sha256": "81eff8b253a8b2a64d9889aa8c355d081416c75ede26ad0100a491caac2ac832",
+            "roi_seed": 421128506,
+            "shard": 10
+          },
+          "flags": {
+            "suppress_event": true,
+            "suppress_radar": true
+          },
+          "forward_s": 0.1296155230011209,
+          "loss": 5.909955024719238,
+          "prep_s": 0.09861842799728038,
+          "suppression": {
+            "module_calls": {
+              "img_backbone": 1,
+              "thermal_backbone": 1
+            },
+            "nonzero_counts": {
+              "event_after": 0,
+              "event_before": 0,
+              "radar_dense": 0,
+              "radar_sparse_0": 0,
+              "radar_sparse_1": 0,
+              "radar_sparse_2": 0,
+              "radar_sparse_3": 0,
+              "radar_sparse_4": 0
+            }
+          }
+        }
+      ],
+      "restore_resources": {
+        "exit_code": 0,
+        "peak_rss_kib": 8273064,
+        "seconds": 24.72
+      },
+      "restore_verification": {
+        "chunk_sha256": "07a6d7d63fe8fccee5786bd210dce3c9440580c068d024a08e6045358bdf27c6",
+        "forward_calls": 0,
+        "next_exposure": 4,
+        "optimizer_steps": 1,
+        "selected_parameters": 73728,
+        "status": "PASS"
+      },
+      "state_entries": 1320
+    },
+    "A4": {
+      "checkpoint_bytes": 58025,
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": 0.0009672778542153537,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": 0.0008689349051564932,
+        "lidar.roi_head.shared_fc_layer.4": 0.0018298131180927157
+      },
+      "execution_resources": {
+        "exit_code": 0,
+        "peak_rss_kib": 8431240,
+        "seconds": 25.08
+      },
+      "expected_trainable_parameters": 3072,
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor": 0.0,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor": 0.004373319447040558,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor": 0.0,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor": 0.0022858234588056803,
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor": 0.0,
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor": 0.01863613910973072
+      },
+      "identity": {
+        "base_config_sha256": "440384b44bd34c2f1dc9d463a35986ec779186aca0ba01c0e5582b5de11acf0f",
+        "checkpoint_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034",
+        "code_sha256": {
+          "overlay": "83b82071b69fb1bc759e2c2e34b70f63c894e6f37a8c74c00e73061de4457824",
+          "recipe": "976bc0401bb636d83fec74aaa689953e0b9917166e9d83b9d4177a7dc6515c1a",
+          "runner": "80f3aa81b876189ad6608f8e00939fe654872e55b2b500c9c33bd105c238ea62"
+        },
+        "config_sha256": "a675dcbb542bc6ffb368a2eda2ef19e8e1c074a1f4911e41d35a9c3e5f1e1c84",
+        "contract": "8b2d0cddeb5e07bda8ba25588820f89d2c4dc638354e699dddd799248a7fa488",
+        "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "holdout": "night_rain_0",
+        "method": "A4",
+        "schedule": [
+          {
+            "drive": "dusk_clear_0",
+            "frame": 2351,
+            "input_receipt_sha256": "244f2a95ba945fe98d5087c18278dd4085c68d70c9081403efa7d2998f012e77",
+            "roi_seed": 2390402793,
+            "shard": 3
+          },
+          {
+            "drive": "night_rain_2",
+            "frame": 582,
+            "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+            "roi_seed": 1894488586,
+            "shard": 11
+          },
+          {
+            "drive": "dusk_clear_0",
+            "frame": 3936,
+            "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+            "roi_seed": 346705521,
+            "shard": 4
+          },
+          {
+            "drive": "night_rain_1",
+            "frame": 1697,
+            "input_receipt_sha256": "81eff8b253a8b2a64d9889aa8c355d081416c75ede26ad0100a491caac2ac832",
+            "roi_seed": 421128506,
+            "shard": 10
+          }
+        ],
+        "torch": "1.10.0+cu111",
+        "upstream": "158d3e1dce94ce804405ffbc2291351231431541"
+      },
+      "optimizer_s": 0.38832154600095237,
+      "parameter_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor": 0.0,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor": 0.0015994049608707428,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor": 0.0,
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor": 0.0015983047196641564,
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor": 0.0,
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor": 0.0031542079523205757
+      },
+      "parameters_total": 121712405,
+      "peak_allocated": 3476999168,
+      "peak_reserved": 4766826496,
+      "records": [
+        {
+          "backward_s": 0.0589542320012697,
+          "components": {
+            "hm_loss_head_0": 0.2904605567455292,
+            "loc_loss_head_0": 4.937014579772949,
+            "rcnn_loss": 0.3647988736629486,
+            "rcnn_loss_cls": 0.05191081017255783,
+            "rcnn_loss_corner": 0.05246611684560776,
+            "rcnn_loss_reg": 0.2604219317436218,
+            "rpn_loss": 5.227475166320801
+          },
+          "exposure": {
+            "drive": "dusk_clear_0",
+            "frame": 2351,
+            "input_receipt_sha256": "244f2a95ba945fe98d5087c18278dd4085c68d70c9081403efa7d2998f012e77",
+            "roi_seed": 2390402793,
+            "shard": 3
+          },
+          "flags": {
+            "suppress_event": true,
+            "suppress_radar": false
+          },
+          "forward_s": 0.3141960590000963,
+          "loss": 5.592274188995361,
+          "prep_s": 0.030976588001067284,
+          "suppression": {
+            "module_calls": {
+              "backbone2d_radar": 1,
+              "backbone3d_radar": 1,
+              "img_backbone": 1,
+              "map_to_bev_radar": 1,
+              "thermal_backbone": 1,
+              "vfe_radar": 1
+            },
+            "nonzero_counts": {
+              "event_after": 0,
+              "event_before": 0,
+              "radar_dense": 1334842,
+              "radar_sparse_0": 4398,
+              "radar_sparse_1": 20047,
+              "radar_sparse_2": 23572,
+              "radar_sparse_3": 20272,
+              "radar_sparse_4": 12606
+            }
+          }
+        },
+        {
+          "backward_s": 0.03991863800183637,
+          "components": {
+            "hm_loss_head_0": 0.19244447350502014,
+            "loc_loss_head_0": 3.2648234367370605,
+            "rcnn_loss": 0.3066074848175049,
+            "rcnn_loss_cls": 0.08130638301372528,
+            "rcnn_loss_corner": 0.046353232115507126,
+            "rcnn_loss_reg": 0.17894786596298218,
+            "rpn_loss": 3.457267999649048
+          },
+          "exposure": {
+            "drive": "night_rain_2",
+            "frame": 582,
+            "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+            "roi_seed": 1894488586,
+            "shard": 11
+          },
+          "flags": {
+            "suppress_event": true,
+            "suppress_radar": true
+          },
+          "forward_s": 0.1702512459960417,
+          "loss": 3.7638754844665527,
+          "prep_s": 0.08852338500582846,
+          "suppression": {
+            "module_calls": {
+              "img_backbone": 1,
+              "thermal_backbone": 1
+            },
+            "nonzero_counts": {
+              "event_after": 0,
+              "event_before": 0,
+              "radar_dense": 0,
+              "radar_sparse_0": 0,
+              "radar_sparse_1": 0,
+              "radar_sparse_2": 0,
+              "radar_sparse_3": 0,
+              "radar_sparse_4": 0
+            }
+          }
+        },
+        {
+          "backward_s": 0.044008819000737276,
+          "components": {
+            "hm_loss_head_0": 0.3198237419128418,
+            "loc_loss_head_0": 1.3803424835205078,
+            "rcnn_loss": 0.4804840683937073,
+            "rcnn_loss_cls": 0.025603163987398148,
+            "rcnn_loss_corner": 0.15642987191677094,
+            "rcnn_loss_reg": 0.2984510064125061,
+            "rpn_loss": 1.7001662254333496
+          },
+          "exposure": {
+            "drive": "dusk_clear_0",
+            "frame": 3936,
+            "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+            "roi_seed": 346705521,
+            "shard": 4
+          },
+          "flags": {
+            "suppress_event": true,
+            "suppress_radar": false
+          },
+          "forward_s": 0.18424433800100815,
+          "loss": 2.180650234222412,
+          "prep_s": 0.1354758449961082,
+          "suppression": {
+            "module_calls": {
+              "backbone2d_radar": 1,
+              "backbone3d_radar": 1,
+              "img_backbone": 1,
+              "map_to_bev_radar": 1,
+              "thermal_backbone": 1,
+              "vfe_radar": 1
+            },
+            "nonzero_counts": {
+              "event_after": 0,
+              "event_before": 0,
+              "radar_dense": 1357378,
+              "radar_sparse_0": 6267,
+              "radar_sparse_1": 40705,
+              "radar_sparse_2": 61058,
+              "radar_sparse_3": 51937,
+              "radar_sparse_4": 15537
+            }
+          }
+        },
+        {
+          "backward_s": 0.03703748500265647,
+          "components": {
+            "hm_loss_head_0": 2.2420778274536133,
+            "loc_loss_head_0": 2.794891834259033,
+            "rcnn_loss": 0.8729862570762634,
+            "rcnn_loss_cls": 0.14375609159469604,
+            "rcnn_loss_corner": 0.329120397567749,
+            "rcnn_loss_reg": 0.40010976791381836,
+            "rpn_loss": 5.0369696617126465
+          },
+          "exposure": {
+            "drive": "night_rain_1",
+            "frame": 1697,
+            "input_receipt_sha256": "81eff8b253a8b2a64d9889aa8c355d081416c75ede26ad0100a491caac2ac832",
+            "roi_seed": 421128506,
+            "shard": 10
+          },
+          "flags": {
+            "suppress_event": true,
+            "suppress_radar": true
+          },
+          "forward_s": 0.1676413590030279,
+          "loss": 5.909955978393555,
+          "prep_s": 0.09262943399517098,
+          "suppression": {
+            "module_calls": {
+              "img_backbone": 1,
+              "thermal_backbone": 1
+            },
+            "nonzero_counts": {
+              "event_after": 0,
+              "event_before": 0,
+              "radar_dense": 0,
+              "radar_sparse_0": 0,
+              "radar_sparse_1": 0,
+              "radar_sparse_2": 0,
+              "radar_sparse_3": 0,
+              "radar_sparse_4": 0
+            }
+          }
+        }
+      ],
+      "restore_resources": {
+        "exit_code": 0,
+        "peak_rss_kib": 8244592,
+        "seconds": 23.74
+      },
+      "restore_verification": {
+        "chunk_sha256": "08f7781df35a2c82695b44af2b6f37589ecdc964610d6976177865af766083c8",
+        "forward_calls": 0,
+        "next_exposure": 4,
+        "optimizer_steps": 1,
+        "selected_parameters": 3072,
+        "status": "PASS"
+      },
+      "state_entries": 1320
+    }
+  },
+  "production_estimate": {
+    "adapted_inference_planning_minutes": [
+      61.7,
+      91.7
+    ],
+    "checkpoint_count": 32,
+    "contingency": 0.2,
+    "fits": 8,
+    "minimum_checkpoint_payload_bytes": 15379152,
+    "per_fit": {
+      "A3": {
+        "ceiling_seconds": 1560,
+        "checkpoint_allowance_s": 20,
+        "checkpoint_count": 4,
+        "estimate_seconds": 1299.172304450908,
+        "optimizer_step_s": 0.38179686500370735,
+        "restore_s": 24.72,
+        "slowest_exposure_s": 1.1058645129960496,
+        "startup_s": 24.307045702004107
+      },
+      "A4": {
+        "ceiling_seconds": 720,
+        "checkpoint_allowance_s": 20,
+        "checkpoint_count": 4,
+        "estimate_seconds": 580.3040609007297,
+        "optimizer_step_s": 0.38832154600095237,
+        "restore_s": 23.74,
+        "slowest_exposure_s": 0.40412687900243327,
+        "startup_s": 23.327821025994197
+      }
+    },
+    "statistical_work_planning_minutes": [
+      25,
+      60
+    ],
+    "statistical_work_unmeasured": true,
+    "training_ceiling_seconds": 9120
+  },
+  "production_training_approved": false
+}

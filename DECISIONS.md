@@ -414,3 +414,14 @@ proposal failure and fixed-order failures are preserved. Do not infer
 method approval from numerical completion. Confirm this protocol
 explicitly and record approval outside the immutable seal before
 authorizing bounded M4 execution. The eight-fit budget remains open.
+
+## 2026-12-06 - Shared-stage confirmation and bounded M4 approval
+
+Sameer confirmed native shared-stage v1 subject to the documented
+scientific approval authority. Proposal equality is by construction.
+The immutable M3 seal and historical numerical failures remain
+preserved. The companion authorization applies only to the successful
+one-update A3/A4 feasibility run. It does not authorize the eight
+production fits or adapted study evaluation.
+
+[Approval companion](runs/local-m4-feasibility-20261206-v1/approval.json)

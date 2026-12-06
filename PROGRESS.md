@@ -623,3 +623,21 @@ execution is bounded feasibility after the two approvals.
 
 [M3 reconciliation](runs/local-m3-reconciliation-20261206-v1/README.md)
 [M4 preparation](runs/local-m4-preparation-20261206-v1/README.md)
+
+## 2026-12-06 - Bounded A3/A4 GPU feasibility passed
+
+The single approved run completed four actual backward passes and
+one optimizer update for each method on the same four train-only
+frames, holding out night_rain_0. A3 updated 73,728 selected weights
+and A4 trained 3,072 factors. A4 zero-init prediction parity passed.
+All intended effective matrices moved, losses and gradients were
+finite, and frozen parameter and buffer hashes matched. Actual
+training hooks verified event and night radar suppression, with
+dusk radar retained. Both checkpoints reopened and verified in
+fresh processes. No production training or repeat M3 work ran.
+
+The conservative eight-fit planning ceiling is 152 minutes including
+checkpointing, verification and 20% contingency. Production requires
+separate approval.
+
+[Feasibility and production proposal](runs/local-m4-feasibility-20261206-v1/README.md)

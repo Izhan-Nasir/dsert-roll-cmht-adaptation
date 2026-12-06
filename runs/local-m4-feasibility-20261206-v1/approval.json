@@ -1,0 +1,12 @@
+{
+  "shared_stage_formally_confirmed": true,
+  "scope": "one_m4_update_per_method",
+  "authority": "Sameer, following the documented collaborator approval process",
+  "approval_date": "2026-12-06",
+  "protocol": "native-shared-stage-v1",
+  "proposal_equality": "by construction; independent full-forward equivalence was not established",
+  "original_seal_unchanged": true,
+  "held_out": "night_rain_0",
+  "maximum_combined_seconds": 300,
+  "production_training_approved": false
+}
