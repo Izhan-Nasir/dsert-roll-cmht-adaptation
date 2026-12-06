@@ -36,12 +36,22 @@ def build(method, drive):
     lines = lines[:begin] + replacement.replace("METHOD", repr(method)).replace("HOLDOUT", repr(drive)) + lines[end:]
     driver["source"] = lines.splitlines(True)
     helpers = []
-    for name in ("cmht_adaptation", "train_cmht_fold"):
+    for name in ("cmht_adaptation", "train_cmht_fold", "waymo_vehicle_eval", "score_cmht_adapted"):
         src = (Path(__file__).resolve().parent / (name + ".py")).read_text(encoding="utf-8")
         ast.parse(src, feature_version=(3, 6))
         helpers.append(dict(id=name, cell_type="code", metadata={}, outputs=[], execution_count=None,
                             source=["%%writefile /tmp/" + name + ".py\n"] + src.splitlines(True)))
     ast.parse(lines.split("\n", 1)[1], feature_version=(3, 6))
+    scoring = """
+import shutil
+shutil.copyfile(root/"source/detection/al3d_det/datasets/dsert/dsert_eval_detection.py", "/tmp/upstream_eval.py")
+fold = Path("/kaggle/working") / {method!r} / {drive!r}
+frozen = mounted("frozen-target-ap.json").parent
+subprocess.run([str(prefix/"bin/python"), "/tmp/score_cmht_adapted.py", str(frozen),
+                str(fold), {method!r}, {drive!r}, str(fold/"adapted-target-ap.json")],
+               cwd="/tmp", env=dict(env, CUDA_VISIBLE_DEVICES=""), check=True)
+""".format(method=method, drive=drive)
+    runtime["source"] += scoring.splitlines(True)
     notebook["cells"] = notebook["cells"][:-2] + helpers + [driver, runtime]
     return notebook
 
