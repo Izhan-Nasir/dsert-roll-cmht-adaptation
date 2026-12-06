@@ -52,6 +52,11 @@ def train_fold(model, shards, method, holdout, out):
     split = [(s.drive, s.frame_ids[i]) for s, i in order]
     (out/"frame-order.json").write_text(json.dumps(split))
     def parity_prediction():
+        # Replay the same input preparation and forward RNG before and after
+        # registering the adapters. Constructing those adapters consumes RNG.
+        random.seed(2026)
+        np.random.seed(2026)
+        torch.manual_seed(2026)
         shard, idx = order[0]
         batch = shard.collate_batch([shard[idx]])
         load_data_to_gpu(batch)
@@ -66,8 +71,12 @@ def train_fold(model, shards, method, holdout, out):
     trainable = configure(model, method)
     if initial is not None:
         model.eval()
-        if not all(torch.equal(a, b) for a, b in zip(initial, parity_prediction())):
-            raise ValueError("A4 predictions differ from the original model at initialization")
+        adapted = parity_prediction()
+        for key, before, after in zip(("boxes", "labels", "scores"), initial, adapted):
+            if not torch.equal(before, after):
+                raise ValueError("A4 initial {} mismatch after RNG replay. Shapes {} and {}".format(
+                    key, tuple(before.shape), tuple(after.shape)))
+        print("A4_INITIAL_PARITY", holdout, flush=True)
         model.lidar.training = model.lidar.dense_head.training = model.lidar.roi_head.training = True
     frozen = freeze_digest(model)
     optimizer = torch.optim.AdamW(trainable.values(), lr=0.0001, weight_decay=0)

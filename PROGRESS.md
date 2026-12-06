@@ -1,5 +1,9 @@
 # Project progress
 
+A4 Night Rain 2 loaded all six shards and stopped before the first update because its exact initial prediction comparison failed. Both parity forwards now reset the Python, NumPy and Torch seeds so any stochastic work gets the same inputs. Exact weight and prediction equality checks remain in place. The repair is ready for the existing T4 editor, and runtime confirmation is pending.
+
+The first scored adaptation fold, A3 on night_rain_2, achieved 60.85% Vehicle 3D AP on 647 held-out frames with 520 eligible Vehicle boxes. The frozen detector scored 65.01% on the same frames, so adaptation reduced AP by 4.17 percentage points. The CPU scorer published `adapted-target-ap.json`. [Saved scorer](https://www.kaggle.com/code/izhannasir/dsert-cmht-score-a3-night-rain-2)
+
 Izhan completed and saved A3 Night Rain 2 v3. Kaggle lists the optimizer checkpoint, training frame order and the held-out prediction file. This is the first of eight fits, and held-out AP is pending. The offline CPU scorer and the matched A4 Night Rain 2 GPU notebook are saved privately and can run in parallel once their inputs are mounted. [Completed A3 fit](https://www.kaggle.com/code/izhannasir/dsert-cmht-a3-night-rain-2?scriptVersionId=379036644) · [A3 scorer](https://www.kaggle.com/code/izhannasir/dsert-cmht-score-a3-night-rain-2) · [A4 fold](https://www.kaggle.com/code/izhannasir/dsert-cmht-a4-night-rain-2)
 
 Generated adaptation notebooks now calculate held-out AP after the GPU process exits, using the sealed frozen frame IDs and Vehicle labels. The scorer checks exact membership and labels before reporting AP recovery in percentage points. The existing A3 interactive run can finish with its original cells, after which its saved predictions can be scored separately. Kaggle still reports the CPU bootstrap as running. The connector shows no A3 saved outputs and provides no live editor log.
