@@ -52,6 +52,7 @@ def main():
     parser.add_argument("sample", type=Path)
     parser.add_argument("checkpoint", type=Path)
     parser.add_argument("--overlay", action="store_true")
+    parser.add_argument("--verify-event", action="store_true")
     args = parser.parse_args()
     out = Path("/kaggle/working")
     sample = args.sample.resolve()
@@ -94,8 +95,12 @@ def main():
     model.load_state_dict({k: disk[k] for k in state}, strict=True)
     del disk, checkpoint, state
     model.cuda().eval()
-    def forward():
+    def forward(suppress_event=False):
         batch = dataset.collate_batch([dataset[indices[0]]])
+        if suppress_event:
+            if "camera_2" in batch["images"]:
+                raise AssertionError("Suppressed batch contains an event image")
+            batch["suppress_event"] = True
         load_data_to_gpu(batch)
         with torch.no_grad():
             predictions, _ = model(batch)
@@ -124,6 +129,9 @@ def main():
         render_bev(points, ground_truth, boxes.numpy(), scores.numpy(), labels.numpy(),
                    out / "source-bev.png")
         receipt.update(repeat_exact=True, ground_truth=len(ground_truth), overlay="source-bev.png")
+    if args.verify_event:
+        from verify_dsert_event_suppression import verify_event_suppression
+        receipt["event_control"] = verify_event_suppression(model, dataset, forward)
     (out / "source-forward.json").write_text(json.dumps(receipt, indent=2))
     print("SOURCE_FORWARD " + json.dumps(receipt), flush=True)
 
