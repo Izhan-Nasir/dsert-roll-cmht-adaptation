@@ -1,6 +1,6 @@
 # Project progress
 
-Kaggle acknowledged cancellation of Matched Source AP v2. Its metadata confirmed all three inputs, but it published no log or output files. Neither matched AP is available. The owner was asked to check the cancellation reason and retry the attached version if appropriate. The saved S5 baseline is 86.92% AP.
+Izhan's Kaggle owner UI shows one Matched Source AP run queued. The connector returned a cancellation acknowledgement for the notebook and did not expose a version-specific log. The identity of the cancelled session is unresolved. V2 metadata confirms the three attachments. Leave the queued run in place and avoid duplicate submissions. Neither matched AP is available yet. The saved S5 baseline is 86.92% AP.
 
 Matched Source AP v2 lists the three required private inputs after Izhan's attachment. Target Sample v1 separately staged the middle eligible frame from each of the four drives on Kaggle CPU. Its output contains 26 sensor, label and calibration files totaling 11,476,514 bytes, plus a manifest of original frame IDs, archive paths and ZIP CRCs. Dusk includes radar. The three night samples omit radar payloads. Target scoring is pending. [Target sample run](https://www.kaggle.com/code/izhannasir/dsert-cmht-target-sample?scriptVersionId=378868746)
 
