@@ -1,0 +1,55 @@
+{
+  "notebook": "izhannasir/dsert-cmht-frozen-target-predictions",
+  "version": 4,
+  "script_version_id": "378998584",
+  "results": [
+    {
+      "vehicle_ap": 0.6644017696380615,
+      "frame_count": 3377,
+      "predicted_boxes": 33531,
+      "gt_boxes": 1694,
+      "proposal_hits": 1296,
+      "proposal_recall": 0.7650531286894924,
+      "drive": "dusk_clear_0",
+      "matched_control": "SE",
+      "total_drop_points": 20.477336645126343,
+      "matched_drop_points": 20.782703161239624
+    },
+    {
+      "vehicle_ap": 0.3694286644458771,
+      "frame_count": 3108,
+      "predicted_boxes": 30282,
+      "gt_boxes": 2892,
+      "proposal_hits": 1944,
+      "proposal_recall": 0.6721991701244814,
+      "drive": "night_rain_0",
+      "matched_control": "SER",
+      "total_drop_points": 49.97464716434479,
+      "matched_drop_points": 46.44329249858856
+    },
+    {
+      "vehicle_ap": 0.6814017295837402,
+      "frame_count": 1864,
+      "predicted_boxes": 14305,
+      "gt_boxes": 1542,
+      "proposal_hits": 1328,
+      "proposal_recall": 0.8612191958495461,
+      "drive": "night_rain_1",
+      "matched_control": "SER",
+      "total_drop_points": 18.77734065055847,
+      "matched_drop_points": 15.245985984802246
+    },
+    {
+      "vehicle_ap": 0.6501465439796448,
+      "frame_count": 647,
+      "predicted_boxes": 3374,
+      "gt_boxes": 520,
+      "proposal_hits": 406,
+      "proposal_recall": 0.7807692307692308,
+      "drive": "night_rain_2",
+      "matched_control": "SER",
+      "total_drop_points": 21.902859210968018,
+      "matched_drop_points": 18.371504545211792
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # DSERT-RoLL to CMHT implementation plan
 
+The frozen point estimates for Step 7 are saved across the full target cohort. Verify timing and finish the paired uncertainty analysis before the first adaptation update. [Frozen target results](runs/frozen-target-ap-v4/summary.json)
+
 The primary deliverable is the frozen detector’s change in Vehicle 3D AP from the source validation pilot to each CMHT drive. The second deliverable is the AP recovered by A3 and A4 on held-out drives. Use this file for execution order, [DECISIONS.md](DECISIONS.md) for the exact recipes and approval history, and [PROGRESS.md](PROGRESS.md) for current evidence and blockers.
 
 Full execution, including six bounded target shards and eight held-out fits, is approved. The frozen S5 part of Step 7 is complete. The 352-frame source pilot scored 86.92% Vehicle 3D AP. [S5 receipt](runs/frozen-source-ap-v2/summary.json)
