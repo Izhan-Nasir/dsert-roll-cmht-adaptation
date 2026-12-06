@@ -4,7 +4,7 @@ The primary deliverable is the frozen detector’s change in Vehicle 3D AP from 
 
 The frozen S5 part of Step 7 is complete. The 352-frame source pilot scored 86.92% Vehicle 3D AP. The remaining frozen comparisons require source SE/SER and the four corresponding CMHT drive evaluations. [S5 receipt](runs/frozen-source-ap-v2/summary.json)
 
-Run source SE and SER in one T4 session using the same frame order as S5. Keep both sets of per-frame outputs for the paired differences. [Matched source scoring](notebooks/dsert_cmht_matched_source_ap.ipynb)
+All three source AP estimates for Step 7 are available. SE scored 87.22% and SER scored 83.39% on the same pilot. Both private frame output files are available for paired uncertainty estimation. Dusk uses SE as its matched reference and the three night drives use SER. Four-drive target inference, scoring and paired uncertainty remain open. [Matched source results](runs/matched-source-ap-v5/summary.json)
 
 | Step | Work | Evidence required to finish |
 |---|---|---|

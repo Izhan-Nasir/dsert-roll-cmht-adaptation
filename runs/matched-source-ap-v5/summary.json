@@ -1,0 +1,22 @@
+{
+  "notebook": "izhannasir/dsert-cmht-matched-source-ap",
+  "version": 5,
+  "script_version_id": "378884624",
+  "results": [
+    {
+      "vehicle_ap": 0.8722288012504578,
+      "frame_count": 352,
+      "predicted_boxes": 1887,
+      "gt_boxes": 504,
+      "source_control": "SE"
+    },
+    {
+      "vehicle_ap": 0.8338615894317627,
+      "frame_count": 352,
+      "predicted_boxes": 1828,
+      "gt_boxes": 504,
+      "source_control": "SER"
+    }
+  ],
+  "evidence": "Published per-control AP JSON files. Both keyed prediction files are listed in the private saved output."
+}
