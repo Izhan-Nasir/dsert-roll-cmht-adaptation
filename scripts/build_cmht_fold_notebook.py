@@ -11,7 +11,7 @@ def build(method, drive):
     drives = ("dusk_clear_0", "night_rain_0", "night_rain_1", "night_rain_2")
     if method not in ("A3", "A4") or drive not in drives:
         raise ValueError("Unknown fold")
-    notebook = build_frozen()
+    notebook = build_frozen(with_scoring=False)
     driver, runtime = notebook["cells"][-2:]
     lines = "".join(driver["source"])
     begin = lines.index("    for i, receipt in enumerate(receipts):")

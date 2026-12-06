@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 
-def build():
+def build(with_scoring=True):
     root = Path(__file__).resolve().parents[1]
     notebook = json.loads((root / "notebooks/dsert_cmht_target_forward.ipynb").read_text(encoding="utf-8"))
     driver, runtime = notebook["cells"][-2:]
@@ -41,6 +41,24 @@ def build():
         cells.append(dict(id=name, cell_type="code", metadata={}, outputs=[], execution_count=None,
                           source=["%%writefile /tmp/" + name + ".py\n"] + body.splitlines(True)))
     notebook["cells"] = cells + [driver, runtime]
+    if with_scoring:
+        plan = json.loads((root / "runs/cmht-target-raw-plan/summary.json").read_text())
+        controls = json.loads((root / "runs/matched-source-ap-v5/summary.json").read_text())
+        baselines = {row["source_control"]: row["vehicle_ap"] for row in controls["results"]}
+        baselines["S5"] = 0.869175136089325
+        for name in ("waymo_vehicle_eval", "proposal_recall", "score_target_drives"):
+            body = (root / "scripts" / (name + ".py")).read_text(encoding="utf-8")
+            if name == "score_target_drives":
+                body += "\nscore_all({!r}, {!r}, Path('/kaggle/working'))\n".format(plan, baselines)
+            notebook["cells"].append(dict(id=name, cell_type="code", metadata={}, outputs=[],
+                execution_count=None, source=["%%writefile /tmp/" + name + ".py\n"] + body.splitlines(True)))
+        scoring = """import shutil
+shutil.copyfile(root/"source/detection/al3d_det/datasets/dsert/dsert_eval_detection.py", "/tmp/upstream_eval.py")
+subprocess.run([str(prefix/"bin/python"), "/tmp/score_target_drives.py"], cwd="/tmp",
+               env=dict(env, CUDA_VISIBLE_DEVICES=""), check=True)
+"""
+        notebook["cells"].append(dict(id="score-drives", cell_type="code", metadata={}, outputs=[],
+            execution_count=None, source=scoring.splitlines(True)))
     return notebook
 
 

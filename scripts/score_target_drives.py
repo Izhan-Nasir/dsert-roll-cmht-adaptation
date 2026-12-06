@@ -5,10 +5,10 @@ from pathlib import Path
 
 from upstream_eval import WaymoDetectionMetricsEstimator
 from waymo_vehicle_eval import evaluate
+from proposal_recall import proposal_counts
 
 
-def score_all(plan, baselines):
-    inputs = Path("/kaggle/input")
+def score_all(plan, baselines, inputs=Path("/kaggle/input")):
     estimator = WaymoDetectionMetricsEstimator(iou_overrides={"Vehicle": 0.50})
     results = []
     for drive_plan in plan["drives"]:
@@ -31,6 +31,11 @@ def score_all(plan, baselines):
         if len(set(expected_ids)) != drive_plan["eligible"]:
             raise ValueError("Incomplete drive membership")
         result = evaluate(estimator, [r["predictions"] for r in frames], [r["truth"] for r in frames])
+        counts = [proposal_counts(r) for r in frames]
+        hits, total = map(sum, zip(*counts))
+        if total != result["gt_boxes"]:
+            raise ValueError("Proposal and AP ground-truth counts differ")
+        result.update(proposal_hits=int(hits), proposal_recall=None if not total else hits/total)
         matched = "SE" if drive == "dusk_clear_0" else "SER"
         ap = result["vehicle_ap"]
         result.update(drive=drive, matched_control=matched,
