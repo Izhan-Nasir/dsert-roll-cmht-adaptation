@@ -1,5 +1,7 @@
 # Project progress
 
+The source frame index check completed on Kaggle CPU. The hash-verified sequence annotation contains exactly one frame with the staged Livox path. Both its released sample index and its position in the sequence are 67. The checked-in source-forward notebook locates the mounted environment, private checkpoint and validated event grid, and uses the pinned detector's source-forward script. It is ready for execution once the GPU build archive exists. [Frame-index receipt](runs/source-smoke-input/frame-index.json)
+
 ## Native dependency repair accepted by CPU checks
 
 Native Wheels v2 imported the conda-forge pycocotools 2.0.2 build. Verbose SharedArray output identified the missing crypt.h header included by Python.h. Native Wheels v3 installed libxcrypt, built SharedArray 3.2.4 and checked both imports after restoring the saved Python/GCC archive. Detector Build v6 was then submitted as an internet-enabled private T4 job. It reuses the repaired prefix when mounted, can provision the same dependencies without an attachment, and requires a real CUDA scatter operation to pass before compiling the detector. The full build and first-frame forward remain pending. [CPU receipt](runs/native-wheels-v3/summary.json) · [Private build](https://www.kaggle.com/code/izhannasir/dsert-cmht-detector-build)
