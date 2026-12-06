@@ -1,5 +1,7 @@
 # Decisions and proposed study
 
+Izhan approved the whole project plan after the three source AP results were verified. This includes the bounded CMHT acquisition, scoring contract, frozen comparisons, uncertainty analysis, the A3/A4 recipe and all eight fits. Earlier pending-approval statements are historical. Preserve the Kaggle-only data rule, per-producer disk cap, eligible IDs, held-out splits and frozen-results-before-training order.
+
 Izhan approved yaw-only Vehicle scoring on 6 December 2026. Retain all eligible Vehicle observations with their original center, dimensions and yaw and preserve roll and pitch in the audit. This resolves the earlier recommendation below.
 
 Following the full eligible-frame tilt census, the recommended primary evaluator convention is to retain center, dimensions and yaw for every eligible Vehicle and preserve original roll/pitch in the audit. This matches the pinned upright-box evaluator and retains the tilted labels. Report the per-drive frequency and corner displacement alongside results. The scoring convention awaits Izhan's approval. The displacement census does not establish how tilt affects AP. [Evidence](runs/cmht-vehicle-tilt/summary.json)
