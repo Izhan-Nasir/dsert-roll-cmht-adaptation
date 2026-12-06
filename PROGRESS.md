@@ -1,5 +1,9 @@
 # Project progress
 
+Detector Build v6 passed the project dependency install, the compiled CUDA kernel and the CUDA scatter operation. It reached compilation of iou3d_nms, then failed during the shared-library link at 708.9 seconds. Python's packaged linker command supplied -Wl,--sysroot=/, and the linker could not resolve /lib64/libm.so.6 and /lib64/libmvec.so.1. Private Detector Build v7 was submitted with the conda compiler selecting its own sysroot and a short shared-library link probe before full compilation. The evaluator is still pending a native-op fixture. [Build v6 receipt](runs/detector-build-v6/summary.json) · [Private build v6](https://www.kaggle.com/code/izhannasir/dsert-cmht-detector-build?scriptVersionId=378705431)
+
+The draft Vehicle evaluator adapter applies the proposed common region to both predictions and GT, supplies raw difficulty zero and counts retained observations. It handles no-GT and no-prediction cases explicitly because the pinned wrapper calls max on the prediction scores. Validate against the pinned Waymo ops before using it for the study. [Adapter](scripts/waymo_vehicle_eval.py)
+
 The source frame index check completed on Kaggle CPU. The hash-verified sequence annotation contains exactly one frame with the staged Livox path. Both its released sample index and its position in the sequence are 67. The checked-in source-forward notebook locates the mounted environment, private checkpoint and validated event grid, and uses the pinned detector's source-forward script. It is ready for execution once the GPU build archive exists. [Frame-index receipt](runs/source-smoke-input/frame-index.json)
 
 ## Native dependency repair accepted by CPU checks

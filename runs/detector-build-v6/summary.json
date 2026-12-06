@@ -1,0 +1,46 @@
+{
+  "status": "ERROR",
+  "script_version_id": "378705431",
+  "receipt": {
+    "upstream": "158d3e1dce94ce804405ffbc2291351231431541",
+    "stages": [
+      "bootstrap micromamba",
+      "extract bootstrap",
+      "install python and GCC 9",
+      "install SharedArray build tools",
+      "install SharedArray",
+      "verify native imports",
+      "download CUDA 11.1.1",
+      "install toolkit",
+      "compile CUDA kernel",
+      "run CUDA kernel",
+      "initialize source",
+      "fetch pinned source",
+      "checkout pinned source",
+      "torch",
+      "vision",
+      "verify CUDA torch",
+      "sparse and metric packages",
+      "project requirements",
+      "verify CUDA scatter",
+      "vision dependencies",
+      "install Swin"
+    ],
+    "state": "failed",
+    "stage": "compile detector",
+    "elapsed_seconds": 708.9,
+    "error": "Command '['bash', 'setup_py.sh']' returned non-zero exit status 1."
+  },
+  "files": [
+    "build.json",
+    "gpu-environment.json"
+  ],
+  "error": [
+    "/tmp/dsert-build/env/compiler_compat/ld: cannot find /lib64/libm.so.6: No such file or directory\n",
+    "/tmp/dsert-build/env/compiler_compat/ld: cannot find /lib64/libmvec.so.1: No such file or directory\n",
+    "/tmp/dsert-build/env/compiler_compat/ld: cannot find /lib64/libm.so.6: No such file or directory\n",
+    "/tmp/dsert-build/env/compiler_compat/ld: cannot find /lib64/libmvec.so.1: No such file or directory\n",
+    "/tmp/dsert-build/env/compiler_compat/ld: cannot find /lib64/libm.so.6: No such file or directory\n",
+    "/tmp/dsert-build/env/compiler_compat/ld: cannot find /lib64/libmvec.so.1: No such file or directory\n"
+  ]
+}
