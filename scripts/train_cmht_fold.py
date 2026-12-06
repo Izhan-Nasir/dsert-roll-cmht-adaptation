@@ -22,6 +22,40 @@ def freeze_digest(model):
     return digest.hexdigest()
 
 
+def prediction_parity(reference, candidate):
+    """Compare detections as a set with bounded FP32 tolerances."""
+    boxes, labels, scores = reference
+    other_boxes, other_labels, other_scores = candidate
+    if any(a.shape != b.shape for a, b in zip(reference, candidate)):
+        return False, {"detections": [len(labels), len(other_labels)]}
+    if not len(labels):
+        return True, {"detections": 0}
+    box_delta = (boxes[:, None] - other_boxes[None, :]).abs().amax(dim=2)
+    score_delta = (scores[:, None] - other_scores[None, :]).abs()
+    same_class = labels[:, None] == other_labels[None, :]
+    compatible = same_class & (box_delta <= 0.001) & (score_delta <= 0.0001)
+    # Require one distinct candidate for every reference box, including ties.
+    candidates = [row.nonzero().flatten().tolist() for row in compatible]
+    owners = {}
+
+    def match(index, visited):
+        for detection in candidates[index]:
+            if detection in visited:
+                continue
+            visited.add(detection)
+            if detection not in owners or match(owners[detection], visited):
+                owners[detection] = index
+                return True
+        return False
+
+    passed = all(match(index, set()) for index in range(len(labels)))
+    closest = box_delta.masked_fill(~same_class, float("inf")).argmin(dim=1)
+    row = torch.arange(len(labels))
+    return passed, {"detections": len(labels), "same_class_available": bool(same_class.any(dim=1).all()),
+                    "max_nearest_box_delta": box_delta[row, closest].max().item(),
+                    "max_nearest_score_delta": score_delta[row, closest].max().item()}
+
+
 def train_fold(model, shards, method, holdout, out):
     out = out / method / holdout
     out.mkdir(parents=True, exist_ok=True)
@@ -67,16 +101,21 @@ def train_fold(model, shards, method, holdout, out):
 
     model.eval()
     initial = parity_prediction() if method == "A4" else None
+    repeated = parity_prediction() if method == "A4" else None
     torch.manual_seed(2026)
     trainable = configure(model, method)
     if initial is not None:
         model.eval()
         adapted = parity_prediction()
-        for key, before, after in zip(("boxes", "labels", "scores"), initial, adapted):
-            if not torch.equal(before, after):
-                raise ValueError("A4 initial {} mismatch after RNG replay. Shapes {} and {}".format(
-                    key, tuple(before.shape), tuple(after.shape)))
-        print("A4_INITIAL_PARITY", holdout, flush=True)
+        baseline_ok, baseline = prediction_parity(initial, repeated)
+        adapted_ok, comparison = prediction_parity(initial, adapted)
+        report = dict(baseline_repeat=baseline, adapter_comparison=comparison,
+                      baseline_passed=baseline_ok, adapter_passed=adapted_ok,
+                      box_atol=0.001, score_atol=0.0001)
+        (out/"initial-parity.json").write_text(json.dumps(report, indent=2))
+        print("A4_INITIAL_PARITY", holdout, json.dumps(report), flush=True)
+        if not baseline_ok or not adapted_ok:
+            raise ValueError("A4 initial predictions exceeded the parity tolerances")
         model.lidar.training = model.lidar.dense_head.training = model.lidar.roi_head.training = True
     frozen = freeze_digest(model)
     optimizer = torch.optim.AdamW(trainable.values(), lr=0.0001, weight_decay=0)

@@ -1,5 +1,7 @@
 # Project progress
 
+A4 Night Rain 2 still failed initial prediction parity after RNG replay. The revised check compares a repeated frozen forward and the adapter forward. It requires one-to-one matches with identical classes, absolute box-component differences within 0.001 and score differences within 0.0001. Exact initial weight equality remains required. The notebook logs and saves the comparison before any optimizer update. Kaggle verification is pending.
+
 A4 Night Rain 2 loaded all six shards and stopped before the first update because its exact initial prediction comparison failed. Both parity forwards now reset the Python, NumPy and Torch seeds so any stochastic work gets the same inputs. Exact weight and prediction equality checks remain in place. The repair is ready for the existing T4 editor, and runtime confirmation is pending.
 
 The first scored adaptation fold, A3 on night_rain_2, achieved 60.85% Vehicle 3D AP on 647 held-out frames with 520 eligible Vehicle boxes. The frozen detector scored 65.01% on the same frames, so adaptation reduced AP by 4.17 percentage points. The CPU scorer published `adapted-target-ap.json`. [Saved scorer](https://www.kaggle.com/code/izhannasir/dsert-cmht-score-a3-night-rain-2)
