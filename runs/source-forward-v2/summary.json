@@ -1,0 +1,21 @@
+{
+  "notebook": "izhannasir/dsert-cmht-source-forward",
+  "version": 2,
+  "script_version_id": "378849015",
+  "status": "COMPLETE",
+  "outputs": [
+    "source-forward.json",
+    "weight-coverage.json"
+  ],
+  "source_forward": {
+    "source": "Clear/2025_04_15_08_25_27/LIDAR_LIVOX_Tilted/0067.npy",
+    "checkpoint_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034",
+    "device": "Tesla T4",
+    "detections": 3,
+    "peak_gpu_bytes": 678453248,
+    "score_range": [
+      0.05466315522789955,
+      0.7792925834655762
+    ]
+  }
+}
