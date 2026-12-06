@@ -1,0 +1,138 @@
+{
+  "id": "378710007",
+  "drives": [
+    {
+      "drive": "dusk_clear_0",
+      "eligible": 3377,
+      "active_members": [
+        "ir",
+        "label",
+        "lidar",
+        "radar",
+        "rgb"
+      ],
+      "raw_groups": [
+        {
+          "first": 90,
+          "last": 4535,
+          "frames": 3115,
+          "bytes": 7745105804,
+          "compressed_member_bytes": 4595163301,
+          "scratch": 4696769,
+          "peak_bound": 7999802573
+        },
+        {
+          "first": 4536,
+          "last": 4928,
+          "frames": 262,
+          "bytes": 635638553,
+          "compressed_member_bytes": 368233392,
+          "scratch": 4185527,
+          "peak_bound": 889824080
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "drive": "night_rain_0",
+      "eligible": 3108,
+      "active_members": [
+        "ir",
+        "label",
+        "lidar",
+        "rgb"
+      ],
+      "raw_groups": [
+        {
+          "first": 0,
+          "last": 3397,
+          "frames": 2552,
+          "bytes": 7742835853,
+          "compressed_member_bytes": 4916640787,
+          "scratch": 5620786,
+          "peak_bound": 7998456639
+        },
+        {
+          "first": 3398,
+          "last": 4576,
+          "frames": 556,
+          "bytes": 1505702650,
+          "compressed_member_bytes": 931813416,
+          "scratch": 4986412,
+          "peak_bound": 1760689062
+        }
+      ],
+      "excluded": [
+        630,
+        631,
+        632,
+        633,
+        1510,
+        1511,
+        1512,
+        1513,
+        3220,
+        3221,
+        3222,
+        3223,
+        4531
+      ]
+    },
+    {
+      "drive": "night_rain_1",
+      "eligible": 1864,
+      "active_members": [
+        "ir",
+        "label",
+        "lidar",
+        "rgb"
+      ],
+      "raw_groups": [
+        {
+          "first": 0,
+          "last": 2047,
+          "frames": 1864,
+          "bytes": 5429272549,
+          "compressed_member_bytes": 3332529083,
+          "scratch": 5082856,
+          "peak_bound": 5684355405
+        }
+      ],
+      "excluded": [
+        575,
+        576,
+        577,
+        578
+      ]
+    },
+    {
+      "drive": "night_rain_2",
+      "eligible": 647,
+      "active_members": [
+        "ir",
+        "label",
+        "lidar",
+        "rgb"
+      ],
+      "raw_groups": [
+        {
+          "first": 0,
+          "last": 668,
+          "frames": 647,
+          "bytes": 1919838936,
+          "compressed_member_bytes": 1175880220,
+          "scratch": 5236285,
+          "peak_bound": 2175075221
+        }
+      ],
+      "excluded": []
+    }
+  ],
+  "totals": {
+    "eligible": 8996,
+    "shards": 6,
+    "raw_bytes": 24978394345,
+    "compressed_members": 15320260199,
+    "worst_raw_peak": 7999802573
+  }
+}

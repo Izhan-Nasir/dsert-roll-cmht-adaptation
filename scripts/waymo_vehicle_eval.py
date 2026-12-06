@@ -37,6 +37,7 @@ def evaluate(estimator, predictions, ground_truth):
             pd, gt, ["Vehicle"], distance_thresh=70.0, fake_gt_infos=False, fov_flag=False
         )
         ap = float(report["OBJECT_TYPE_TYPE_VEHICLE_LEVEL_1/AP"][0])
-        if not np.isfinite(ap) or not 0 <= ap <= 1:
-            raise ValueError("Invalid range for Waymo Vehicle AP")
+        if not np.isfinite(ap) or not -1e-5 <= ap <= 1 + 1e-5:
+            raise ValueError("Invalid range for Waymo Vehicle AP: {}".format(ap))
+        ap = float(np.clip(ap, 0.0, 1.0))
     return {"vehicle_ap": ap, "frame_count": len(gt), "predicted_boxes": n_pd, "gt_boxes": n_gt}
