@@ -1,0 +1,1062 @@
+{
+  "fits": {
+    "A3-dusk_clear_0": {
+      "backward_s": 31.963767781046045,
+      "chunks": [
+        {
+          "checkpoint": "update-0064.pt",
+          "loss_sha256": "0678562af53360a77a5321e287edb3737a3ef8199e34680ea686158a162f6148",
+          "sha256": "583d18c0926fba42ea8d63d17396e9cdfe61d064ae9f1b2636fadd0a02209b9b",
+          "update": 64
+        },
+        {
+          "checkpoint": "update-0128.pt",
+          "loss_sha256": "4368f384d597ed24d8d23167471fb6489be4b2c5e965a06b89cdca6077b82ed0",
+          "sha256": "5b702291858d04f3a196a2248ac512b5c7fc71a19766a68986e2fcd99fe987dd",
+          "update": 128
+        },
+        {
+          "checkpoint": "update-0192.pt",
+          "loss_sha256": "badc58435ff708f8f79813f6357bd991f2de80b07bb20b8922b1d36d9c87e827",
+          "sha256": "86e2577764208655cc42ad659bd9759d57ac48598516171827e1a70e62e4422e",
+          "update": 192
+        },
+        {
+          "checkpoint": "update-0256.pt",
+          "loss_sha256": "272e6eaa8bd383a85e56c153a362770a876bea4469516e16c91124ce4fbb4885",
+          "sha256": "a978df9f7155cfbf5e367a901c9b7fba41e746e801b9a1568bfe4aaca4c47827",
+          "update": 256
+        }
+      ],
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": {
+          "max": 0.006398610305041075,
+          "mean": 0.0020462905213207705,
+          "min": 0.0011779912747442722
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": {
+          "max": 0.006397939752787352,
+          "mean": 0.002224973438842426,
+          "min": 0.0011102465214207768
+        },
+        "lidar.roi_head.shared_fc_layer.4": {
+          "max": 0.024720052257180214,
+          "mean": 0.008012564057935379,
+          "min": 0.004934989381581545
+        }
+      },
+      "exposures": 1024,
+      "forward_s": 139.70435697601351,
+      "fresh_restore": {
+        "exposures": 1024,
+        "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+        "loss_receipts": [
+          {
+            "chunk": 64,
+            "digest": "0678562af53360a77a5321e287edb3737a3ef8199e34680ea686158a162f6148"
+          },
+          {
+            "chunk": 128,
+            "digest": "4368f384d597ed24d8d23167471fb6489be4b2c5e965a06b89cdca6077b82ed0"
+          },
+          {
+            "chunk": 192,
+            "digest": "badc58435ff708f8f79813f6357bd991f2de80b07bb20b8922b1d36d9c87e827"
+          },
+          {
+            "chunk": 256,
+            "digest": "272e6eaa8bd383a85e56c153a362770a876bea4469516e16c91124ce4fbb4885"
+          }
+        ],
+        "optimizer_updates": 256,
+        "restorations": [
+          {
+            "sha256": "583d18c0926fba42ea8d63d17396e9cdfe61d064ae9f1b2636fadd0a02209b9b",
+            "update": 64
+          },
+          {
+            "sha256": "5b702291858d04f3a196a2248ac512b5c7fc71a19766a68986e2fcd99fe987dd",
+            "update": 128
+          },
+          {
+            "sha256": "86e2577764208655cc42ad659bd9759d57ac48598516171827e1a70e62e4422e",
+            "update": 192
+          },
+          {
+            "sha256": "a978df9f7155cfbf5e367a901c9b7fba41e746e801b9a1568bfe4aaca4c47827",
+            "update": 256
+          }
+        ],
+        "seconds": 10.692892630999268,
+        "status": "PASS"
+      },
+      "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight": {
+          "max": 0.1380649209022522,
+          "mean": 0.02740550653925311,
+          "min": 0.003285106969997287
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight": {
+          "max": 0.13276822865009308,
+          "mean": 0.023280312205315568,
+          "min": 0.0023734811693429947
+        },
+        "lidar.roi_head.shared_fc_layer.4.weight": {
+          "max": 0.617993175983429,
+          "mean": 0.1601697319856612,
+          "min": 0.03172176331281662
+        }
+      },
+      "optimizer_and_integrity_s": 97.19466283602378,
+      "peak_pytorch_allocated": 3478137856,
+      "peak_pytorch_reserved": 4768923648,
+      "restore_process": {
+        "peak_rss_kib": 8385468,
+        "seconds": 23.44
+      },
+      "schedule_sha256": "4c2d075983b8981298b6442e410b5e40763546adff2bcfc767f1d36c1253ef32",
+      "training_process": {
+        "peak_rss_kib": 8422464,
+        "seconds": 431.0
+      },
+      "updates": 256
+    },
+    "A3-night_rain_0": {
+      "backward_s": 32.38042724505067,
+      "chunks": [
+        {
+          "checkpoint": "update-0064.pt",
+          "loss_sha256": "b10faa3a7ef0244b957d4441e07e70d625a3fdc683929522458ef6bb70d30a19",
+          "sha256": "c13305bb077f48b1a4359f0c02e88b0117c72f5e6fbbd1e0143d5d4681387fd1",
+          "update": 64
+        },
+        {
+          "checkpoint": "update-0128.pt",
+          "loss_sha256": "db409ca24d3413395319978396df8770fc958cc70141937a16e42dc5da57ed4c",
+          "sha256": "306bdbadc135dd891b39c9a9b6769cc0e61c44891692e3e95ed479224161c229",
+          "update": 128
+        },
+        {
+          "checkpoint": "update-0192.pt",
+          "loss_sha256": "b700dd99c083e5628108d1e06d06624438f1f573435f41362c74fc265216a4f8",
+          "sha256": "64eb298f56877cd0f302eca3390fb54d7bbaf0092f30c076ff4ec9e228787557",
+          "update": 192
+        },
+        {
+          "checkpoint": "update-0256.pt",
+          "loss_sha256": "830eaf85bd6b741bcd8fe88bc240491fa6089bdc885440e1fc66d92ecfc75c26",
+          "sha256": "8744dfa5abd7a8326fd62b6f8c1d2555f85ce1a627ac46180bf82d8644f9d502",
+          "update": 256
+        }
+      ],
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": {
+          "max": 0.006398359313607216,
+          "mean": 0.0017706878286389838,
+          "min": 0.0008632796816527843
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": {
+          "max": 0.006398268509656191,
+          "mean": 0.001912877572067373,
+          "min": 0.0008115075761452317
+        },
+        "lidar.roi_head.shared_fc_layer.4": {
+          "max": 0.024584360420703888,
+          "mean": 0.007479395275368006,
+          "min": 0.004510062746703625
+        }
+      },
+      "exposures": 1024,
+      "forward_s": 141.76961127109826,
+      "fresh_restore": {
+        "exposures": 1024,
+        "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+        "loss_receipts": [
+          {
+            "chunk": 64,
+            "digest": "b10faa3a7ef0244b957d4441e07e70d625a3fdc683929522458ef6bb70d30a19"
+          },
+          {
+            "chunk": 128,
+            "digest": "db409ca24d3413395319978396df8770fc958cc70141937a16e42dc5da57ed4c"
+          },
+          {
+            "chunk": 192,
+            "digest": "b700dd99c083e5628108d1e06d06624438f1f573435f41362c74fc265216a4f8"
+          },
+          {
+            "chunk": 256,
+            "digest": "830eaf85bd6b741bcd8fe88bc240491fa6089bdc885440e1fc66d92ecfc75c26"
+          }
+        ],
+        "optimizer_updates": 256,
+        "restorations": [
+          {
+            "sha256": "c13305bb077f48b1a4359f0c02e88b0117c72f5e6fbbd1e0143d5d4681387fd1",
+            "update": 64
+          },
+          {
+            "sha256": "306bdbadc135dd891b39c9a9b6769cc0e61c44891692e3e95ed479224161c229",
+            "update": 128
+          },
+          {
+            "sha256": "64eb298f56877cd0f302eca3390fb54d7bbaf0092f30c076ff4ec9e228787557",
+            "update": 192
+          },
+          {
+            "sha256": "8744dfa5abd7a8326fd62b6f8c1d2555f85ce1a627ac46180bf82d8644f9d502",
+            "update": 256
+          }
+        ],
+        "seconds": 11.489816415996756,
+        "status": "PASS"
+      },
+      "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight": {
+          "max": 0.13611385226249695,
+          "mean": 0.02233367638382333,
+          "min": 0.0019546174444258213
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight": {
+          "max": 0.12787127494812012,
+          "mean": 0.019448401760200795,
+          "min": 0.0014242874458432198
+        },
+        "lidar.roi_head.shared_fc_layer.4.weight": {
+          "max": 0.6217292547225952,
+          "mean": 0.13273917904007249,
+          "min": 0.02040814235806465
+        }
+      },
+      "optimizer_and_integrity_s": 96.38521548100107,
+      "peak_pytorch_allocated": 3488539648,
+      "peak_pytorch_reserved": 4771020800,
+      "restore_process": {
+        "peak_rss_kib": 8426808,
+        "seconds": 26.21
+      },
+      "schedule_sha256": "eac59aed9d94c5c3626dfe896d7318a2ad5622c39d0ed0579c43955894da7b28",
+      "training_process": {
+        "peak_rss_kib": 8428620,
+        "seconds": 432.06
+      },
+      "updates": 256
+    },
+    "A3-night_rain_1": {
+      "backward_s": 34.13489882800059,
+      "chunks": [
+        {
+          "checkpoint": "update-0064.pt",
+          "loss_sha256": "c5b0387229b5d9780c3128c10404551c978734cab2c57cb0effee9ca9ba5f315",
+          "sha256": "b63626b81413be368265082f9be8e98d5d103e0e354527db49512729592475bc",
+          "update": 64
+        },
+        {
+          "checkpoint": "update-0128.pt",
+          "loss_sha256": "19f884efb843a8f7a5c49655bbe0a7992bfd676a91f77ea9fcbd6853d1093dd8",
+          "sha256": "b36044b11cf73cbe804f162e4432b51fc7c276669125753fc66910a6600b575a",
+          "update": 128
+        },
+        {
+          "checkpoint": "update-0192.pt",
+          "loss_sha256": "1f792701daf1ef72526796e334a22f20b2bdd59da742f43c38ff0603b1f23717",
+          "sha256": "fc211e930966ffdd5d348f60d8f10a0c62b46ae9451138a4e72b337cb6cda420",
+          "update": 192
+        },
+        {
+          "checkpoint": "update-0256.pt",
+          "loss_sha256": "0a97b57d49d680448ee3e2bbd1c0c9626c3b633474776a9b799e87112c94e675",
+          "sha256": "84b78473a41f689a32b7f0baabc2633dd00cfa2e43193ffeca144efac8adc4e9",
+          "update": 256
+        }
+      ],
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": {
+          "max": 0.006396808195859194,
+          "mean": 0.002035568066730775,
+          "min": 0.0011521808337420225
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": {
+          "max": 0.006397393066436052,
+          "mean": 0.002205677592428401,
+          "min": 0.0011429940350353718
+        },
+        "lidar.roi_head.shared_fc_layer.4": {
+          "max": 0.024248870089650154,
+          "mean": 0.007327153869482572,
+          "min": 0.004476030357182026
+        }
+      },
+      "exposures": 1024,
+      "forward_s": 145.35063620183791,
+      "fresh_restore": {
+        "exposures": 1024,
+        "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+        "loss_receipts": [
+          {
+            "chunk": 64,
+            "digest": "c5b0387229b5d9780c3128c10404551c978734cab2c57cb0effee9ca9ba5f315"
+          },
+          {
+            "chunk": 128,
+            "digest": "19f884efb843a8f7a5c49655bbe0a7992bfd676a91f77ea9fcbd6853d1093dd8"
+          },
+          {
+            "chunk": 192,
+            "digest": "1f792701daf1ef72526796e334a22f20b2bdd59da742f43c38ff0603b1f23717"
+          },
+          {
+            "chunk": 256,
+            "digest": "0a97b57d49d680448ee3e2bbd1c0c9626c3b633474776a9b799e87112c94e675"
+          }
+        ],
+        "optimizer_updates": 256,
+        "restorations": [
+          {
+            "sha256": "b63626b81413be368265082f9be8e98d5d103e0e354527db49512729592475bc",
+            "update": 64
+          },
+          {
+            "sha256": "b36044b11cf73cbe804f162e4432b51fc7c276669125753fc66910a6600b575a",
+            "update": 128
+          },
+          {
+            "sha256": "fc211e930966ffdd5d348f60d8f10a0c62b46ae9451138a4e72b337cb6cda420",
+            "update": 192
+          },
+          {
+            "sha256": "84b78473a41f689a32b7f0baabc2633dd00cfa2e43193ffeca144efac8adc4e9",
+            "update": 256
+          }
+        ],
+        "seconds": 10.983340573999158,
+        "status": "PASS"
+      },
+      "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight": {
+          "max": 0.12287338078022003,
+          "mean": 0.021512907304895634,
+          "min": 0.0032066984567791224
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight": {
+          "max": 0.08065655827522278,
+          "mean": 0.01813875037169055,
+          "min": 0.001995593309402466
+        },
+        "lidar.roi_head.shared_fc_layer.4.weight": {
+          "max": 0.7419792413711548,
+          "mean": 0.1316195872350363,
+          "min": 0.029638133943080902
+        }
+      },
+      "optimizer_and_integrity_s": 98.49940936703933,
+      "peak_pytorch_allocated": 3488677376,
+      "peak_pytorch_reserved": 4771020800,
+      "restore_process": {
+        "peak_rss_kib": 8489308,
+        "seconds": 24.81
+      },
+      "schedule_sha256": "ea6cf0cc86b087bc4eadddef3f15c6de915e069e5fd90dc9e987fbf5570c1932",
+      "training_process": {
+        "peak_rss_kib": 8461192,
+        "seconds": 440.34
+      },
+      "updates": 256
+    },
+    "A3-night_rain_2": {
+      "backward_s": 33.50890865780093,
+      "chunks": [
+        {
+          "checkpoint": "update-0064.pt",
+          "loss_sha256": "ca62cc12a49f25c55e52be242b40c2d4b2dcc6b844bec9538d7016f218709ee8",
+          "sha256": "116b2a19b66d037af67aa68cce8c3982f50c121329b5f265b4db2970364bc7f4",
+          "update": 64
+        },
+        {
+          "checkpoint": "update-0128.pt",
+          "loss_sha256": "3591ba087de69e89a92fc102768ac467f19959dc8f3f3afe8cb77be31ed7db0c",
+          "sha256": "251ed026ebb02c134c10c1ec4fae5991978907d09862b4add717fca7af5ba65f",
+          "update": 128
+        },
+        {
+          "checkpoint": "update-0192.pt",
+          "loss_sha256": "92f7bdacc280ad9053087dda9aba5020485801ff6a0004e1c262c2c7e6c04ffb",
+          "sha256": "5145ccecb25d923cbd61cddc060b0f57c2045b5df873e3ba846068362b8bae67",
+          "update": 192
+        },
+        {
+          "checkpoint": "update-0256.pt",
+          "loss_sha256": "a6946b8427c2f3d6320ebc9c1e4835eb9d1dc8217383a408bba6cdc1ea4b71ee",
+          "sha256": "721b647e8d6f54eba8511613b30a86e5b7f1a3ed62db86e8251ecab47d98d048",
+          "update": 256
+        }
+      ],
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": {
+          "max": 0.006397000048309565,
+          "mean": 0.002096989400797611,
+          "min": 0.0012016060063615441
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": {
+          "max": 0.006398128345608711,
+          "mean": 0.0022682475996589346,
+          "min": 0.0010550195584073663
+        },
+        "lidar.roi_head.shared_fc_layer.4": {
+          "max": 0.02420632727444172,
+          "mean": 0.007582273377920501,
+          "min": 0.00461509358137846
+        }
+      },
+      "exposures": 1024,
+      "forward_s": 145.44748138699651,
+      "fresh_restore": {
+        "exposures": 1024,
+        "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+        "loss_receipts": [
+          {
+            "chunk": 64,
+            "digest": "ca62cc12a49f25c55e52be242b40c2d4b2dcc6b844bec9538d7016f218709ee8"
+          },
+          {
+            "chunk": 128,
+            "digest": "3591ba087de69e89a92fc102768ac467f19959dc8f3f3afe8cb77be31ed7db0c"
+          },
+          {
+            "chunk": 192,
+            "digest": "92f7bdacc280ad9053087dda9aba5020485801ff6a0004e1c262c2c7e6c04ffb"
+          },
+          {
+            "chunk": 256,
+            "digest": "a6946b8427c2f3d6320ebc9c1e4835eb9d1dc8217383a408bba6cdc1ea4b71ee"
+          }
+        ],
+        "optimizer_updates": 256,
+        "restorations": [
+          {
+            "sha256": "116b2a19b66d037af67aa68cce8c3982f50c121329b5f265b4db2970364bc7f4",
+            "update": 64
+          },
+          {
+            "sha256": "251ed026ebb02c134c10c1ec4fae5991978907d09862b4add717fca7af5ba65f",
+            "update": 128
+          },
+          {
+            "sha256": "5145ccecb25d923cbd61cddc060b0f57c2045b5df873e3ba846068362b8bae67",
+            "update": 192
+          },
+          {
+            "sha256": "721b647e8d6f54eba8511613b30a86e5b7f1a3ed62db86e8251ecab47d98d048",
+            "update": 256
+          }
+        ],
+        "seconds": 11.12480888999562,
+        "status": "PASS"
+      },
+      "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight": {
+          "max": 0.2913510501384735,
+          "mean": 0.024770502602223132,
+          "min": 0.0031672893092036247
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight": {
+          "max": 0.21699519455432892,
+          "mean": 0.02127166901846067,
+          "min": 0.0022957823239266872
+        },
+        "lidar.roi_head.shared_fc_layer.4.weight": {
+          "max": 0.8199292421340942,
+          "mean": 0.1486026279089856,
+          "min": 0.030608655884861946
+        }
+      },
+      "optimizer_and_integrity_s": 97.29354279602558,
+      "peak_pytorch_allocated": 3487792640,
+      "peak_pytorch_reserved": 4771020800,
+      "restore_process": {
+        "peak_rss_kib": 8465316,
+        "seconds": 25.25
+      },
+      "schedule_sha256": "a2ec4c1068b4037a941a9ad9d2fe6efeb50d102c92bae966aa2b83b260b89121",
+      "training_process": {
+        "peak_rss_kib": 8474448,
+        "seconds": 438.28
+      },
+      "updates": 256
+    },
+    "A4-dusk_clear_0": {
+      "backward_s": 32.45649954404507,
+      "chunks": [
+        {
+          "checkpoint": "update-0064.pt",
+          "loss_sha256": "e995d29138a906fe17e2c669314c502b7d99040fd4540cc734db84d0173dc040",
+          "sha256": "e362873956ead9f190449188960c7d234f2a1ae91b868a6704611a91eb39992c",
+          "update": 64
+        },
+        {
+          "checkpoint": "update-0128.pt",
+          "loss_sha256": "b48d697d78b893a8dabe3547e4412aa8a241c53782aa187a2a7d21f218a8aecc",
+          "sha256": "2dbd81931aa0665cfe050d78dae72109067e98c9ec7b8aacebe49d178983a2f1",
+          "update": 128
+        },
+        {
+          "checkpoint": "update-0192.pt",
+          "loss_sha256": "38085ede5713984330534a4bbaf4442675f38f0ed49cfda6324d41fe0e7d1654",
+          "sha256": "b1a338ace12fdcf35f2fef5ba4593f15aeb38ec477be35d9c85a638134971ac4",
+          "update": 192
+        },
+        {
+          "checkpoint": "update-0256.pt",
+          "loss_sha256": "dea822111daab195d39d444e63086ec4e3fb0b772311f702834230d72d11fde6",
+          "sha256": "52bd430be9bfa62836287e30fdb153361c82a9a911f0f8070a5212c169555964",
+          "update": 256
+        }
+      ],
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": {
+          "max": 0.0009861671132966876,
+          "mean": 0.0006191711668179778,
+          "min": 0.0003848009801004082
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": {
+          "max": 0.001222071354277432,
+          "mean": 0.0008171897306965548,
+          "min": 0.00041605785372667015
+        },
+        "lidar.roi_head.shared_fc_layer.4": {
+          "max": 0.004362358245998621,
+          "mean": 0.002576420052037065,
+          "min": 0.0008914605132304132
+        }
+      },
+      "exposures": 1024,
+      "forward_s": 141.54597844185628,
+      "fresh_restore": {
+        "exposures": 1024,
+        "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+        "loss_receipts": [
+          {
+            "chunk": 64,
+            "digest": "e995d29138a906fe17e2c669314c502b7d99040fd4540cc734db84d0173dc040"
+          },
+          {
+            "chunk": 128,
+            "digest": "b48d697d78b893a8dabe3547e4412aa8a241c53782aa187a2a7d21f218a8aecc"
+          },
+          {
+            "chunk": 192,
+            "digest": "38085ede5713984330534a4bbaf4442675f38f0ed49cfda6324d41fe0e7d1654"
+          },
+          {
+            "chunk": 256,
+            "digest": "dea822111daab195d39d444e63086ec4e3fb0b772311f702834230d72d11fde6"
+          }
+        ],
+        "optimizer_updates": 256,
+        "restorations": [
+          {
+            "sha256": "e362873956ead9f190449188960c7d234f2a1ae91b868a6704611a91eb39992c",
+            "update": 64
+          },
+          {
+            "sha256": "2dbd81931aa0665cfe050d78dae72109067e98c9ec7b8aacebe49d178983a2f1",
+            "update": 128
+          },
+          {
+            "sha256": "b1a338ace12fdcf35f2fef5ba4593f15aeb38ec477be35d9c85a638134971ac4",
+            "update": 192
+          },
+          {
+            "sha256": "52bd430be9bfa62836287e30fdb153361c82a9a911f0f8070a5212c169555964",
+            "update": 256
+          }
+        ],
+        "seconds": 10.905646356994112,
+        "status": "PASS"
+      },
+      "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor": {
+          "max": 0.007507833652198315,
+          "mean": 0.0016772012408594605,
+          "min": 0.0
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor": {
+          "max": 0.036884855479002,
+          "mean": 0.010309968279216264,
+          "min": 0.002334484364837408
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor": {
+          "max": 0.012772073969244957,
+          "mean": 0.0027981788254152207,
+          "min": 0.0
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor": {
+          "max": 0.037591204047203064,
+          "mean": 0.010535996070757392,
+          "min": 0.0015182888600975275
+        },
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor": {
+          "max": 0.20226120948791504,
+          "mean": 0.04182379111978207,
+          "min": 0.0
+        },
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor": {
+          "max": 0.20555314421653748,
+          "mean": 0.060141386038594646,
+          "min": 0.007794968783855438
+        }
+      },
+      "optimizer_and_integrity_s": 99.13244810798642,
+      "peak_pytorch_allocated": 3477052416,
+      "peak_pytorch_reserved": 4766826496,
+      "restore_process": {
+        "peak_rss_kib": 8384608,
+        "seconds": 24.95
+      },
+      "schedule_sha256": "4c2d075983b8981298b6442e410b5e40763546adff2bcfc767f1d36c1253ef32",
+      "training_process": {
+        "peak_rss_kib": 8402716,
+        "seconds": 436.03
+      },
+      "updates": 256
+    },
+    "A4-night_rain_0": {
+      "backward_s": 33.490664745972026,
+      "chunks": [
+        {
+          "checkpoint": "update-0064.pt",
+          "loss_sha256": "ffe5a0887786d4f49cd9bc65a9ef556d0fcadda88f9b9fdaf5ec050f1f0d5f09",
+          "sha256": "c14a4b244df3d3c295a78596f3ffb97ff1a089f51356e957beac72ca79b0d5f7",
+          "update": 64
+        },
+        {
+          "checkpoint": "update-0128.pt",
+          "loss_sha256": "966cc71327155130fce5dea0ff125c6073a965167bc6bf6172de29514ca7024f",
+          "sha256": "1508d8e5f3ad792d74f70c6f0867079e91e788faccbcb3a6677bdc3378391741",
+          "update": 128
+        },
+        {
+          "checkpoint": "update-0192.pt",
+          "loss_sha256": "4b5c3ffe953ce88f6584808035c6226259fdae1c19cff65de54292a5fe73f3b5",
+          "sha256": "6f71ff0ad3f443f4ca4db40c920fb7290703e3d6d3f587fff9e5c94429625e2c",
+          "update": 192
+        },
+        {
+          "checkpoint": "update-0256.pt",
+          "loss_sha256": "7a5c6649c88bc03c358397c9996f789a2933b6071bd875e4cca34aa81dbf46c9",
+          "sha256": "75fb32c63e793297b0a835ed905d0c3bcf1cb9e5c56bbd446b7202fd01aaa685",
+          "update": 256
+        }
+      ],
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": {
+          "max": 0.000967278319876641,
+          "mean": 0.0006404312223367015,
+          "min": 0.00039509544149041176
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": {
+          "max": 0.001105118659324944,
+          "mean": 0.0007028988476349696,
+          "min": 0.00040609305142425
+        },
+        "lidar.roi_head.shared_fc_layer.4": {
+          "max": 0.0040125236846506596,
+          "mean": 0.002314018413244412,
+          "min": 0.0008944768342189491
+        }
+      },
+      "exposures": 1024,
+      "forward_s": 145.098453965933,
+      "fresh_restore": {
+        "exposures": 1024,
+        "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+        "loss_receipts": [
+          {
+            "chunk": 64,
+            "digest": "ffe5a0887786d4f49cd9bc65a9ef556d0fcadda88f9b9fdaf5ec050f1f0d5f09"
+          },
+          {
+            "chunk": 128,
+            "digest": "966cc71327155130fce5dea0ff125c6073a965167bc6bf6172de29514ca7024f"
+          },
+          {
+            "chunk": 192,
+            "digest": "4b5c3ffe953ce88f6584808035c6226259fdae1c19cff65de54292a5fe73f3b5"
+          },
+          {
+            "chunk": 256,
+            "digest": "7a5c6649c88bc03c358397c9996f789a2933b6071bd875e4cca34aa81dbf46c9"
+          }
+        ],
+        "optimizer_updates": 256,
+        "restorations": [
+          {
+            "sha256": "c14a4b244df3d3c295a78596f3ffb97ff1a089f51356e957beac72ca79b0d5f7",
+            "update": 64
+          },
+          {
+            "sha256": "1508d8e5f3ad792d74f70c6f0867079e91e788faccbcb3a6677bdc3378391741",
+            "update": 128
+          },
+          {
+            "sha256": "6f71ff0ad3f443f4ca4db40c920fb7290703e3d6d3f587fff9e5c94429625e2c",
+            "update": 192
+          },
+          {
+            "sha256": "75fb32c63e793297b0a835ed905d0c3bcf1cb9e5c56bbd446b7202fd01aaa685",
+            "update": 256
+          }
+        ],
+        "seconds": 10.419592924001336,
+        "status": "PASS"
+      },
+      "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor": {
+          "max": 0.0072660502046346664,
+          "mean": 0.0015382214884240852,
+          "min": 0.0
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor": {
+          "max": 0.03055025264620781,
+          "mean": 0.009217488905960636,
+          "min": 0.001635588239878416
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor": {
+          "max": 0.008293568156659603,
+          "mean": 0.0019853727007799193,
+          "min": 0.0
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor": {
+          "max": 0.029982484877109528,
+          "mean": 0.008214658032102307,
+          "min": 0.0009452700614929199
+        },
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor": {
+          "max": 0.15605996549129486,
+          "mean": 0.03200940763690596,
+          "min": 0.0
+        },
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor": {
+          "max": 0.19564132392406464,
+          "mean": 0.04854309811707935,
+          "min": 0.006275605410337448
+        }
+      },
+      "optimizer_and_integrity_s": 98.84039052902517,
+      "peak_pytorch_allocated": 3487454208,
+      "peak_pytorch_reserved": 4771020800,
+      "restore_process": {
+        "peak_rss_kib": 8421164,
+        "seconds": 24.47
+      },
+      "schedule_sha256": "eac59aed9d94c5c3626dfe896d7318a2ad5622c39d0ed0579c43955894da7b28",
+      "training_process": {
+        "peak_rss_kib": 8479048,
+        "seconds": 438.69
+      },
+      "updates": 256
+    },
+    "A4-night_rain_1": {
+      "backward_s": 34.8169203422367,
+      "chunks": [
+        {
+          "checkpoint": "update-0064.pt",
+          "loss_sha256": "2dcda305ce7281d0a4b53790671c7d32453175bc34ecee7fa9f66e2e9418928c",
+          "sha256": "132ea7a53b1ff462d6ed4aa9bff9d05ff7b190d4109d0d31161b753453da071b",
+          "update": 64
+        },
+        {
+          "checkpoint": "update-0128.pt",
+          "loss_sha256": "23e10e73b6d955f4dc7dc2d2498630790e036a22b20586933aaf69a6cad212af",
+          "sha256": "4effe86fb03724318d2aad26716c2f5482d5eb33494f54a21b61b4b9ecdc9719",
+          "update": 128
+        },
+        {
+          "checkpoint": "update-0192.pt",
+          "loss_sha256": "d91523dd2118a89ca716d36db1a416ac9a7300155387a33827d990f65c4a6ed0",
+          "sha256": "e2a3663f683916dc03a6076f4e2857c8b9245e45db626dc9685bcbfc82a90eba",
+          "update": 192
+        },
+        {
+          "checkpoint": "update-0256.pt",
+          "loss_sha256": "906778a98a5608ca7d0600b8b70f07410dd24f6224616c08cd2ecac7c49dfcda",
+          "sha256": "3191df34cb9ba209445cbc4acfadee7d4567998d0d3755d33d4d3d90323ca9ba",
+          "update": 256
+        }
+      ],
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": {
+          "max": 0.001083149341866374,
+          "mean": 0.0007240219836148754,
+          "min": 0.0004370125534478575
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": {
+          "max": 0.0014080270193517208,
+          "mean": 0.0008327457608174882,
+          "min": 0.0004438595788087696
+        },
+        "lidar.roi_head.shared_fc_layer.4": {
+          "max": 0.004315841943025589,
+          "mean": 0.0025106986786340713,
+          "min": 0.000889016140718013
+        }
+      },
+      "exposures": 1024,
+      "forward_s": 148.14155481879425,
+      "fresh_restore": {
+        "exposures": 1024,
+        "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+        "loss_receipts": [
+          {
+            "chunk": 64,
+            "digest": "2dcda305ce7281d0a4b53790671c7d32453175bc34ecee7fa9f66e2e9418928c"
+          },
+          {
+            "chunk": 128,
+            "digest": "23e10e73b6d955f4dc7dc2d2498630790e036a22b20586933aaf69a6cad212af"
+          },
+          {
+            "chunk": 192,
+            "digest": "d91523dd2118a89ca716d36db1a416ac9a7300155387a33827d990f65c4a6ed0"
+          },
+          {
+            "chunk": 256,
+            "digest": "906778a98a5608ca7d0600b8b70f07410dd24f6224616c08cd2ecac7c49dfcda"
+          }
+        ],
+        "optimizer_updates": 256,
+        "restorations": [
+          {
+            "sha256": "132ea7a53b1ff462d6ed4aa9bff9d05ff7b190d4109d0d31161b753453da071b",
+            "update": 64
+          },
+          {
+            "sha256": "4effe86fb03724318d2aad26716c2f5482d5eb33494f54a21b61b4b9ecdc9719",
+            "update": 128
+          },
+          {
+            "sha256": "e2a3663f683916dc03a6076f4e2857c8b9245e45db626dc9685bcbfc82a90eba",
+            "update": 192
+          },
+          {
+            "sha256": "3191df34cb9ba209445cbc4acfadee7d4567998d0d3755d33d4d3d90323ca9ba",
+            "update": 256
+          }
+        ],
+        "seconds": 11.171858886002155,
+        "status": "PASS"
+      },
+      "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor": {
+          "max": 0.0066826920956373215,
+          "mean": 0.0017416046383971207,
+          "min": 0.0
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor": {
+          "max": 0.03345626965165138,
+          "mean": 0.0094757007723274,
+          "min": 0.001712086028419435
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor": {
+          "max": 0.0199941024184227,
+          "mean": 0.002290273418140032,
+          "min": 0.0
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor": {
+          "max": 0.054894935339689255,
+          "mean": 0.008245022883784259,
+          "min": 0.001022691372781992
+        },
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor": {
+          "max": 0.16929765045642853,
+          "mean": 0.03401369639186669,
+          "min": 0.0
+        },
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor": {
+          "max": 0.2145456224679947,
+          "mean": 0.050912150900330744,
+          "min": 0.0053296685218811035
+        }
+      },
+      "optimizer_and_integrity_s": 98.0206958249837,
+      "peak_pytorch_allocated": 3487591936,
+      "peak_pytorch_reserved": 4771020800,
+      "restore_process": {
+        "peak_rss_kib": 8453092,
+        "seconds": 25.21
+      },
+      "schedule_sha256": "ea6cf0cc86b087bc4eadddef3f15c6de915e069e5fd90dc9e987fbf5570c1932",
+      "training_process": {
+        "peak_rss_kib": 8461808,
+        "seconds": 441.65
+      },
+      "updates": 256
+    },
+    "A4-night_rain_2": {
+      "backward_s": 33.32172351781628,
+      "chunks": [
+        {
+          "checkpoint": "update-0064.pt",
+          "loss_sha256": "79278da5f20ef7b5b7e586de6e821beffb78d5eb0bb2f9f27f8666471f1df7ca",
+          "sha256": "66b06340001a96208fcd389d50194b2be4c198714ef271e06a37a7a2e7b03669",
+          "update": 64
+        },
+        {
+          "checkpoint": "update-0128.pt",
+          "loss_sha256": "fabb84bd544d59bce11eb4edaeb4d5f4b6d9e93551e611d28f79f3662dedfd9c",
+          "sha256": "9d7bb59c37a76ecf3123b1a7612ba660c31e2413d68fe661cb46555ef6102a0e",
+          "update": 128
+        },
+        {
+          "checkpoint": "update-0192.pt",
+          "loss_sha256": "d89348d64e9a812b498e6f3c57d59965d39e136c1377bce3fb6289b17ad907e4",
+          "sha256": "8f43dec260edb54c5a3908db54d236e717d4d7af3b3e2b1dc3b01e8069fb9ef3",
+          "update": 192
+        },
+        {
+          "checkpoint": "update-0256.pt",
+          "loss_sha256": "4160a798fa9d04f0260e16290c291d41fc6ed0a03f645b986e8eba78651f9315",
+          "sha256": "4fcf85c851baa5e4142263bda62778e93cef3b5cfe9a3a5b1861a99dcbd654ec",
+          "update": 256
+        }
+      ],
+      "effective_weight_change_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj": {
+          "max": 0.001192913157865405,
+          "mean": 0.0007310563647706658,
+          "min": 0.00047418021131306887
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj": {
+          "max": 0.001790713518857956,
+          "mean": 0.0010129212857918901,
+          "min": 0.0004779331502504647
+        },
+        "lidar.roi_head.shared_fc_layer.4": {
+          "max": 0.004465025383979082,
+          "mean": 0.002722919804227786,
+          "min": 0.0008985432214103639
+        }
+      },
+      "exposures": 1024,
+      "forward_s": 144.10561755605886,
+      "fresh_restore": {
+        "exposures": 1024,
+        "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+        "loss_receipts": [
+          {
+            "chunk": 64,
+            "digest": "79278da5f20ef7b5b7e586de6e821beffb78d5eb0bb2f9f27f8666471f1df7ca"
+          },
+          {
+            "chunk": 128,
+            "digest": "fabb84bd544d59bce11eb4edaeb4d5f4b6d9e93551e611d28f79f3662dedfd9c"
+          },
+          {
+            "chunk": 192,
+            "digest": "d89348d64e9a812b498e6f3c57d59965d39e136c1377bce3fb6289b17ad907e4"
+          },
+          {
+            "chunk": 256,
+            "digest": "4160a798fa9d04f0260e16290c291d41fc6ed0a03f645b986e8eba78651f9315"
+          }
+        ],
+        "optimizer_updates": 256,
+        "restorations": [
+          {
+            "sha256": "66b06340001a96208fcd389d50194b2be4c198714ef271e06a37a7a2e7b03669",
+            "update": 64
+          },
+          {
+            "sha256": "9d7bb59c37a76ecf3123b1a7612ba660c31e2413d68fe661cb46555ef6102a0e",
+            "update": 128
+          },
+          {
+            "sha256": "8f43dec260edb54c5a3908db54d236e717d4d7af3b3e2b1dc3b01e8069fb9ef3",
+            "update": 192
+          },
+          {
+            "sha256": "4fcf85c851baa5e4142263bda62778e93cef3b5cfe9a3a5b1861a99dcbd654ec",
+            "update": 256
+          }
+        ],
+        "seconds": 11.266366588002711,
+        "status": "PASS"
+      },
+      "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+      "gradient_norm": {
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor": {
+          "max": 0.013366717845201492,
+          "mean": 0.0019130375606550842,
+          "min": 0.0
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor": {
+          "max": 0.05563655495643616,
+          "mean": 0.010048628082358846,
+          "min": 0.0008367201662622392
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor": {
+          "max": 0.02379976585507393,
+          "mean": 0.003185982865872461,
+          "min": 0.0
+        },
+        "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor": {
+          "max": 0.06026510149240494,
+          "mean": 0.010552268861374614,
+          "min": 0.001291291555389762
+        },
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor": {
+          "max": 0.24416501820087433,
+          "mean": 0.04256618882004659,
+          "min": 0.0
+        },
+        "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor": {
+          "max": 0.23158080875873566,
+          "mean": 0.059401927326689474,
+          "min": 0.005917788948863745
+        }
+      },
+      "optimizer_and_integrity_s": 99.42462002899265,
+      "peak_pytorch_allocated": 3486707200,
+      "peak_pytorch_reserved": 4768923648,
+      "restore_process": {
+        "peak_rss_kib": 8510376,
+        "seconds": 25.37
+      },
+      "schedule_sha256": "a2ec4c1068b4037a941a9ad9d2fe6efeb50d102c92bae966aa2b83b260b89121",
+      "training_process": {
+        "peak_rss_kib": 8485068,
+        "seconds": 439.32
+      },
+      "updates": 256
+    }
+  },
+  "gpu": {
+    "all_run_utilization_mean": 33.08344622053644,
+    "device_memory_peak_mib": 8350,
+    "samples": 3691,
+    "steady_fraction_at_least_80": 0.0,
+    "steady_samples": 2847,
+    "steady_utilization_mean": 36.09905163329821,
+    "temperature_peak_c": 57
+  },
+  "resources": {
+    "peak_allocated_bytes": 3488677376,
+    "peak_host_rss_kib": 8510376,
+    "peak_host_swap_kib": 99652,
+    "peak_reserved_bytes": 4771020800,
+    "process_seconds": 3697.0800000000004
+  },
+  "totals": {
+    "checkpoints": 32,
+    "fits": 8,
+    "verified_exposures": 8192,
+    "verified_updates": 2048
+  }
+}

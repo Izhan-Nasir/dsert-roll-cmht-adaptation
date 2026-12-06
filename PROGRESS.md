@@ -641,3 +641,25 @@ checkpointing, verification and 20% contingency. Production requires
 separate approval.
 
 [Feasibility and production proposal](runs/local-m4-feasibility-20261206-v1/README.md)
+
+## 2026-12-06 - Production M4 launched
+
+The first 64-update training chunk verified in 102.33 seconds.
+The initial conservative projection was 75.89 minutes for all eight
+serial fits, within the approved 152-minute ceiling. The held-out
+launcher dry plan covers 17,992 frames and remains execution-gated.
+
+## 2026-12-06 - Production M4 complete
+
+All eight serial A3/A4 fits completed, verifying 2,048 optimizer
+updates and 8,192 train-only exposures. All 32 checkpoints passed
+fresh-process restoration and per-fold schedules remained paired.
+Frozen state, gradients, modality suppression and fold integrity
+checks passed. Training and restore time totaled 61.62 minutes.
+Peak total device memory was 8,350 MiB, peak process RSS was 8.12 GiB
+and measured steady GPU utilization averaged 36.10%. No retry or
+failure occurred. The immutable M3 seal was rechecked.
+
+[Production results](runs/local-m4-production-20261206-v1/README.md)
+[Training curves](runs/local-m4-production-20261206-v1/loss-curves.png)
+[Held-out inference plan](runs/local-m4-production-20261206-v1/heldout-plan.md)

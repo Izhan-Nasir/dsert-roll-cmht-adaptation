@@ -1,0 +1,8 @@
+{'method': 'A3', 'heldout': 'dusk_clear_0', 'frames': 3377, 'prefetch': 2, 'shards': [3, 4, 5]}
+{'method': 'A3', 'heldout': 'night_rain_0', 'frames': 3108, 'prefetch': 2, 'shards': [6, 7, 8]}
+{'method': 'A3', 'heldout': 'night_rain_1', 'frames': 1864, 'prefetch': 2, 'shards': [9, 10]}
+{'method': 'A3', 'heldout': 'night_rain_2', 'frames': 647, 'prefetch': 2, 'shards': [11]}
+{'method': 'A4', 'heldout': 'dusk_clear_0', 'frames': 3377, 'prefetch': 2, 'shards': [3, 4, 5]}
+{'method': 'A4', 'heldout': 'night_rain_0', 'frames': 3108, 'prefetch': 2, 'shards': [6, 7, 8]}
+{'method': 'A4', 'heldout': 'night_rain_1', 'frames': 1864, 'prefetch': 2, 'shards': [9, 10]}
+{'method': 'A4', 'heldout': 'night_rain_2', 'frames': 647, 'prefetch': 2, 'shards': [11]}

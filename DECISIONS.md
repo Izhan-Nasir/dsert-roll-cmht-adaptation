@@ -425,3 +425,19 @@ one-update A3/A4 feasibility run. It does not authorize the eight
 production fits or adapted study evaluation.
 
 [Approval companion](runs/local-m4-feasibility-20261206-v1/approval.json)
+
+## 2026-12-06 - Eight production M4 fits authorized
+
+Sameer approved eight serial native-objective fits and a 152-minute
+combined training ceiling. Preserve the sealed M3 results, exact
+leave-one-drive-out schedules, 256 updates, 64-update checkpoint
+cadence, FP32, original frozen checkpoint and fixed final selection.
+Adapted held-out inference and study statistics require separate
+approval. GPU utilization remains an operational objective.
+
+The authorized eight fits completed and update 256 is the fixed
+final checkpoint in every fold. The eight checkpoint restores
+verified all 32 chunks. The 17,992-frame held-out inference stage
+is separately gated. Proposed ceiling is 100 minutes based on
+the frozen full-target measurements plus restore and contingency.
+No adapted inference, AP or statistical evaluation was executed.

@@ -15,14 +15,14 @@ def rng_state(cuda):
                 cuda=torch.cuda.get_rng_state_all() if cuda else None)
 
 
-def save_chunk(path,model,optimizer,update,identity,cuda=True):
+def save_chunk(path,model,optimizer,update,identity,cuda=True,measurements=None):
     if update<1 or update>256:
         raise ValueError('Invalid update boundary')
     path=Path(path)
     path.parent.mkdir(mode=0o700,parents=True,exist_ok=True)
     current={n:p.detach().cpu().clone() for n,p in model.named_parameters() if p.requires_grad}
     data=dict(identity=identity,update=update,next_exposure=4*update,parameters=current,
-              optimizer=optimizer.state_dict(),rng=rng_state(cuda))
+              optimizer=optimizer.state_dict(),rng=rng_state(cuda),measurements=measurements)
     with tempfile.TemporaryDirectory(dir=str(path.parent)) as tmp:
         stage=Path(tmp)/'checkpoint.pt'
         with stage.open('wb') as out:
