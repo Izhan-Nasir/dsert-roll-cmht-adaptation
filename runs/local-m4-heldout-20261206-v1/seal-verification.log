@@ -1,0 +1,2 @@
+e2cccce3046584fa277084aa069f6924bfd2ded1957d7e1273e6712e43a9f1d3
+{"predictions": 17992, "complete_models": 8, "strict_failure_frames": 682, "resources": {"device_vram_peak_mib": 9937, "temperature_peak_c": 59, "steady_gpu_samples": 2923, "steady_gpu_percent": 59.302771125555935, "peak_pytorch_allocated_bytes": 2272081920, "peak_pytorch_reserved_bytes": 13925089280, "model_process_wall_seconds": 3201.9500000000003, "host_peak_rss_kib": 8669992, "host_swap_peak_kib": 99380}}

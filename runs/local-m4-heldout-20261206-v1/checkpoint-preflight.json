@@ -1,0 +1,102 @@
+{
+  "A3-dusk_clear_0": {
+    "checkpoint_sha256": "a978df9f7155cfbf5e367a901c9b7fba41e746e801b9a1568bfe4aaca4c47827",
+    "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+    "heldout_frames": 3377,
+    "names": [
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight",
+      "lidar.roi_head.shared_fc_layer.4.weight"
+    ],
+    "parameters": 73728
+  },
+  "A3-night_rain_0": {
+    "checkpoint_sha256": "8744dfa5abd7a8326fd62b6f8c1d2555f85ce1a627ac46180bf82d8644f9d502",
+    "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+    "heldout_frames": 3108,
+    "names": [
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight",
+      "lidar.roi_head.shared_fc_layer.4.weight"
+    ],
+    "parameters": 73728
+  },
+  "A3-night_rain_1": {
+    "checkpoint_sha256": "84b78473a41f689a32b7f0baabc2633dd00cfa2e43193ffeca144efac8adc4e9",
+    "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+    "heldout_frames": 1864,
+    "names": [
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight",
+      "lidar.roi_head.shared_fc_layer.4.weight"
+    ],
+    "parameters": 73728
+  },
+  "A3-night_rain_2": {
+    "checkpoint_sha256": "721b647e8d6f54eba8511613b30a86e5b7f1a3ed62db86e8251ecab47d98d048",
+    "frozen_digest": "1f47c261c5bdc5a01b9d859ac69cf805a313e5cf5d1b89b9d768326342bc95f6",
+    "heldout_frames": 647,
+    "names": [
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.weight",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.weight",
+      "lidar.roi_head.shared_fc_layer.4.weight"
+    ],
+    "parameters": 73728
+  },
+  "A4-dusk_clear_0": {
+    "checkpoint_sha256": "52bd430be9bfa62836287e30fdb153361c82a9a911f0f8070a5212c169555964",
+    "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+    "heldout_frames": 3377,
+    "names": [
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor",
+      "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor"
+    ],
+    "parameters": 3072
+  },
+  "A4-night_rain_0": {
+    "checkpoint_sha256": "75fb32c63e793297b0a835ed905d0c3bcf1cb9e5c56bbd446b7202fd01aaa685",
+    "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+    "heldout_frames": 3108,
+    "names": [
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor",
+      "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor"
+    ],
+    "parameters": 3072
+  },
+  "A4-night_rain_1": {
+    "checkpoint_sha256": "3191df34cb9ba209445cbc4acfadee7d4567998d0d3755d33d4d3d90323ca9ba",
+    "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+    "heldout_frames": 1864,
+    "names": [
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor",
+      "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor"
+    ],
+    "parameters": 3072
+  },
+  "A4-night_rain_2": {
+    "checkpoint_sha256": "4fcf85c851baa5e4142263bda62778e93cef3b5cfe9a3a5b1861a99dcbd654ec",
+    "frozen_digest": "ff96bbfd073ad6782f465fd1be7a2bc1b289b123a00a8423c98aae7bb573d90d",
+    "heldout_frames": 647,
+    "names": [
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.output_proj.parametrizations.weight.0.output_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.crossattention_head.fuse_blocks.self_attn.value_proj.parametrizations.weight.0.output_factor",
+      "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.input_factor",
+      "lidar.roi_head.shared_fc_layer.4.parametrizations.weight.0.output_factor"
+    ],
+    "parameters": 3072
+  }
+}

@@ -441,3 +441,22 @@ verified all 32 chunks. The 17,992-frame held-out inference stage
 is separately gated. Proposed ceiling is 100 minutes based on
 the frozen full-target measurements plus restore and contingency.
 No adapted inference, AP or statistical evaluation was executed.
+
+## 2026-12-06 - Adapted held-out inference approved
+
+Sameer approved 17,992 adapted predictions within 100 minutes,
+using only the fixed update-256 checkpoints. Keep the sealed
+scientific contract and original exposures/exclusions. Check
+ordered proposal tolerance separately from bitwise equality and
+scientific changes to counts, class ordering and per-GT recall.
+Preserve and report native numeric failures. Adapted study scoring
+and the paired statistical run remain separately gated.
+
+The eight adapted outputs passed roster, proposal-structure, recall,
+modality and checkpoint gates. Preserve and report the 682 native
+strict ordered-box tolerance failures and do not claim numerical
+equivalence on the complete population. Keep all adapted outputs
+independent from M3 predictions. The recovery timing sample and
+study evaluation still require approval.
+
+[Per-model comparison and resource record](runs/local-m4-heldout-20261206-v1/summary.json)

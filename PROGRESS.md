@@ -663,3 +663,28 @@ failure occurred. The immutable M3 seal was rechecked.
 [Production results](runs/local-m4-production-20261206-v1/README.md)
 [Training curves](runs/local-m4-production-20261206-v1/loss-curves.png)
 [Held-out inference plan](runs/local-m4-production-20261206-v1/heldout-plan.md)
+
+## 2026-12-06 - Adapted held-out inference in progress
+
+Reopened the M3 seal and verified the eight fixed update-256
+checkpoint hashes, fold/method identities, names and counts,
+restoration and paired train-only schedules. A3 finished the
+complete target roster of 8,996 frames. A4 is running serially.
+No scoring or training is part of this execution.
+
+## 2026-12-06 - Adapted held-out inference sealed
+
+All eight models finished and 17,992 predictions across 18
+shards were rehashed and sealed. Each method used exactly the
+8,996 M3 target frames. All 17 exclusions, the immutable M3
+seal and 32 training checkpoints were verified and preserved.
+
+Proposal counts, ordered class IDs, score tolerance and eligible
+per-GT proposal recall matched the native frozen outputs. There
+were 682 frames with strict ordered-box tolerance failures without
+a count, class or per-GT recall change. All original sensor
+suppression and frozen-state checks passed. Model process wall
+time totaled 53.37 minutes. No retry was needed.
+
+[Inference and seal record](runs/local-m4-heldout-20261206-v1/README.md)
+[Recovery evaluation proposal](runs/local-m4-heldout-20261206-v1/recovery-plan.md)
