@@ -1,5 +1,7 @@
 # Project progress
 
+Izhan confirmed that GPU Build v7 is still queued. CPU Detector Build v1 was submitted to compile CUDA 11.1 extensions for T4 compute capability 7.5 with no GPU assigned. Its temporary setup change bypasses the device-visibility check for compiling deformable attention. The pinned source file is restored even if compilation fails. The CPU job must pass the link probe and save a private environment archive. A later T4 session must restore it and execute the detector. [CPU build notebook](https://www.kaggle.com/code/izhannasir/dsert-cmht-cpu-detector-build)
+
 CPU metric fixture v2 passed all five cases with the pinned Waymo evaluator. The adapter returned AP 1.0 for a perfect match and the inclusive 70 m boundary, 0.0 for disjoint boxes and empty predictions, and null for empty ground truth. The environment used protobuf 3.19.6. The synthetic results establish the behavior of these cases. Study AP remains pending. [Fixture receipt](runs/vehicle-metric-fixtures/summary.json) · [Private fixture run](https://www.kaggle.com/code/izhannasir/dsert-cmht-vehicle-metric-fixtures?scriptVersionId=378710549)
 
 The metadata-only CMHT raw staging plan reproduced all 8,996 eligible IDs and the 17 exclusions. Six planned shards omit night radar payloads and retain dusk radar. The largest estimated raw staging peak is 7,999,802,573 bytes, including the per-shard reserve. Raw and converted files require separate accounting before bulk acquisition. [Plan receipt](runs/cmht-target-raw-plan/summary.json)
