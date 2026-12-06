@@ -1,0 +1,37 @@
+diff --git a/detection/al3d_det/datasets/dsert/dsert_dataset.py b/detection/al3d_det/datasets/dsert/dsert_dataset.py
+--- a/detection/al3d_det/datasets/dsert/dsert_dataset.py
++++ b/detection/al3d_det/datasets/dsert/dsert_dataset.py
+@@ -217,6 +217,8 @@
+ 
+             img_infos = dict()
+             for j, (cam_name, sensor_key, calib_key, mode) in enumerate(cam_defs):
++                if mode == "event" and getattr(self, "suppress_event", False):
++                    continue
+                 rel_path = self.infos[i]["sensor"].get(sensor_key, None)
+                 if rel_path is None:
+                     continue
+diff --git a/detection/al3d_det/models/centerpoint_MM_waymo.py b/detection/al3d_det/models/centerpoint_MM_waymo.py
+--- a/detection/al3d_det/models/centerpoint_MM_waymo.py
++++ b/detection/al3d_det/models/centerpoint_MM_waymo.py
+@@ -121,7 +121,7 @@
+         if self.camera.thermal_backbone is not None:
+             batch_dict = self.camera.thermal_backbone(batch_dict)
+         
+-        if self.camera.event_backbone is not None:
++        if self.camera.event_backbone is not None and not batch_dict.get("suppress_event", False):
+             batch_dict = self.camera.event_backbone(batch_dict)
+             
+         
+diff --git a/detection/al3d_det/models/fusion_modules/voxel_with_point_projectionv2.py b/detection/al3d_det/models/fusion_modules/voxel_with_point_projectionv2.py
+--- a/detection/al3d_det/models/fusion_modules/voxel_with_point_projectionv2.py
++++ b/detection/al3d_det/models/fusion_modules/voxel_with_point_projectionv2.py
+@@ -268,6 +268,9 @@
+         for cam_key in self.image_list:
+             # 카메라별 결과 버퍼
+             img_voxels_cam = point_features.new_zeros((N, Cmid))
++            if cam_key == "camera_2" and batch_dict.get("suppress_event", False):
++                cam_voxels_list.append(img_voxels_cam)
++                continue
+ 
+             # 투영/그리드 생성
+             projection_dict = self.point_projector(
