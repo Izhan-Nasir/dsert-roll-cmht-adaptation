@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-m4-recovery-timing-20261206-v1/timing.py", line 54, in <module>
+    frozen=load(native_dir/'frames.json')
+  File "/home/khanh/CV project/dsert-roll-cmht-adaptation/runs/local-bulk-acquisition-20261206-v1/bulk_io.py", line 61, in load
+    return json.loads(path.read_text())
+  File "/home/khanh/dsert-build/env/lib/python3.6/pathlib.py", line 1196, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/home/khanh/dsert-build/env/lib/python3.6/pathlib.py", line 1183, in open
+    opener=self._opener)
+  File "/home/khanh/dsert-build/env/lib/python3.6/pathlib.py", line 1037, in _opener
+    return self._accessor.open(self, flags, mode)
+  File "/home/khanh/dsert-build/env/lib/python3.6/pathlib.py", line 387, in wrapped
+    return strfunc(str(pathobj), *args)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/khanh/dsert-build/private-M3-paired-v1-OAhJOu/CMHT/shard-03/frames.json'

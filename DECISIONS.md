@@ -460,3 +460,22 @@ independent from M3 predictions. The recovery timing sample and
 study evaluation still require approval.
 
 [Per-model comparison and resource record](runs/local-m4-heldout-20261206-v1/summary.json)
+
+## 2026-12-06 - M4 recovery timing completed, adjudication pending
+
+Sameer approved a five-minute CPU-only timing check. Fixtures and sampled
+replay agreed with the sealed evaluation. Scientific review is still
+required for the 682 ordered-box tolerance misses. Recommend keeping
+the independent native A3 and A4 predictions, original thresholds and
+tolerances, and disclosing the misses. Their lateral and yaw differences
+did not change observed proposal counts, ordered classes or per-GT recall.
+The cause of every miss has not been isolated. Shared-stage S5–SE proposal
+equality remains by construction and independent full-forward failures
+remain part of the record.
+
+Full adapted evaluation remains unapproved. The 60-minute proposal
+uses the sealed paired resampling design and unchanged scoring contract.
+The full runner requires documented adjudication for the verified seal
+and separately authorized scoring scope.
+
+[Scientific adjudication proposal](runs/local-m4-recovery-timing-20261206-v1/adjudication.md)

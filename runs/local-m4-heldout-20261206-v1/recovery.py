@@ -13,13 +13,14 @@ HERE=Path(__file__).resolve().parent
 REPO=HERE.parents[1]
 ROOT=Path.home()/'dsert-build'
 ADAPTED=ROOT/'private-M4-heldout-20261206-v1'
+PREDICTION_SEAL_SHA='e2cccce3046584fa277084aa069f6924bfd2ded1957d7e1273e6712e43a9f1d3'
 M3=ROOT/'private-M3-sealed-v1-W6eREP'
 sys.path[:0]=[str(REPO/'runs/local-m3-20261206-v1'),str(REPO/'runs/local-bulk-acquisition-20261206-v1')]
 from bulk_io import load, file_hash, verify_complete, put_json
 
 
 def contrast(s5, frozen, a3, a4, allow):
-    result={}
+    result={'equal_drive_mean_frozen_ap':float(np.mean(frozen))}
     for name, values in [('A3',a3),('A4',a4)]:
         recovered=np.asarray(values)-frozen
         gaps=s5-np.asarray(values)
@@ -28,6 +29,8 @@ def contrast(s5, frozen, a3, a4, allow):
         result[name+'/recovery']=recovered
         result[name+'/gap']=gaps
         result[name+'/percent_recovered']=ratio
+        result[name+'/equal_drive_mean_ap']=float(np.mean(values))
+        result[name+'/equal_drive_mean_gap']=float(np.mean(gaps))
         result[name+'/equal_drive_mean_recovery']=float(np.mean(recovered))
     result['A3_minus_A4']=np.asarray(a3)-a4
     result['equal_drive_mean_A3_minus_A4']=float(np.mean(result['A3_minus_A4']))
@@ -35,7 +38,10 @@ def contrast(s5, frozen, a3, a4, allow):
 
 
 def load_adapted(score):
-    index=load(ADAPTED/'prediction-seal.json')
+    seal=ADAPTED/'prediction-seal.json'
+    if file_hash(seal)!=PREDICTION_SEAL_SHA:
+        raise RuntimeError('Adapted prediction seal SHA-256 mismatch')
+    index=load(seal)
     assert index['predictions']==17992 and index['complete_models']==8
     modes={}
     plan=load(REPO/'runs/local-source-annotation-contract-20261206-v1/bulk-budget.json')['shards']
@@ -85,7 +91,15 @@ def main():
     p.add_argument('--timing-only',action='store_true')
     args=p.parse_args()
     expected='adapted_timing_only' if args.timing_only else 'adapted_scoring_and_uncertainty'
-    assert load(args.approval)['scope']==expected
+    approval=load(args.approval)
+    if approval.get('scope')!=expected:
+        p.error('Approval scope does not match the requested execution')
+    if not args.timing_only:
+        adjudication=approval.get('scientific_adjudication',{})
+        if (adjudication.get('status')!='approved' or
+                adjudication.get('prediction_seal_sha256')!=PREDICTION_SEAL_SHA or
+                not adjudication.get('authority') or not adjudication.get('confirmation_reference')):
+            p.error('Full recovery requires documented scientific adjudication for this seal')
     output=args.output.resolve()
     assert ROOT in output.parents
     output.mkdir(mode=0o700)

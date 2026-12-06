@@ -688,3 +688,21 @@ time totaled 53.37 minutes. No retry was needed.
 
 [Inference and seal record](runs/local-m4-heldout-20261206-v1/README.md)
 [Recovery evaluation proposal](runs/local-m4-heldout-20261206-v1/recovery-plan.md)
+
+## 2026-12-06 - M4 recovery inputs and CPU timing verified
+
+Rehashed the adapted seal and all 17,992 predictions against the frozen
+8,996-frame roster per method. Rehashed all 32 training checkpoints and
+verified the eight final checkpoint associations. Verified the immutable
+M3 archive and scoring contract v1. All evaluator fixtures, paired GT,
+block inventories and 30 sealed source/frozen replicate comparisons passed.
+
+The proposal audit found 682 strict ordered-box tolerance misses limited
+to lateral center and yaw. Counts, ordered class IDs, score tolerances and
+per-GT proposal recall passed. The corrected CPU timing process completed
+in 92.80 seconds (616,512 KiB peak RSS). A preliminary path-capitalization
+failure took 2.68 seconds and is preserved. Estimated production runtime
+is 38 minutes before contingency, with a proposed 60-minute CPU ceiling.
+Adapted scoring awaits scientific confirmation and execution approval.
+
+[Timing, evidence and output plan](runs/local-m4-recovery-timing-20261206-v1/README.md)
