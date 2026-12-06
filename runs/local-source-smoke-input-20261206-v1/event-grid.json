@@ -1,0 +1,16 @@
+{
+  "path": "/home/khanh/dsert-build/private-source-smoke-20261206-v1/sample/processed_data/Clear/2025_04_15_08_25_27/VOXEL_L/0067.npz",
+  "shape": [
+    5,
+    704,
+    1152
+  ],
+  "dtype": "float32",
+  "finite": true,
+  "nonzero": 345705,
+  "grid_sha256": "4e2c4b3f5b6306a1b20d35c50391c60c7861f572c6b3c209a4908f0888bb6357",
+  "file_bytes": 1425896,
+  "expected_file_bytes": 1425896,
+  "preprocessor_blob": "5d4b29b4c687575bfa2a992ac4223888fca8b402",
+  "verified": true
+}

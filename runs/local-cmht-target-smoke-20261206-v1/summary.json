@@ -1,0 +1,238 @@
+{
+  "dusk_clear_0": {
+    "artifact_bytes": 2698,
+    "artifact_sha256": "be09aac558222d32d23075fb23da5f417822f93cf74ab918f230ef9b39e8d613",
+    "autocast": false,
+    "classes": {
+      "Vehicle": 23
+    },
+    "compute_activity_peak": 77,
+    "count": 23,
+    "dtype": "FP32",
+    "elapsed_seconds": 0.6982258200005163,
+    "final_shapes": {
+      "pred_boxes": [
+        23,
+        7
+      ],
+      "pred_labels": [
+        23
+      ],
+      "pred_scores": [
+        23
+      ]
+    },
+    "finite_outputs": true,
+    "finite_proposals": true,
+    "frame": 67,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "gpu_memory_used_after_bytes": 3521642496,
+    "initial_free_bytes": 8106541056,
+    "memory_activity_peak": 67,
+    "peak_allocated_bytes": 695739904,
+    "peak_reserved_bytes": 855638016,
+    "process_elapsed": "0:26.92",
+    "process_peak_rss_kib": 8430856,
+    "proposal_count": 23,
+    "proposal_shape": [
+      1,
+      23,
+      7
+    ],
+    "roi_label_shape": [
+      1,
+      23
+    ],
+    "roi_score_shape": [
+      1,
+      23
+    ],
+    "samples": 179,
+    "setup_peak_reserved_bytes": 513802240,
+    "software": {
+      "cuda": "11.1",
+      "cudnn": 8005,
+      "torch": "1.10.0+cu111"
+    },
+    "tf32": false,
+    "total_bytes": 10736893952,
+    "total_vram_used_peak_mib": 5042
+  },
+  "night_rain_0": {
+    "artifact_bytes": 2519,
+    "artifact_sha256": "ffda68471fc30618f062516b0e9d69aec480315560638b92c35f8c03d993c931",
+    "autocast": false,
+    "classes": {
+      "Vehicle": 20
+    },
+    "compute_activity_peak": 92,
+    "count": 20,
+    "dtype": "FP32",
+    "elapsed_seconds": 0.3751014999998006,
+    "final_shapes": {
+      "pred_boxes": [
+        20,
+        7
+      ],
+      "pred_labels": [
+        20
+      ],
+      "pred_scores": [
+        20
+      ]
+    },
+    "finite_outputs": true,
+    "finite_proposals": true,
+    "frame": 67,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "gpu_memory_used_after_bytes": 3519545344,
+    "initial_free_bytes": 8106541056,
+    "memory_activity_peak": 72,
+    "peak_allocated_bytes": 685576192,
+    "peak_reserved_bytes": 853540864,
+    "process_elapsed": "0:23.00",
+    "process_peak_rss_kib": 8365864,
+    "proposal_count": 20,
+    "proposal_shape": [
+      1,
+      20,
+      7
+    ],
+    "roi_label_shape": [
+      1,
+      20
+    ],
+    "roi_score_shape": [
+      1,
+      20
+    ],
+    "samples": 158,
+    "setup_peak_reserved_bytes": 513802240,
+    "software": {
+      "cuda": "11.1",
+      "cudnn": 8005,
+      "torch": "1.10.0+cu111"
+    },
+    "tf32": false,
+    "total_bytes": 10736893952,
+    "total_vram_used_peak_mib": 5028
+  },
+  "night_rain_1": {
+    "artifact_bytes": 2333,
+    "artifact_sha256": "9ea69849ca6016aa4331dc159ba39a175ebba5e8213ea51d506b8f65697f9df6",
+    "autocast": false,
+    "classes": {
+      "Vehicle": 16
+    },
+    "compute_activity_peak": 68,
+    "count": 16,
+    "dtype": "FP32",
+    "elapsed_seconds": 0.28028911799992784,
+    "final_shapes": {
+      "pred_boxes": [
+        16,
+        7
+      ],
+      "pred_labels": [
+        16
+      ],
+      "pred_scores": [
+        16
+      ]
+    },
+    "finite_outputs": true,
+    "finite_proposals": true,
+    "frame": 67,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "gpu_memory_used_after_bytes": 3521642496,
+    "initial_free_bytes": 8106541056,
+    "memory_activity_peak": 42,
+    "peak_allocated_bytes": 685456896,
+    "peak_reserved_bytes": 855638016,
+    "process_elapsed": "0:24.95",
+    "process_peak_rss_kib": 8382344,
+    "proposal_count": 18,
+    "proposal_shape": [
+      1,
+      18,
+      7
+    ],
+    "roi_label_shape": [
+      1,
+      18
+    ],
+    "roi_score_shape": [
+      1,
+      18
+    ],
+    "samples": 172,
+    "setup_peak_reserved_bytes": 513802240,
+    "software": {
+      "cuda": "11.1",
+      "cudnn": 8005,
+      "torch": "1.10.0+cu111"
+    },
+    "tf32": false,
+    "total_bytes": 10736893952,
+    "total_vram_used_peak_mib": 4999
+  },
+  "night_rain_2": {
+    "artifact_bytes": 1970,
+    "artifact_sha256": "588413782cad0cda8e7855f884ee756adba9a651c63a5956de39ce54345787f5",
+    "autocast": false,
+    "classes": {
+      "Vehicle": 11
+    },
+    "compute_activity_peak": 55,
+    "count": 11,
+    "dtype": "FP32",
+    "elapsed_seconds": 0.3352811680006198,
+    "final_shapes": {
+      "pred_boxes": [
+        11,
+        7
+      ],
+      "pred_labels": [
+        11
+      ],
+      "pred_scores": [
+        11
+      ]
+    },
+    "finite_outputs": true,
+    "finite_proposals": true,
+    "frame": 67,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "gpu_memory_used_after_bytes": 3515351040,
+    "initial_free_bytes": 8106541056,
+    "memory_activity_peak": 27,
+    "peak_allocated_bytes": 687490560,
+    "peak_reserved_bytes": 849346560,
+    "process_elapsed": "0:23.89",
+    "process_peak_rss_kib": 8415016,
+    "proposal_count": 12,
+    "proposal_shape": [
+      1,
+      12,
+      7
+    ],
+    "roi_label_shape": [
+      1,
+      12
+    ],
+    "roi_score_shape": [
+      1,
+      12
+    ],
+    "samples": 163,
+    "setup_peak_reserved_bytes": 513802240,
+    "software": {
+      "cuda": "11.1",
+      "cudnn": 8005,
+      "torch": "1.10.0+cu111"
+    },
+    "tf32": false,
+    "total_bytes": 10736893952,
+    "total_vram_used_peak_mib": 4999
+  }
+}

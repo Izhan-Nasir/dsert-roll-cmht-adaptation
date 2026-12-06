@@ -1,0 +1,150 @@
+{
+  "annotation_count": 100,
+  "base_config_sha256": "440384b44bd34c2f1dc9d463a35986ec779186aca0ba01c0e5582b5de11acf0f",
+  "batch_size": 1,
+  "camera_shapes": {
+    "camera_0": [
+      1,
+      3,
+      320,
+      480
+    ],
+    "camera_1": [
+      1,
+      3,
+      384,
+      480
+    ]
+  },
+  "config": "cfgs/det_model_cfgs/dsert/ours.yaml",
+  "config_sha256": "a675dcbb542bc6ffb368a2eda2ef19e8e1c074a1f4911e41d35a9c3e5f1e1c84",
+  "detector": "/home/khanh/dsert-build/detector-v2-source",
+  "ground_truth_processed_count": 1,
+  "ground_truth_raw_count": 1,
+  "input_hashes": {
+    "extrinsic.camera_0": "6a77413422cc9547b42d55d587d16bda8f534774c30ddb25a19afab27cc2783d",
+    "extrinsic.camera_1": "f57e019ff4dcbf67c468217527e90b459141ebc97a8da49ca12ca36790ad344f",
+    "gt_boxes": "c4821e8c3a8cdc403b19ba023cd3c2da09b6425de3d70b75e58924d830ba733b",
+    "image_shape.camera_0": "f8972f3bf253b0bad5dddc01022475766ca0db2326557872a464eb45f21b675b",
+    "image_shape.camera_1": "0899a053afae97d873b0d7f05700af08c131ae31baf8e0d06279b1f7c8312081",
+    "images.camera_0": "15753805c5dd53a48df3bd39782aed39fd7490190ff96cb2c41010b9088689d4",
+    "images.camera_1": "55b6e29677d34ccc0163c09492df54746cd70bbc623a5882b8ddc3202e086c36",
+    "intrinsic.camera_0": "b655d0b3a0ec904e0b3cefd216cd1f921162f62334cb7aed1161ca56c41cef82",
+    "intrinsic.camera_1": "39acfa01ef5a828b40fd73578a71048e0c4d990a46310f2bdf58b6cbd6fca244",
+    "points": "5706638a98b9c575ce71ac4e53e8ba72926392f62141ee4d0c860b71b30122ec",
+    "points_radar": "c326f2194b813a1a53eb91ef3d7afca96465e8ef0ee3f98da7d3a156008a7b03"
+  },
+  "input_shapes": {
+    "points": [
+      43742,
+      5
+    ],
+    "points_radar": [
+      882,
+      5
+    ]
+  },
+  "original_frame": 67,
+  "selected_annotation_index": 67,
+  "sequence": "Clear/2025_04_15_08_25_27",
+  "tensor_checks": {
+    "extrinsic.camera_0": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        1,
+        4,
+        4
+      ]
+    },
+    "extrinsic.camera_1": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        1,
+        4,
+        4
+      ]
+    },
+    "gt_boxes": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1,
+        1,
+        10
+      ]
+    },
+    "image_shape.camera_0": {
+      "dtype": "int64",
+      "finite": true,
+      "shape": [
+        1,
+        2
+      ]
+    },
+    "image_shape.camera_1": {
+      "dtype": "int64",
+      "finite": true,
+      "shape": [
+        1,
+        2
+      ]
+    },
+    "images.camera_0": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1,
+        3,
+        320,
+        480
+      ]
+    },
+    "images.camera_1": {
+      "dtype": "float32",
+      "finite": true,
+      "shape": [
+        1,
+        3,
+        384,
+        480
+      ]
+    },
+    "intrinsic.camera_0": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        1,
+        3,
+        3
+      ]
+    },
+    "intrinsic.camera_1": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        1,
+        3,
+        3
+      ]
+    },
+    "points": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        43742,
+        5
+      ]
+    },
+    "points_radar": {
+      "dtype": "float64",
+      "finite": true,
+      "shape": [
+        882,
+        5
+      ]
+    }
+  },
+  "upstream": "158d3e1dce94ce804405ffbc2291351231431541"
+}
