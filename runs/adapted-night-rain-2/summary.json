@@ -1,0 +1,48 @@
+{
+  "holdout": "night_rain_2",
+  "runs": [
+    {
+      "notebook": "izhannasir/dsert-cmht-a3-night-rain-2",
+      "script_version_id": "379036644",
+      "scoring_script_version_id": "379039701",
+      "vehicle_ap": 0.6084819436073303,
+      "frame_count": 647,
+      "predicted_boxes": 3357,
+      "gt_boxes": 520,
+      "method": "A3",
+      "drive": "night_rain_2",
+      "frozen_vehicle_ap": 0.6501465439796448,
+      "recovery_points": -4.166460037231445
+    },
+    {
+      "notebook": "izhannasir/dsert-cmht-a4-night-rain-2",
+      "script_version_id": "379053730",
+      "vehicle_ap": 0.6342123746871948,
+      "frame_count": 647,
+      "predicted_boxes": 3361,
+      "gt_boxes": 520,
+      "method": "A4",
+      "drive": "night_rain_2",
+      "frozen_vehicle_ap": 0.6501465439796448,
+      "recovery_points": -1.5934169292449951,
+      "initial_parity": {
+        "baseline_repeat": {
+          "detections": 18,
+          "same_class_available": true,
+          "max_nearest_box_delta": 0.0000019073486328125,
+          "max_nearest_score_delta": 1.1920928955078125e-7
+        },
+        "adapter_comparison": {
+          "detections": 18,
+          "same_class_available": true,
+          "max_nearest_box_delta": 0.000003814697265625,
+          "max_nearest_score_delta": 1.1920928955078125e-7
+        },
+        "baseline_passed": true,
+        "adapter_passed": true,
+        "box_atol": 0.001,
+        "score_atol": 0.0001
+      }
+    }
+  ]
+}
