@@ -1,5 +1,7 @@
 # Decisions and proposed study
 
+Izhan approved contiguous 100-frame blocks for uncertainty on the three night drives, with sensitivity checks at 50 and 200 frames. Split at gaps in the original eligible frame IDs and retain final partial blocks. Report these results in frames. Dusk retains 10-second blocks with 5- and 20-second sensitivity checks, using its LiDAR timestamp file and splitting at gaps greater than 500 ms. The three night archives omit aligned LiDAR timestamps. The [MCAP repackaging notes](https://huggingface.co/datasets/Voxel51/cmht-autonomous-driving#parsing-decisions) describe matching original frame content to bag messages to recover timing.
+
 CMHT thermal grayscale inputs are replicated to three identical channels after upstream intensity normalization and resizing, immediately before collation. Existing three-channel inputs pass through. The frozen thermal backbone expects a three-channel tensor. This representation retains each normalized intensity and avoids introducing a color map. Apply the same rule to all target methods.
 
 Izhan approved the whole project plan after the three source AP results were verified. This includes the bounded CMHT acquisition, scoring contract, frozen comparisons, uncertainty analysis, the A3/A4 recipe and all eight fits. Earlier pending-approval statements are historical. Preserve the Kaggle-only data rule, per-producer disk cap, eligible IDs, held-out splits and frozen-results-before-training order.

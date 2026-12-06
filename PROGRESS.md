@@ -1,5 +1,7 @@
 # Project progress
 
+Izhan approved frame-block uncertainty for the three night drives. The private Frozen Bootstrap v1 notebook uses whole source sequences, timestamp blocks for dusk and consecutive frame-ID blocks for night. It reuses the same source draws for all four drive contrasts. The connector saved the code with CPU and Internet enabled and omitted the private inputs. The owner attachment is pending. [Frozen Bootstrap](https://www.kaggle.com/code/izhannasir/dsert-cmht-frozen-bootstrap)
+
 Frozen Target Predictions v4 saved six keyed prediction files, checkpoint coverage and all four drive scores. Vehicle 3D AP was 66.44% on dusk_clear_0, 36.94% on night_rain_0, 68.14% on night_rain_1 and 65.01% on night_rain_2. Relative to the sensor-matched source control, the drops were 20.78, 46.44, 15.25 and 18.37 AP points. The scores cover all 8,996 eligible frames and 6,648 Vehicle annotations inside the evaluation region. Time-block uncertainty and adaptation remain pending. [Metrics receipt](runs/frozen-target-ap-v4/summary.json) · [Saved target run](https://www.kaggle.com/code/izhannasir/dsert-cmht-frozen-target-predictions?scriptVersionId=378998584)
 
 All six private Kaggle CMHT producers have now published their ZIP and receipt. Their verified logs cover 8,996 eligible frames and 16,020,103,633 saved ZIP bytes. Both of the previously pending first shards completed. [Shard receipt index](runs/cmht-target-shards/summary.json)
