@@ -4,6 +4,8 @@ The primary deliverable is the frozen detector’s change in Vehicle 3D AP from 
 
 The frozen S5 part of Step 7 is complete. The 352-frame source pilot scored 86.92% Vehicle 3D AP. The remaining frozen comparisons require source SE/SER and the four corresponding CMHT drive evaluations. [S5 receipt](runs/frozen-source-ap-v2/summary.json)
 
+Run source SE and SER in one T4 session using the same frame order as S5. Keep both sets of per-frame outputs for the paired differences. [Matched source scoring](notebooks/dsert_cmht_matched_source_ap.ipynb)
+
 | Step | Work | Evidence required to finish |
 |---|---|---|
 | 1. Pin inputs | Pin upstream code, model release and dataset revisions. Select the validation-only pilot and audit original target archives. | A reproducible 352-frame pilot manifest, 8,996 complete target IDs and 17 documented exclusions. The pilot plan and target membership audit are complete. |

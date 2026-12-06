@@ -1,0 +1,100 @@
+--- a/detection/al3d_det/datasets/dsert/dsert_dataset.py
++++ b/detection/al3d_det/datasets/dsert/dsert_dataset.py
+@@ -149,36 +149,36 @@
+         for i in idx_list:
+             lidar_path = self.infos[i]['sensor']["livox_path"]
+-            radar_path = self.infos[i]['sensor']["radar_path"]
+-            lidar_path = os.path.join(self.data_path, lidar_path)
+-            radar_path = os.path.join(self.data_path, radar_path)
+-
+-            p_load = np.load(lidar_path)
+-            current_point = np.stack([p_load['x'], p_load['y'], p_load['z'], p_load['intensity']], -1)
+-
+-            r_load = np.load(radar_path)
+-            ones = np.ones((r_load.shape[0]))
+-
+-            radar2thermal = self.infos[i]['calibration']['Radar']['Thermal_L']
+-            thermal2lidar = self.inverse_T(self.infos[i]['calibration']['Livox']['Thermal_L'])
+-            radar2lidar = thermal2lidar @ radar2thermal
+-
+-            if r_load.shape[0] > 0:
+-                new_radar_points = (radar2lidar @ np.stack([r_load['x'], r_load['y'], r_load['z'], ones], -1).T).T
+-                new_r_x, new_r_y, new_r_z = new_radar_points[:, 0], new_radar_points[:, 1], new_radar_points[:, 2]
+-                radar_point = np.stack([new_r_x, new_r_y, new_r_z, r_load['doppler']], -1)
+-            else:
+-                radar_point = np.array([[50.0, 0.0, 0.0, 0.0]])
+-
+-            # Append a sentinel point to guarantee non-empty tensors downstream
+-            if len(current_point) > 0:
+-                current_point = np.concatenate([current_point, np.array([[10.0, 0.0, 0.0, 0.0]])], 0)
+-            else:
+-                current_point = np.array([[10.0, 0.0, 0.0, 0.0]])
+-
+-            if len(radar_point) > 0:
+-                radar_point = np.concatenate([radar_point, np.array([[10.0, 0.0, 0.0, 0.0]])], 0)
+-            else:
+-                radar_point = np.array([[10.0, 0.0, 0.0, 0.0]])
+-
++            lidar_path = os.path.join(self.data_path, lidar_path)
++
++            p_load = np.load(lidar_path)
++            current_point = np.stack([p_load['x'], p_load['y'], p_load['z'], p_load['intensity']], -1)
++
++            if getattr(self, 'suppress_radar', False):
++                radar_point = np.empty((0, 4), dtype=np.float32)
++            else:
++                radar_path = self.infos[i]['sensor']["radar_path"]
++                radar_path = os.path.join(self.data_path, radar_path)
++                r_load = np.load(radar_path)
++                ones = np.ones((r_load.shape[0]))
++                radar2thermal = self.infos[i]['calibration']['Radar']['Thermal_L']
++                thermal2lidar = self.inverse_T(self.infos[i]['calibration']['Livox']['Thermal_L'])
++                radar2lidar = thermal2lidar @ radar2thermal
++                if r_load.shape[0] > 0:
++                    new_radar_points = (radar2lidar @ np.stack([r_load['x'], r_load['y'], r_load['z'], ones], -1).T).T
++                    new_r_x, new_r_y, new_r_z = new_radar_points[:, 0], new_radar_points[:, 1], new_radar_points[:, 2]
++                    radar_point = np.stack([new_r_x, new_r_y, new_r_z, r_load['doppler']], -1)
++                else:
++                    radar_point = np.array([[50.0, 0.0, 0.0, 0.0]])
++                if len(radar_point) > 0:
++                    radar_point = np.concatenate([radar_point, np.array([[10.0, 0.0, 0.0, 0.0]])], 0)
++                else:
++                    radar_point = np.array([[10.0, 0.0, 0.0, 0.0]])
++
++            # Append a sentinel point to guarantee non-empty tensors downstream
++            if len(current_point) > 0:
++                current_point = np.concatenate([current_point, np.array([[10.0, 0.0, 0.0, 0.0]])], 0)
++            else:
++                current_point = np.array([[10.0, 0.0, 0.0, 0.0]])
++
+             infos.append(self.infos[i])
+             points.append(current_point)
+--- a/detection/al3d_det/models/centerpoint_MM_waymo.py
++++ b/detection/al3d_det/models/centerpoint_MM_waymo.py
+@@ -127,11 +127,22 @@
+         
+         batch_dict = self.lidar(batch_dict, self.lidar.module_list[0])
+-        batch_dict = self.lidar(batch_dict, self.lidar.module_list[1])
++        if not batch_dict.get('suppress_radar', False):
++            batch_dict = self.lidar(batch_dict, self.lidar.module_list[1])
+         batch_dict = self.lidar(batch_dict, self.lidar.module_list[2])
+         batch_dict = self.lidar(batch_dict, self.lidar.module_list[3])
+         batch_dict = self.lidar(batch_dict, self.lidar.module_list[4])
+-        batch_dict = self.lidar(batch_dict, self.lidar.module_list[5])
+-        batch_dict = self.lidar(batch_dict, self.lidar.module_list[6])
+-        batch_dict = self.lidar(batch_dict, self.lidar.module_list[7])
++        if batch_dict.get('suppress_radar', False):
++            bev = batch_dict['spatial_features_2d']
++            batch_dict['spatial_features_2d'] = self.lidar.backbone2d_radar.fusion(
++                torch.cat((torch.zeros_like(bev), bev), dim=1))
++            scales = batch_dict['multi_scale_3d_features']
++            batch_dict['multi_scale_3d_features_radar'] = {
++                k: t.replace_feature(torch.zeros_like(t.features)) for k, t in scales.items()}
++            encoded = batch_dict['encoded_spconv_tensor']
++            batch_dict['encoded_spconv_tensor_radar'] = encoded.replace_feature(torch.zeros_like(encoded.features))
++        else:
++            batch_dict = self.lidar(batch_dict, self.lidar.module_list[5])
++            batch_dict = self.lidar(batch_dict, self.lidar.module_list[6])
++            batch_dict = self.lidar(batch_dict, self.lidar.module_list[7])
+         batch_dict = self.lidar(batch_dict, self.lidar.module_list[8])
+         batch_dict = self.lidar(batch_dict, self.lidar.module_list[9])

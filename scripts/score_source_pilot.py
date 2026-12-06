@@ -9,10 +9,16 @@ from al3d_det.models import load_data_to_gpu
 from waymo_vehicle_eval import evaluate
 
 
-def score_pilot(model, dataset, sample, out):
+def score_pilot(model, dataset, sample, out, control="S5"):
     import hashlib
     import os
     import pickle
+
+    if control not in ("S5", "SE", "SER"):
+        raise ValueError("Unknown source control")
+    dataset.suppress_event = control != "S5"
+    dataset.suppress_radar = control == "SER"
+    out.mkdir(exist_ok=True)
 
     manifest = (sample / "pilot_manifest.json").read_bytes()
     if hashlib.sha256(manifest).hexdigest() != "b7098079146c92ee6b8001dd1e161fc3ae31975c73cfedaf3e2a250b2b84a674":
@@ -32,7 +38,12 @@ def score_pilot(model, dataset, sample, out):
     for n, key in enumerate(wanted, 1):
         i = index[key]
         batch = dataset.collate_batch([dataset[i]])
+        if dataset.suppress_event and "camera_2" in batch["images"]:
+            raise ValueError("Unexpected event input on " + key)
+        if dataset.suppress_radar and len(batch["points_radar"]):
+            raise ValueError("Unexpected radar returns on " + key)
         load_data_to_gpu(batch)
+        batch.update(suppress_event=dataset.suppress_event, suppress_radar=dataset.suppress_radar)
         with torch.no_grad():
             results, _ = model(batch)
         pred = results[0]
@@ -53,7 +64,7 @@ def score_pilot(model, dataset, sample, out):
     import subprocess
     import sys
     env = dict(os.environ, CUDA_VISIBLE_DEVICES="")
-    subprocess.run([sys.executable, __file__, str(out)], check=True, env=env)
+    subprocess.run([sys.executable, __file__, str(out), control], check=True, env=env)
 
 
 if __name__ == "__main__":
@@ -66,6 +77,6 @@ if __name__ == "__main__":
         keys, predictions, truths = pickle.load(stream)
     assert len(keys) == len(set(keys)) == len(predictions) == len(truths) == 352
     result = evaluate(WaymoDetectionMetricsEstimator(iou_overrides={"Vehicle": 0.5}), predictions, truths)
-    result["source_control"] = "S5"
+    result["source_control"] = sys.argv[2]
     (out / "frozen-source-ap.json").write_text(json.dumps(result, indent=2))
     print("FROZEN_SOURCE_AP", json.dumps(result), flush=True)
