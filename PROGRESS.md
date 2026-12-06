@@ -1,5 +1,7 @@
 # Project progress
 
+CPU metric fixture v2 passed all five cases with the pinned Waymo evaluator. The adapter returned AP 1.0 for a perfect match and the inclusive 70 m boundary, 0.0 for disjoint boxes and empty predictions, and null for empty ground truth. The environment used protobuf 3.19.6. The synthetic results establish the behavior of these cases. Study AP remains pending. [Fixture receipt](runs/vehicle-metric-fixtures/summary.json) · [Private fixture run](https://www.kaggle.com/code/izhannasir/dsert-cmht-vehicle-metric-fixtures?scriptVersionId=378710549)
+
 The metadata-only CMHT raw staging plan reproduced all 8,996 eligible IDs and the 17 exclusions. Six planned shards omit night radar payloads and retain dusk radar. The largest estimated raw staging peak is 7,999,802,573 bytes, including the per-shard reserve. Raw and converted files require separate accounting before bulk acquisition. [Plan receipt](runs/cmht-target-raw-plan/summary.json)
 
 The CPU metric fixture loaded the pinned native Waymo evaluator. Its first run reached AP calculation and failed at the adapter's strict [0,1] range check. The second version logs the observed value for material deviations and permits only floating-point excursions within 1e-5 at either endpoint. The fixture covers a perfect hit, a miss, empty inputs and the 70 m boundary. [Private fixture](https://www.kaggle.com/code/izhannasir/dsert-cmht-vehicle-metric-fixtures)

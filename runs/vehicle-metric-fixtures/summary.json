@@ -1,0 +1,35 @@
+{
+  "id": "378710549",
+  "results": {
+    "perfect": {
+      "vehicle_ap": 1,
+      "frame_count": 1,
+      "predicted_boxes": 1,
+      "gt_boxes": 1
+    },
+    "miss": {
+      "vehicle_ap": 0,
+      "frame_count": 1,
+      "predicted_boxes": 1,
+      "gt_boxes": 1
+    },
+    "empty_predictions": {
+      "vehicle_ap": 0,
+      "frame_count": 1,
+      "predicted_boxes": 0,
+      "gt_boxes": 1
+    },
+    "empty_ground_truth": {
+      "vehicle_ap": null,
+      "frame_count": 1,
+      "predicted_boxes": 1,
+      "gt_boxes": 0
+    },
+    "range_boundary": {
+      "vehicle_ap": 1,
+      "frame_count": 1,
+      "predicted_boxes": 1,
+      "gt_boxes": 1
+    }
+  }
+}
