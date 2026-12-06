@@ -1,5 +1,7 @@
 # Project progress
 
+Kaggle acknowledged cancellation of Matched Source AP v2. Its metadata confirmed all three inputs, but it published no log or output files. Neither matched AP is available. The owner was asked to check the cancellation reason and retry the attached version if appropriate. The saved S5 baseline is 86.92% AP.
+
 Matched Source AP v2 lists the three required private inputs after Izhan's attachment. Target Sample v1 separately staged the middle eligible frame from each of the four drives on Kaggle CPU. Its output contains 26 sensor, label and calibration files totaling 11,476,514 bytes, plus a manifest of original frame IDs, archive paths and ZIP CRCs. Dusk includes radar. The three night samples omit radar payloads. Target scoring is pending. [Target sample run](https://www.kaggle.com/code/izhannasir/dsert-cmht-target-sample?scriptVersionId=378868746)
 
 Matched Source AP v1 is saved privately on Kaggle for the two 352-frame controls. Both use the frozen S5 weights, pilot and evaluator. SE skips event input and places zeros before camera attention. SER also bypasses radar input, sentinels and encoders, then passes zeros through the radar slots of the learned BEV and sparse fusion projections. The patched upstream files passed patch application and Python 3.6 parsing. Runtime results await the private input attachments. Each control saves keyed predictions, ground truth and its AP separately. [Matched source notebook](https://www.kaggle.com/code/izhannasir/dsert-cmht-matched-source-ap)
