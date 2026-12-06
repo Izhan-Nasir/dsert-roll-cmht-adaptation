@@ -1,0 +1,8 @@
+{
+  "notebook": "izhannasir/dsert-cmht-target-forward",
+  "version": 2,
+  "script_version_id": "378960577",
+  "outputs": ["target-sample-predictions.json", "weight-coverage.json"],
+  "scope": "Four-frame integration run. The prediction file is written after all four distinct drives return finite outputs.",
+  "population_ap": null
+}

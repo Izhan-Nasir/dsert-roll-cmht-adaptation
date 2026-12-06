@@ -6,6 +6,8 @@ Full execution, including six bounded target shards and eight held-out fits, is 
 
 All three source AP estimates for Step 7 are available. SE scored 87.22% and SER scored 83.39% on the same pilot. Both private frame output files are available for paired uncertainty estimation. Dusk uses SE as its matched reference and the three night drives use SER. Four-drive target inference, scoring and paired uncertainty remain open. [Matched source results](runs/matched-source-ap-v5/summary.json)
 
+The target sample forward saved predictions for one frame per drive after the thermal input repair. The full-target inference notebook reads original members from bounded ZIP shards and retains proposal scores for analysis. Run the held-out fit notebooks after all frozen target scores have been saved. [Sample receipt](runs/cmht-target-forward-v2/summary.json) · [Fold notebook generator](scripts/build_cmht_fold_notebook.py)
+
 | Step | Work | Evidence required to finish |
 |---|---|---|
 | 1. Pin inputs | Pin upstream code, model release and dataset revisions. Select the validation-only pilot and audit original target archives. | A reproducible 352-frame pilot manifest, 8,996 complete target IDs and 17 documented exclusions. The pilot plan and target membership audit are complete. |
