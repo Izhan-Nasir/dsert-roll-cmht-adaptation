@@ -42,6 +42,8 @@ Use Vehicle 3D average precision (AP) in percentage points. Each symbol below re
 
 ## Scoring contract and sampling uncertainty
 
+Izhan approved staging the 352-frame validation pilot privately on Kaggle and running frozen S5 Vehicle AP over the full manifest with ±35° azimuth, 70 m horizontal range and 0.50 3D IoU. This authorization covers the source pilot. Source S5 scoring can proceed independently of the frame-67 overlay and event/radar suppression experiments.
+
 - For the source frame 67 smoke check, use the pinned detector's box corner helper to overlay predictions and released Livox annotations on the raw Livox point cloud. Repeat the default inference with a freshly loaded batch and compare box, score and label tensors before rendering. This check precedes sensor suppression and study scoring.
 
 - Apply one class map before evaluation. Car, Truck, Van, Bus and LongVehicle map to Vehicle. Pedestrian is retained for counts and failure review. Bike has no target counterpart. Preserve the pretrained class heads at inference. The primary score includes Vehicle predictions and GT only. Report per-drive GT, prediction, frame and empty-frame counts.

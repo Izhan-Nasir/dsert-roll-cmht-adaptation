@@ -1,5 +1,7 @@
 # Project progress
 
+Izhan approved private acquisition of the full source pilot and frozen S5 scoring. The 352-frame CPU producer is running independently of the queued one-frame checks. The frozen source notebook uses the native evaluator over all 352 frame IDs and saves keyed predictions and annotations every sequence. S5 AP is pending. [Pilot producer](https://www.kaggle.com/code/izhannasir/dsert-cmht-source-pilot) · [Frozen scoring](https://www.kaggle.com/code/izhannasir/dsert-cmht-frozen-source-ap)
+
 Source Forward v4 lists the three private inputs in Kaggle after the owner reattached them. The run repeats the default frame 67 forward with a fresh batch and checks boxes, scores and labels for exact equality before rendering a bird's-eye view of the raw Livox points, released boxes and detections. The notebook and Python 3.6 syntax were checked locally. Runtime evidence is pending. [Overlay entry point](scripts/kaggle_source_forward.py) · [Private notebook](https://www.kaggle.com/code/izhannasir/dsert-cmht-source-forward)
 
 The event-suppression patch applies to the pinned DSERT-RoLL source and passes Python 3.6 syntax checks. Suppressed source runs must set the dataset's `suppress_event` attribute before loading samples and set the Boolean batch flag after collation. The loader skips event files, the detector skips the event encoder, and both ROI fusion calls retain a zero event slot before camera attention. Kaggle still needs to verify those bypasses and compare the first-stage outputs. [Event patch](patches/dsert_event_suppression.patch)

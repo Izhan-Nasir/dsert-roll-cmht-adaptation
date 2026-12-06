@@ -2,6 +2,8 @@
 
 The primary deliverable is the frozen detector’s change in Vehicle 3D AP from the source validation pilot to each CMHT drive. The second deliverable is the AP recovered by A3 and A4 on held-out drives. Use this file for execution order, [DECISIONS.md](DECISIONS.md) for the exact recipes and approval history, and [PROGRESS.md](PROGRESS.md) for current evidence and blockers.
 
+Run the approved frozen S5 part of Step 7 as soon as the source pilot is staged. The one-frame overlay and missing-sensor checks can proceed independently. Target comparisons require their matching source controls.
+
 | Step | Work | Evidence required to finish |
 |---|---|---|
 | 1. Pin inputs | Pin upstream code, model release and dataset revisions. Select the validation-only pilot and audit original target archives. | A reproducible 352-frame pilot manifest, 8,996 complete target IDs and 17 documented exclusions. The pilot plan and target membership audit are complete. |
