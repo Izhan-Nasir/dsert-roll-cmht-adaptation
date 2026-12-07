@@ -1,0 +1,317 @@
+{
+  "features": {
+    "forwards": 24,
+    "peak_allocated": 2156881920,
+    "peak_reserved": 2499805184,
+    "forward_seconds": 4.342657374000737,
+    "shapes": {
+      "bev": {
+        "grid": [
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 0,
+        "channels": 512,
+        "observed_sites": [
+          4608,
+          4608
+        ]
+      },
+      "conv1": {
+        "grid": [
+          41,
+          768,
+          384
+        ],
+        "xy_stride": 1,
+        "z_stride": 1,
+        "channels": 16,
+        "observed_sites": [
+          5143,
+          17579
+        ]
+      },
+      "conv2": {
+        "grid": [
+          21,
+          384,
+          192
+        ],
+        "xy_stride": 2,
+        "z_stride": 2,
+        "channels": 32,
+        "observed_sites": [
+          6743,
+          20575
+        ]
+      },
+      "conv3": {
+        "grid": [
+          11,
+          192,
+          96
+        ],
+        "xy_stride": 4,
+        "z_stride": 4,
+        "channels": 64,
+        "observed_sites": [
+          3686,
+          10383
+        ]
+      },
+      "conv4": {
+        "grid": [
+          5,
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 8,
+        "channels": 128,
+        "observed_sites": [
+          1007,
+          3492
+        ]
+      },
+      "conv_out": {
+        "grid": [
+          2,
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 16,
+        "channels": 128,
+        "observed_sites": [
+          593,
+          2018
+        ]
+      },
+      "dense_input": {
+        "grid": [
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 0,
+        "channels": 512,
+        "observed_sites": [
+          4608,
+          4608
+        ]
+      },
+      "height": {
+        "grid": [
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 0,
+        "channels": 256,
+        "observed_sites": [
+          4608,
+          4608
+        ]
+      },
+      "radar_fusion": {
+        "grid": [
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 0,
+        "channels": 512,
+        "observed_sites": [
+          4608,
+          4608
+        ]
+      },
+      "vfe": {
+        "grid": [
+          40,
+          768,
+          384
+        ],
+        "xy_stride": 1,
+        "z_stride": 1,
+        "channels": 4,
+        "observed_sites": [
+          5143,
+          17579
+        ]
+      }
+    },
+    "parity": {
+      "pred_boxes": {
+        "max_abs": 8.106231689453125e-06,
+        "exact_frames": 0
+      },
+      "pred_labels": {
+        "max_abs": 0.0,
+        "exact_frames": 24
+      },
+      "pred_scores": {
+        "max_abs": 1.0132789611816406e-06,
+        "exact_frames": 0
+      },
+      "roi_labels": {
+        "max_abs": 0.0,
+        "exact_frames": 24
+      },
+      "roi_scores": {
+        "max_abs": 3.5762786865234375e-07,
+        "exact_frames": 0
+      },
+      "rois": {
+        "max_abs": 7.62939453125e-06,
+        "exact_frames": 0
+      }
+    }
+  },
+  "thinned": {
+    "forwards": 12,
+    "peak_allocated": 691375104,
+    "peak_reserved": 878706688,
+    "forward_seconds": 1.9624255899998388,
+    "shapes": {
+      "bev": {
+        "grid": [
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 0,
+        "channels": 512,
+        "observed_sites": [
+          4608,
+          4608
+        ]
+      },
+      "conv1": {
+        "grid": [
+          41,
+          768,
+          384
+        ],
+        "xy_stride": 1,
+        "z_stride": 1,
+        "channels": 16,
+        "observed_sites": [
+          3841,
+          5321
+        ]
+      },
+      "conv2": {
+        "grid": [
+          21,
+          384,
+          192
+        ],
+        "xy_stride": 2,
+        "z_stride": 2,
+        "channels": 32,
+        "observed_sites": [
+          4631,
+          9529
+        ]
+      },
+      "conv3": {
+        "grid": [
+          11,
+          192,
+          96
+        ],
+        "xy_stride": 4,
+        "z_stride": 4,
+        "channels": 64,
+        "observed_sites": [
+          2566,
+          6532
+        ]
+      },
+      "conv4": {
+        "grid": [
+          5,
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 8,
+        "channels": 128,
+        "observed_sites": [
+          809,
+          2590
+        ]
+      },
+      "conv_out": {
+        "grid": [
+          2,
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 16,
+        "channels": 128,
+        "observed_sites": [
+          467,
+          1570
+        ]
+      },
+      "dense_input": {
+        "grid": [
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 0,
+        "channels": 512,
+        "observed_sites": [
+          4608,
+          4608
+        ]
+      },
+      "height": {
+        "grid": [
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 0,
+        "channels": 256,
+        "observed_sites": [
+          4608,
+          4608
+        ]
+      },
+      "radar_fusion": {
+        "grid": [
+          96,
+          48
+        ],
+        "xy_stride": 8,
+        "z_stride": 0,
+        "channels": 512,
+        "observed_sites": [
+          4608,
+          4608
+        ]
+      },
+      "vfe": {
+        "grid": [
+          40,
+          768,
+          384
+        ],
+        "xy_stride": 1,
+        "z_stride": 1,
+        "channels": 4,
+        "observed_sites": [
+          3841,
+          5321
+        ]
+      }
+    },
+    "parity": null
+  }
+}

@@ -783,3 +783,7 @@ Completed frozen geometry, sparse support, model error and native oracle audits 
 ## 2026-12-07 - A7 pilot complete and archived
 
 Three CPU internal splits produced +0.203 equal-drive AP with −1.077 on dusk. The prespecified gate failed. The A6 hooks, 24-frame-forward roster and thinning proposal are ready for separate review.
+
+## 2026-12-07 - A6 frozen features and paired thinning complete
+
+All 24 frozen and 12 thinned forwards passed. Thinning reduced proposal localization on every paired source frame in both modality conditions. Prefer a reviewed density-aware training proposal.

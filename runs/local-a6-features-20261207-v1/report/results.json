@@ -1,0 +1,1767 @@
+{
+  "targets": {
+    "dusk_clear_0": {
+      "frames": 4,
+      "gt": 4,
+      "real_points": 49518.0,
+      "volume_density_median": 19.47198742089292,
+      "proposal_mean": 0.6891074633947338,
+      "final_mean": 0.7056192243337216,
+      "sequence_equal_proposal": 0.6891074633947338,
+      "sequence_equal_final": 0.7056192243337216,
+      "matches": 4,
+      "unmatched_gt": 0,
+      "unmatched_detection": 32,
+      "recall": {
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.7": 0.75
+      },
+      "layers": {
+        "vfe": {
+          "occupancy": 0.00048688252766927086,
+          "occupied_norm_mean": 31.87440061569214,
+          "anchor_site_count": 100.75
+        },
+        "conv1": {
+          "occupancy": 0.0004750073440675813,
+          "occupied_norm_mean": 5.694701552391052,
+          "anchor_site_count": 100.75
+        },
+        "conv2": {
+          "occupancy": 0.004727802579365079,
+          "occupied_norm_mean": 7.12262237071991,
+          "anchor_site_count": 99.75
+        },
+        "conv3": {
+          "occupancy": 0.02177167179608586,
+          "occupied_norm_mean": 7.953220844268799,
+          "anchor_site_count": 22.5
+        },
+        "conv4": {
+          "occupancy": 0.08291015625,
+          "occupied_norm_mean": 10.720929145812988,
+          "anchor_site_count": 4.75
+        },
+        "conv_out": {
+          "occupancy": 0.1399468315972222,
+          "occupied_norm_mean": 5.5134135484695435,
+          "anchor_site_count": 3.5
+        },
+        "height": {
+          "occupancy": 0.19108072916666666,
+          "occupied_norm_mean": 6.718605875968933,
+          "anchor_site_count": 3.5
+        },
+        "bev": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 13.562115907669067,
+          "anchor_site_count": 3.5
+        },
+        "radar_fusion": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 311.9320602416992,
+          "anchor_site_count": 3.5
+        },
+        "dense_input": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 311.9320602416992,
+          "anchor_site_count": 3.5
+        }
+      }
+    },
+    "night_rain_1": {
+      "frames": 4,
+      "gt": 6,
+      "real_points": 56631.5,
+      "volume_density_median": 52.57168195781496,
+      "proposal_mean": 0.6231312989679182,
+      "final_mean": 0.6674989688786415,
+      "sequence_equal_proposal": 0.650797968859584,
+      "sequence_equal_final": 0.6881614836811767,
+      "matches": 5,
+      "unmatched_gt": 1,
+      "unmatched_detection": 37,
+      "recall": {
+        "0.25": 1.0,
+        "0.5": 0.8333333333333334,
+        "0.7": 0.3333333333333333
+      },
+      "layers": {
+        "vfe": {
+          "occupancy": 0.0005435307820638021,
+          "occupied_norm_mean": 30.14995574951172,
+          "anchor_site_count": 135.5
+        },
+        "conv1": {
+          "occupancy": 0.0005302739337207826,
+          "occupied_norm_mean": 5.744144320487976,
+          "anchor_site_count": 135.5
+        },
+        "conv2": {
+          "occupancy": 0.004879744595320767,
+          "occupied_norm_mean": 7.272410154342651,
+          "anchor_site_count": 97.75
+        },
+        "conv3": {
+          "occupancy": 0.02079757536300505,
+          "occupied_norm_mean": 8.239383578300476,
+          "anchor_site_count": 26.0
+        },
+        "conv4": {
+          "occupancy": 0.06936848958333333,
+          "occupied_norm_mean": 11.498570919036865,
+          "anchor_site_count": 7.25
+        },
+        "conv_out": {
+          "occupancy": 0.10224066840277778,
+          "occupied_norm_mean": 6.223878979682922,
+          "anchor_site_count": 4.5
+        },
+        "height": {
+          "occupancy": 0.1240234375,
+          "occupied_norm_mean": 8.148035526275635,
+          "anchor_site_count": 4.5
+        },
+        "bev": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 13.891597270965576,
+          "anchor_site_count": 4.5
+        },
+        "radar_fusion": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 375.32462310791016,
+          "anchor_site_count": 4.5
+        },
+        "dense_input": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 375.32462310791016,
+          "anchor_site_count": 4.5
+        }
+      }
+    },
+    "night_rain_2": {
+      "frames": 4,
+      "gt": 5,
+      "real_points": 58955.75,
+      "volume_density_median": 23.438863283384357,
+      "proposal_mean": 0.6795196854750158,
+      "final_mean": 0.7127877991545001,
+      "sequence_equal_proposal": 0.6943185151210284,
+      "sequence_equal_final": 0.712572171722238,
+      "matches": 5,
+      "unmatched_gt": 0,
+      "unmatched_detection": 41,
+      "recall": {
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.7": 0.4
+      },
+      "layers": {
+        "vfe": {
+          "occupancy": 0.000609800550672743,
+          "occupied_norm_mean": 29.547941207885742,
+          "anchor_site_count": 114.5
+        },
+        "conv1": {
+          "occupancy": 0.0005949273665099932,
+          "occupied_norm_mean": 5.596130847930908,
+          "anchor_site_count": 114.5
+        },
+        "conv2": {
+          "occupancy": 0.006020843667328042,
+          "occupied_norm_mean": 7.063456296920776,
+          "anchor_site_count": 111.75
+        },
+        "conv3": {
+          "occupancy": 0.02618963068181818,
+          "occupied_norm_mean": 7.860302090644836,
+          "anchor_site_count": 20.5
+        },
+        "conv4": {
+          "occupancy": 0.08704427083333334,
+          "occupied_norm_mean": 11.15407681465149,
+          "anchor_site_count": 4.5
+        },
+        "conv_out": {
+          "occupancy": 0.12689887152777776,
+          "occupied_norm_mean": 6.068514704704285,
+          "anchor_site_count": 3.25
+        },
+        "height": {
+          "occupancy": 0.16004774305555555,
+          "occupied_norm_mean": 7.646184086799622,
+          "anchor_site_count": 3.25
+        },
+        "bev": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 13.750611543655396,
+          "anchor_site_count": 3.25
+        },
+        "radar_fusion": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 338.8948974609375,
+          "anchor_site_count": 3.25
+        },
+        "dense_input": {
+          "occupancy": 1.0,
+          "occupied_norm_mean": 338.8948974609375,
+          "anchor_site_count": 3.25
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "dusk_clear_0": {
+      "full": {
+        "vfe": {
+          "norm": {
+            "source_median": 31.350180625915527,
+            "target_median": 31.52184009552002,
+            "robust_shift": 0.12325031950275132,
+            "ratio": 1.0054755496197234
+          },
+          "occupancy": {
+            "source_median": 0.0012331220838758682,
+            "target_median": 0.0004906548394097223,
+            "robust_shift": -3.2132321549501004,
+            "ratio": 0.39789640119616404
+          }
+        },
+        "conv1": {
+          "norm": {
+            "source_median": 4.621737241744995,
+            "target_median": 5.71320915222168,
+            "robust_shift": 6.624208045058054,
+            "ratio": 1.2361605286899835
+          },
+          "occupancy": {
+            "source_median": 0.0012030459354886518,
+            "target_median": 0.00047868764820460706,
+            "robust_shift": -3.2132321549501004,
+            "ratio": 0.397896401196164
+          }
+        },
+        "conv2": {
+          "norm": {
+            "source_median": 6.39670205116272,
+            "target_median": 7.129148483276367,
+            "robust_shift": 1.5116634280338987,
+            "ratio": 1.1145037593208693
+          },
+          "occupancy": {
+            "source_median": 0.008548797123015872,
+            "target_median": 0.004620264446924603,
+            "robust_shift": -1.287490991531897,
+            "ratio": 0.5404578422484134
+          }
+        },
+        "conv3": {
+          "norm": {
+            "source_median": 7.2283666133880615,
+            "target_median": 7.857388257980347,
+            "robust_shift": 1.3819570953377105,
+            "ratio": 1.0870212702586555
+          },
+          "occupancy": {
+            "source_median": 0.031439887152777776,
+            "target_median": 0.020305595012626264,
+            "robust_shift": -0.8097117200310625,
+            "ratio": 0.6458545768295554
+          }
+        },
+        "conv4": {
+          "norm": {
+            "source_median": 11.15564489364624,
+            "target_median": 10.565348625183105,
+            "robust_shift": -1.1008012514860726,
+            "ratio": 0.9470854196157372
+          },
+          "occupancy": {
+            "source_median": 0.08333333333333333,
+            "target_median": 0.0802951388888889,
+            "robust_shift": -0.07677130595668537,
+            "ratio": 0.9635416666666667
+          }
+        },
+        "conv_out": {
+          "norm": {
+            "source_median": 5.867072820663452,
+            "target_median": 5.536172866821289,
+            "robust_shift": -0.47328290662063,
+            "ratio": 0.9436005033588888
+          },
+          "occupancy": {
+            "source_median": 0.11680772569444445,
+            "target_median": 0.14404296875,
+            "robust_shift": 0.51693795611794,
+            "ratio": 1.2331630283325592
+          }
+        },
+        "height": {
+          "norm": {
+            "source_median": 7.2236833572387695,
+            "target_median": 6.9232399463653564,
+            "robust_shift": -0.2902273833291701,
+            "ratio": 0.9584085575162508
+          },
+          "occupancy": {
+            "source_median": 0.14051649305555555,
+            "target_median": 0.197265625,
+            "robust_shift": 0.7140863708628731,
+            "ratio": 1.403861003861004
+          }
+        },
+        "bev": {
+          "norm": {
+            "source_median": 13.802121639251709,
+            "target_median": 13.640452861785889,
+            "robust_shift": -0.16081945249299057,
+            "ratio": 0.9882866720283023
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "radar_fusion": {
+          "norm": {
+            "source_median": 403.98936462402344,
+            "target_median": 300.775146484375,
+            "robust_shift": -4.037498802063412,
+            "ratio": 0.7445125362750434
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "dense_input": {
+          "norm": {
+            "source_median": 403.98936462402344,
+            "target_median": 300.775146484375,
+            "robust_shift": -4.037498802063412,
+            "ratio": 0.7445125362750434
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        }
+      },
+      "common_range": {
+        "vfe": {
+          "norm": {
+            "source_median": 32.11543655395508,
+            "target_median": 31.52184009552002,
+            "robust_shift": -0.23977116120279474,
+            "ratio": 0.9815167868748166
+          },
+          "occupancy": {
+            "source_median": 0.0011920505099826389,
+            "target_median": 0.0004906548394097223,
+            "robust_shift": -2.324338418954331,
+            "ratio": 0.4116057459820794
+          }
+        },
+        "conv1": {
+          "norm": {
+            "source_median": 4.688510894775391,
+            "target_median": 5.71320915222168,
+            "robust_shift": 4.6927974221691935,
+            "ratio": 1.2185551618506751
+          },
+          "occupancy": {
+            "source_median": 0.0011629761073001356,
+            "target_median": 0.00047868764820460706,
+            "robust_shift": -2.32433841895433,
+            "ratio": 0.41160574598207933
+          }
+        },
+        "conv2": {
+          "norm": {
+            "source_median": 6.42115592956543,
+            "target_median": 7.129148483276367,
+            "robust_shift": 0.7333915498736346,
+            "ratio": 1.1102593616284993
+          },
+          "occupancy": {
+            "source_median": 0.00808958023313492,
+            "target_median": 0.004620264446924603,
+            "robust_shift": -0.9207184535015328,
+            "ratio": 0.5711377245508982
+          }
+        },
+        "conv3": {
+          "norm": {
+            "source_median": 7.122927665710449,
+            "target_median": 7.857388257980347,
+            "robust_shift": 2.0420870805574354,
+            "ratio": 1.1031121789717966
+          },
+          "occupancy": {
+            "source_median": 0.029508956755050504,
+            "target_median": 0.020305595012626264,
+            "robust_shift": -0.6441145123763186,
+            "ratio": 0.6881163296005349
+          }
+        },
+        "conv4": {
+          "norm": {
+            "source_median": 11.048495292663574,
+            "target_median": 10.565348625183105,
+            "robust_shift": -0.7049577191889659,
+            "ratio": 0.9562703649064965
+          },
+          "occupancy": {
+            "source_median": 0.0700954861111111,
+            "target_median": 0.0802951388888889,
+            "robust_shift": 0.26069955341611856,
+            "ratio": 1.1455108359133128
+          }
+        },
+        "conv_out": {
+          "norm": {
+            "source_median": 5.478917121887207,
+            "target_median": 5.536172866821289,
+            "robust_shift": 0.35774967954180814,
+            "ratio": 1.0104501936532964
+          },
+          "occupancy": {
+            "source_median": 0.09722222222222222,
+            "target_median": 0.14404296875,
+            "robust_shift": 0.960537170673765,
+            "ratio": 1.4815848214285714
+          }
+        },
+        "height": {
+          "norm": {
+            "source_median": 7.074191093444824,
+            "target_median": 6.9232399463653564,
+            "robust_shift": -0.14939966617707337,
+            "ratio": 0.9786617091501325
+          },
+          "occupancy": {
+            "source_median": 0.11480034722222222,
+            "target_median": 0.197265625,
+            "robust_shift": 1.9565380809244746,
+            "ratio": 1.718336483931947
+          }
+        },
+        "bev": {
+          "norm": {
+            "source_median": 13.774435997009277,
+            "target_median": 13.640452861785889,
+            "robust_shift": -0.11254089162561129,
+            "ratio": 0.9902730583486337
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "radar_fusion": {
+          "norm": {
+            "source_median": 416.3688049316406,
+            "target_median": 300.775146484375,
+            "robust_shift": -4.674239695805035,
+            "ratio": 0.7223767557076142
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "dense_input": {
+          "norm": {
+            "source_median": 416.3688049316406,
+            "target_median": 300.775146484375,
+            "robust_shift": -4.674239695805035,
+            "ratio": 0.7223767557076142
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        }
+      }
+    },
+    "night_rain_1": {
+      "full": {
+        "vfe": {
+          "norm": {
+            "source_median": 31.350180625915527,
+            "target_median": 30.08952236175537,
+            "robust_shift": -0.9051439702074966,
+            "ratio": 0.9597878468643324
+          },
+          "occupancy": {
+            "source_median": 0.0012331220838758682,
+            "target_median": 0.0005276150173611112,
+            "robust_shift": -3.0532767722295153,
+            "ratio": 0.42786924689787925
+          }
+        },
+        "conv1": {
+          "norm": {
+            "source_median": 4.621737241744995,
+            "target_median": 5.740505933761597,
+            "robust_shift": 6.7898738383279325,
+            "ratio": 1.2420667020858582
+          },
+          "occupancy": {
+            "source_median": 0.0012030459354886518,
+            "target_median": 0.000514746358401084,
+            "robust_shift": -3.0532767722295153,
+            "ratio": 0.4278692468978792
+          }
+        },
+        "conv2": {
+          "norm": {
+            "source_median": 6.39670205116272,
+            "target_median": 7.250486373901367,
+            "robust_shift": 1.7620872729057786,
+            "ratio": 1.1334725794495082
+          },
+          "occupancy": {
+            "source_median": 0.008548797123015872,
+            "target_median": 0.004797557043650794,
+            "robust_shift": -1.2293872057241688,
+            "ratio": 0.5611967361740708
+          }
+        },
+        "conv3": {
+          "norm": {
+            "source_median": 7.2283666133880615,
+            "target_median": 8.274847507476807,
+            "robust_shift": 2.2991127716418642,
+            "ratio": 1.1447741862111005
+          },
+          "occupancy": {
+            "source_median": 0.031439887152777776,
+            "target_median": 0.020377110953282828,
+            "robust_shift": -0.8045109138558908,
+            "ratio": 0.6481292650403954
+          }
+        },
+        "conv4": {
+          "norm": {
+            "source_median": 11.15564489364624,
+            "target_median": 11.538601875305176,
+            "robust_shift": 0.7141490590361279,
+            "ratio": 1.0343285381804372
+          },
+          "occupancy": {
+            "source_median": 0.08333333333333333,
+            "target_median": 0.06768663194444444,
+            "robust_shift": -0.39537222567693114,
+            "ratio": 0.8122395833333332
+          }
+        },
+        "conv_out": {
+          "norm": {
+            "source_median": 5.867072820663452,
+            "target_median": 6.252419471740723,
+            "robust_shift": 0.5511574751242465,
+            "ratio": 1.0656795412049607
+          },
+          "occupancy": {
+            "source_median": 0.11680772569444445,
+            "target_median": 0.10042317708333334,
+            "robust_shift": -0.3109865791785216,
+            "ratio": 0.859730608453321
+          }
+        },
+        "height": {
+          "norm": {
+            "source_median": 7.2236833572387695,
+            "target_median": 8.15015697479248,
+            "robust_shift": 0.8949705801982636,
+            "ratio": 1.1282550150298742
+          },
+          "occupancy": {
+            "source_median": 0.14051649305555555,
+            "target_median": 0.12261284722222222,
+            "robust_shift": -0.22528537512882224,
+            "ratio": 0.8725868725868726
+          }
+        },
+        "bev": {
+          "norm": {
+            "source_median": 13.802121639251709,
+            "target_median": 13.936997890472412,
+            "robust_shift": 0.1341676804614072,
+            "ratio": 1.0097721390048564
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "radar_fusion": {
+          "norm": {
+            "source_median": 382.9230194091797,
+            "target_median": 380.6396484375,
+            "robust_shift": -0.09204613460844883,
+            "ratio": 0.9940369973703781
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "dense_input": {
+          "norm": {
+            "source_median": 382.9230194091797,
+            "target_median": 380.6396484375,
+            "robust_shift": -0.09204613460844883,
+            "ratio": 0.9940369973703781
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        }
+      },
+      "common_range": {
+        "vfe": {
+          "norm": {
+            "source_median": 32.11543655395508,
+            "target_median": 30.08952236175537,
+            "robust_shift": -0.818326645077329,
+            "ratio": 0.9369177439392393
+          },
+          "occupancy": {
+            "source_median": 0.0011920505099826389,
+            "target_median": 0.0005276150173611112,
+            "robust_shift": -2.2018569649219293,
+            "ratio": 0.44261129284596795
+          }
+        },
+        "conv1": {
+          "norm": {
+            "source_median": 4.688510894775391,
+            "target_median": 5.740505933761597,
+            "robust_shift": 4.817808141288869,
+            "ratio": 1.2243772196751188
+          },
+          "occupancy": {
+            "source_median": 0.0011629761073001356,
+            "target_median": 0.000514746358401084,
+            "robust_shift": -2.201856964921929,
+            "ratio": 0.44261129284596784
+          }
+        },
+        "conv2": {
+          "norm": {
+            "source_median": 6.42115592956543,
+            "target_median": 7.250486373901367,
+            "robust_shift": 0.8590823967581611,
+            "ratio": 1.129155942237345
+          },
+          "occupancy": {
+            "source_median": 0.00808958023313492,
+            "target_median": 0.004797557043650794,
+            "robust_shift": -0.8736669380056431,
+            "ratio": 0.5930538922155689
+          }
+        },
+        "conv3": {
+          "norm": {
+            "source_median": 7.122927665710449,
+            "target_median": 8.274847507476807,
+            "robust_shift": 3.2027867137688713,
+            "ratio": 1.1617199971455086
+          },
+          "occupancy": {
+            "source_median": 0.029508956755050504,
+            "target_median": 0.020377110953282828,
+            "robust_shift": -0.6391093352972959,
+            "ratio": 0.6905398629450109
+          }
+        },
+        "conv4": {
+          "norm": {
+            "source_median": 11.048495292663574,
+            "target_median": 11.538601875305176,
+            "robust_shift": 0.7151129085920662,
+            "ratio": 1.0443595774500662
+          },
+          "occupancy": {
+            "source_median": 0.0700954861111111,
+            "target_median": 0.06768663194444444,
+            "robust_shift": -0.06156946899827478,
+            "ratio": 0.9656346749226006
+          }
+        },
+        "conv_out": {
+          "norm": {
+            "source_median": 5.478917121887207,
+            "target_median": 6.252419471740723,
+            "robust_shift": 4.833055933575155,
+            "ratio": 1.1411779613828295
+          },
+          "occupancy": {
+            "source_median": 0.09722222222222222,
+            "target_median": 0.10042317708333334,
+            "robust_shift": 0.06566824225927262,
+            "ratio": 1.0329241071428572
+          }
+        },
+        "height": {
+          "norm": {
+            "source_median": 7.074191093444824,
+            "target_median": 8.15015697479248,
+            "robust_shift": 1.0649070682890178,
+            "ratio": 1.1520973729907693
+          },
+          "occupancy": {
+            "source_median": 0.11480034722222222,
+            "target_median": 0.12261284722222222,
+            "robust_shift": 0.18535623924547653,
+            "ratio": 1.0680529300567108
+          }
+        },
+        "bev": {
+          "norm": {
+            "source_median": 13.774435997009277,
+            "target_median": 13.936997890472412,
+            "robust_shift": 0.1365459944207604,
+            "ratio": 1.011801709594384
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "radar_fusion": {
+          "norm": {
+            "source_median": 395.27154541015625,
+            "target_median": 380.6396484375,
+            "robust_shift": -0.5825450667806262,
+            "ratio": 0.9629826706663811
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "dense_input": {
+          "norm": {
+            "source_median": 395.27154541015625,
+            "target_median": 380.6396484375,
+            "robust_shift": -0.5825450667806262,
+            "ratio": 0.9629826706663811
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        }
+      }
+    },
+    "night_rain_2": {
+      "full": {
+        "vfe": {
+          "norm": {
+            "source_median": 31.350180625915527,
+            "target_median": 29.22591781616211,
+            "robust_shift": -1.5252060991051175,
+            "ratio": 0.9322408111423319
+          },
+          "occupancy": {
+            "source_median": 0.0012331220838758682,
+            "target_median": 0.000606324937608507,
+            "robust_shift": -2.712637843660563,
+            "ratio": 0.49169903413192173
+          }
+        },
+        "conv1": {
+          "norm": {
+            "source_median": 4.621737241744995,
+            "target_median": 5.541056394577026,
+            "robust_shift": 5.5794027035531135,
+            "ratio": 1.1989120334510688
+          },
+          "occupancy": {
+            "source_median": 0.0012030459354886518,
+            "target_median": 0.0005915365244961044,
+            "robust_shift": -2.712637843660563,
+            "ratio": 0.49169903413192173
+          }
+        },
+        "conv2": {
+          "norm": {
+            "source_median": 6.39670205116272,
+            "target_median": 7.02746844291687,
+            "robust_shift": 1.301810541005823,
+            "ratio": 1.0986080618901888
+          },
+          "occupancy": {
+            "source_median": 0.008548797123015872,
+            "target_median": 0.00597983062582672,
+            "robust_shift": -0.8419227979972248,
+            "ratio": 0.6994938047748566
+          }
+        },
+        "conv3": {
+          "norm": {
+            "source_median": 7.2283666133880615,
+            "target_median": 7.826669216156006,
+            "robust_shift": 1.3144675293170687,
+            "ratio": 1.0827714800270085
+          },
+          "occupancy": {
+            "source_median": 0.031439887152777776,
+            "target_median": 0.02617236821338384,
+            "robust_shift": -0.3830662755230009,
+            "ratio": 0.8324574476429525
+          }
+        },
+        "conv4": {
+          "norm": {
+            "source_median": 11.15564489364624,
+            "target_median": 11.146610260009766,
+            "robust_shift": -0.01684804147524528,
+            "ratio": 0.999190128968553
+          },
+          "occupancy": {
+            "source_median": 0.08333333333333333,
+            "target_median": 0.088671875,
+            "robust_shift": 0.13489815189531912,
+            "ratio": 1.0640625000000001
+          }
+        },
+        "conv_out": {
+          "norm": {
+            "source_median": 5.867072820663452,
+            "target_median": 6.046835660934448,
+            "robust_shift": 0.25711299913453295,
+            "ratio": 1.0306392720468516
+          },
+          "occupancy": {
+            "source_median": 0.11680772569444445,
+            "target_median": 0.12950303819444442,
+            "robust_shift": 0.24096311101911896,
+            "ratio": 1.1086855550394796
+          }
+        },
+        "height": {
+          "norm": {
+            "source_median": 7.2236833572387695,
+            "target_median": 7.641124963760376,
+            "robust_shift": 0.4032472697646769,
+            "ratio": 1.0577879159256465
+          },
+          "occupancy": {
+            "source_median": 0.14051649305555555,
+            "target_median": 0.16493055555555555,
+            "robust_shift": 0.3072073297211213,
+            "ratio": 1.1737451737451738
+          }
+        },
+        "bev": {
+          "norm": {
+            "source_median": 13.802121639251709,
+            "target_median": 13.555296897888184,
+            "robust_shift": -0.24552805056126703,
+            "ratio": 0.9821168985598864
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "radar_fusion": {
+          "norm": {
+            "source_median": 382.9230194091797,
+            "target_median": 338.9936065673828,
+            "robust_shift": -1.7708610198944865,
+            "ratio": 0.8852787358942888
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "dense_input": {
+          "norm": {
+            "source_median": 382.9230194091797,
+            "target_median": 338.9936065673828,
+            "robust_shift": -1.7708610198944865,
+            "ratio": 0.8852787358942888
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        }
+      },
+      "common_range": {
+        "vfe": {
+          "norm": {
+            "source_median": 32.11543655395508,
+            "target_median": 29.22591781616211,
+            "robust_shift": -1.1671620563646794,
+            "ratio": 0.9100271069665058
+          },
+          "occupancy": {
+            "source_median": 0.0011920505099826389,
+            "target_median": 0.000606324937608507,
+            "robust_shift": -1.941022033570818,
+            "ratio": 0.5086403072109231
+          }
+        },
+        "conv1": {
+          "norm": {
+            "source_median": 4.688510894775391,
+            "target_median": 5.541056394577026,
+            "robust_shift": 3.904391653521253,
+            "ratio": 1.1818371587344851
+          },
+          "occupancy": {
+            "source_median": 0.0011629761073001356,
+            "target_median": 0.0005915365244961044,
+            "robust_shift": -1.9410220335708175,
+            "ratio": 0.508640307210923
+          }
+        },
+        "conv2": {
+          "norm": {
+            "source_median": 6.42115592956543,
+            "target_median": 7.02746844291687,
+            "robust_shift": 0.6280637720607177,
+            "ratio": 1.0944242002533762
+          },
+          "occupancy": {
+            "source_median": 0.00808958023313492,
+            "target_median": 0.00597983062582672,
+            "robust_shift": -0.5599044639975345,
+            "ratio": 0.7392015968063873
+          }
+        },
+        "conv3": {
+          "norm": {
+            "source_median": 7.122927665710449,
+            "target_median": 7.826669216156006,
+            "robust_shift": 1.9566761557279413,
+            "ratio": 1.0987994801397951
+          },
+          "occupancy": {
+            "source_median": 0.029508956755050504,
+            "target_median": 0.02617236821338384,
+            "robust_shift": -0.23351739958337583,
+            "ratio": 0.8869296339628949
+          }
+        },
+        "conv4": {
+          "norm": {
+            "source_median": 11.048495292663574,
+            "target_median": 11.146610260009766,
+            "robust_shift": 0.14315922731986358,
+            "ratio": 1.0088803918313964
+          },
+          "occupancy": {
+            "source_median": 0.0700954861111111,
+            "target_median": 0.088671875,
+            "robust_shift": 0.4748059951578665,
+            "ratio": 1.265015479876161
+          }
+        },
+        "conv_out": {
+          "norm": {
+            "source_median": 5.478917121887207,
+            "target_median": 6.046835660934448,
+            "robust_shift": 3.548511604973668,
+            "ratio": 1.1036552527466637
+          },
+          "occupancy": {
+            "source_median": 0.09722222222222222,
+            "target_median": 0.12950303819444442,
+            "robust_shift": 0.6622475278689337,
+            "ratio": 1.3320312499999998
+          }
+        },
+        "height": {
+          "norm": {
+            "source_median": 7.074191093444824,
+            "target_median": 7.641124963760376,
+            "robust_shift": 0.5611069051699866,
+            "ratio": 1.0801411585899752
+          },
+          "occupancy": {
+            "source_median": 0.11480034722222222,
+            "target_median": 0.16493055555555555,
+            "robust_shift": 1.189369201825141,
+            "ratio": 1.436672967863894
+          }
+        },
+        "bev": {
+          "norm": {
+            "source_median": 13.774435997009277,
+            "target_median": 13.555296897888184,
+            "robust_shift": -0.18406876032570985,
+            "ratio": 0.9840908840718652
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "radar_fusion": {
+          "norm": {
+            "source_median": 395.27154541015625,
+            "target_median": 338.9936065673828,
+            "robust_shift": -2.24061416661874,
+            "ratio": 0.8576220841184603
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        },
+        "dense_input": {
+          "norm": {
+            "source_median": 395.27154541015625,
+            "target_median": 338.9936065673828,
+            "robust_shift": -2.24061416661874,
+            "ratio": 0.8576220841184603
+          },
+          "occupancy": {
+            "source_median": 1.0,
+            "target_median": 1.0,
+            "robust_shift": null,
+            "ratio": 1.0
+          }
+        }
+      }
+    }
+  },
+  "intervention": {
+    "SE": {
+      "original": {
+        "frames": 6,
+        "gt": 13,
+        "real_points": 45404.0,
+        "volume_density_median": 89.22139264181848,
+        "proposal_mean": 0.7496659533264558,
+        "final_mean": 0.7784589203315425,
+        "sequence_equal_proposal": 0.7635143892763944,
+        "sequence_equal_final": 0.7893030207940402,
+        "matches": 13,
+        "unmatched_gt": 0,
+        "unmatched_detection": 29,
+        "recall": {
+          "0.25": 1.0,
+          "0.5": 1.0,
+          "0.7": 0.6923076923076923
+        },
+        "layers": {
+          "vfe": {
+            "occupancy": 0.0011980833830656829,
+            "occupied_norm_mean": 30.37761116027832,
+            "anchor_site_count": 358.6666666666667
+          },
+          "conv1": {
+            "occupancy": 0.0011688618371372514,
+            "occupied_norm_mean": 4.583272258440654,
+            "anchor_site_count": 358.6666666666667
+          },
+          "conv2": {
+            "occupancy": 0.008473768015597441,
+            "occupied_norm_mean": 6.430064042409261,
+            "anchor_site_count": 171.0
+          },
+          "conv3": {
+            "occupancy": 0.03176047585227273,
+            "occupied_norm_mean": 7.465112288792928,
+            "anchor_site_count": 33.833333333333336
+          },
+          "conv4": {
+            "occupancy": 0.08695746527777777,
+            "occupied_norm_mean": 11.645150661468506,
+            "anchor_site_count": 9.0
+          },
+          "conv_out": {
+            "occupancy": 0.12230541087962964,
+            "occupied_norm_mean": 6.049301465352376,
+            "anchor_site_count": 4.5
+          },
+          "height": {
+            "occupancy": 0.15852864583333334,
+            "occupied_norm_mean": 7.551109234491984,
+            "anchor_site_count": 4.5
+          },
+          "bev": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 13.821279525756836,
+            "anchor_site_count": 4.5
+          },
+          "radar_fusion": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 405.75035095214844,
+            "anchor_site_count": 4.5
+          },
+          "dense_input": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 405.75035095214844,
+            "anchor_site_count": 4.5
+          }
+        }
+      },
+      "thinned": {
+        "frames": 6,
+        "gt": 13,
+        "real_points": 9080.333333333334,
+        "volume_density_median": 17.249301643277487,
+        "proposal_mean": 0.6315223901679943,
+        "final_mean": 0.6665181542142415,
+        "sequence_equal_proposal": 0.6572868013701277,
+        "sequence_equal_final": 0.6942793722544832,
+        "matches": 11,
+        "unmatched_gt": 2,
+        "unmatched_detection": 31,
+        "recall": {
+          "0.25": 0.9230769230769231,
+          "0.5": 0.8461538461538461,
+          "0.7": 0.38461538461538464
+        },
+        "layers": {
+          "vfe": {
+            "occupancy": 0.00041354144061053234,
+            "occupied_norm_mean": 26.98662281036377,
+            "anchor_site_count": 180.33333333333334
+          },
+          "conv1": {
+            "occupancy": 0.0004034550640102755,
+            "occupied_norm_mean": 5.25791597366333,
+            "anchor_site_count": 180.33333333333334
+          },
+          "conv2": {
+            "occupancy": 0.004416490988756613,
+            "occupied_norm_mean": 6.538581927617391,
+            "anchor_site_count": 137.66666666666666
+          },
+          "conv3": {
+            "occupancy": 0.021255852798821546,
+            "occupied_norm_mean": 7.134488821029663,
+            "anchor_site_count": 31.666666666666668
+          },
+          "conv4": {
+            "occupancy": 0.06701388888888889,
+            "occupied_norm_mean": 10.878276348114014,
+            "anchor_site_count": 9.0
+          },
+          "conv_out": {
+            "occupancy": 0.09763816550925926,
+            "occupied_norm_mean": 5.47830057144165,
+            "anchor_site_count": 4.5
+          },
+          "height": {
+            "occupancy": 0.13075086805555555,
+            "occupied_norm_mean": 6.735300381978353,
+            "anchor_site_count": 4.5
+          },
+          "bev": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 13.384891510009766,
+            "anchor_site_count": 4.5
+          },
+          "radar_fusion": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 399.4258066813151,
+            "anchor_site_count": 4.5
+          },
+          "dense_input": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 399.4258066813151,
+            "anchor_site_count": 4.5
+          }
+        }
+      },
+      "pairs": [
+        {
+          "frame": "Clear/2025_04_14_03_15_38/13",
+          "before": [
+            {
+              "density": 297.8122647598707,
+              "support": 4225,
+              "proposal": 0.8746364518886577,
+              "final": 0.893579682383448
+            },
+            {
+              "density": 29.0062212514879,
+              "support": 516,
+              "proposal": 0.7872237919050881,
+              "final": 0.8049798355825376
+            },
+            {
+              "density": 3.2116767813832907,
+              "support": 58,
+              "proposal": 0.6425359635246158,
+              "final": 0.6693435938105338
+            }
+          ],
+          "after": [
+            {
+              "density": 61.8180724720489,
+              "support": 877,
+              "proposal": 0.8184517421291182,
+              "final": 0.877538850831173
+            },
+            {
+              "density": 6.014855957188383,
+              "support": 107,
+              "proposal": 0.6909797316812949,
+              "final": 0.7486242556705591
+            },
+            {
+              "density": 0.6091111137106241,
+              "support": 11,
+              "proposal": 0.6613845489999292,
+              "final": 0.7029587338751183
+            }
+          ]
+        },
+        {
+          "frame": "Clear/2025_04_14_03_02_53/59",
+          "before": [
+            {
+              "density": 111.49234238511961,
+              "support": 1728,
+              "proposal": 0.8827852406253369,
+              "final": 0.9048851794682816
+            }
+          ],
+          "after": [
+            {
+              "density": 24.195386802326304,
+              "support": 375,
+              "proposal": 0.8789658298113923,
+              "final": 0.8962095339959283
+            }
+          ]
+        },
+        {
+          "frame": "Fog/2025_04_16_06_09_59/14",
+          "before": [
+            {
+              "density": 99.12808785476707,
+              "support": 1607,
+              "proposal": 0.7805296429395664,
+              "final": 0.7940369315038525
+            }
+          ],
+          "after": [
+            {
+              "density": 19.245776857926153,
+              "support": 312,
+              "proposal": 0.6929276432483559,
+              "final": 0.7603981910579843
+            }
+          ]
+        },
+        {
+          "frame": "Heavy_Rain/2025_07_16_15_40_24/88",
+          "before": [
+            {
+              "density": 88.7769281846052,
+              "support": 1798,
+              "proposal": 0.8172134747640124,
+              "final": 0.8245310280274147
+            },
+            {
+              "density": 79.31469742886988,
+              "support": 1482,
+              "proposal": 0.8117660026963497,
+              "final": 0.8274823524759641
+            },
+            {
+              "density": 6.822906822906822,
+              "support": 361,
+              "proposal": 0.5102648192475147,
+              "final": 0.5557354376654919
+            }
+          ],
+          "after": [
+            {
+              "density": 18.120763428114632,
+              "support": 367,
+              "proposal": 0.7788369868935774,
+              "final": 0.8014959453804155
+            },
+            {
+              "density": 15.252826428628822,
+              "support": 285,
+              "proposal": 0.7924163877979945,
+              "final": 0.8286530567851951
+            },
+            {
+              "density": 1.0773010773010772,
+              "support": 57,
+              "proposal": 0.0,
+              "final": 0.0
+            }
+          ]
+        },
+        {
+          "frame": "Heavy_Snow/2025_02_12_07_54_14/91",
+          "before": [
+            {
+              "density": 65.41737593675877,
+              "support": 1162,
+              "proposal": 0.6811019170871585,
+              "final": 0.6825418814464566
+            },
+            {
+              "density": 1.2095676270261033,
+              "support": 18,
+              "proposal": 0.6608417761155742,
+              "final": 0.696746494630348
+            }
+          ],
+          "after": [
+            {
+              "density": 12.723172944670813,
+              "support": 226,
+              "proposal": 0.6589327403702836,
+              "final": 0.7243095103961387
+            },
+            {
+              "density": 0.3359910075072509,
+              "support": 5,
+              "proposal": 0.2962360723474697,
+              "final": 0.31384498097932717
+            }
+          ]
+        },
+        {
+          "frame": "Light_Rain/2025_07_16_14_24_33/136",
+          "before": [
+            {
+              "density": 7.964945165629656,
+              "support": 200,
+              "proposal": 0.729559918834829,
+              "final": 0.8084219278486837
+            },
+            {
+              "density": 4.511481108761485,
+              "support": 72,
+              "proposal": 0.7835379859752616,
+              "final": 0.7738087394750387
+            },
+            {
+              "density": 13.426558590726044,
+              "support": 265,
+              "proposal": 0.7836604076399604,
+              "final": 0.8838728799920016
+            }
+          ],
+          "after": [
+            {
+              "density": 1.991236291407414,
+              "support": 50,
+              "proposal": 0.6350311508507772,
+              "final": 0.6390295884452734
+            },
+            {
+              "density": 0.9398918976586427,
+              "support": 15,
+              "proposal": 0.761515020317518,
+              "final": 0.7021603565637003
+            },
+            {
+              "density": 2.482646682813495,
+              "support": 49,
+              "proposal": 0.544113217736216,
+              "final": 0.6695130008043269
+            }
+          ]
+        }
+      ]
+    },
+    "SER": {
+      "original": {
+        "frames": 6,
+        "gt": 13,
+        "real_points": 45404.0,
+        "volume_density_median": 89.22139264181848,
+        "proposal_mean": 0.7502217519364905,
+        "final_mean": 0.7773856100860469,
+        "sequence_equal_proposal": 0.7623283590662039,
+        "sequence_equal_final": 0.7876249100682916,
+        "matches": 13,
+        "unmatched_gt": 0,
+        "unmatched_detection": 33,
+        "recall": {
+          "0.25": 1.0,
+          "0.5": 1.0,
+          "0.7": 0.6923076923076923
+        },
+        "layers": {
+          "vfe": {
+            "occupancy": 0.0011980833830656829,
+            "occupied_norm_mean": 30.37761116027832,
+            "anchor_site_count": 358.6666666666667
+          },
+          "conv1": {
+            "occupancy": 0.0011688618371372514,
+            "occupied_norm_mean": 4.583272298177083,
+            "anchor_site_count": 358.6666666666667
+          },
+          "conv2": {
+            "occupancy": 0.008473768015597441,
+            "occupied_norm_mean": 6.430064042409261,
+            "anchor_site_count": 171.0
+          },
+          "conv3": {
+            "occupancy": 0.03176047585227273,
+            "occupied_norm_mean": 7.465112288792928,
+            "anchor_site_count": 33.833333333333336
+          },
+          "conv4": {
+            "occupancy": 0.08695746527777777,
+            "occupied_norm_mean": 11.645150343577066,
+            "anchor_site_count": 9.0
+          },
+          "conv_out": {
+            "occupancy": 0.12230541087962964,
+            "occupied_norm_mean": 6.049301465352376,
+            "anchor_site_count": 4.5
+          },
+          "height": {
+            "occupancy": 0.15852864583333334,
+            "occupied_norm_mean": 7.551109234491984,
+            "anchor_site_count": 4.5
+          },
+          "bev": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 13.821279525756836,
+            "anchor_site_count": 4.5
+          },
+          "radar_fusion": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 384.9325002034505,
+            "anchor_site_count": 4.5
+          },
+          "dense_input": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 384.9325002034505,
+            "anchor_site_count": 4.5
+          }
+        }
+      },
+      "thinned": {
+        "frames": 6,
+        "gt": 13,
+        "real_points": 9080.333333333334,
+        "volume_density_median": 17.249301643277487,
+        "proposal_mean": 0.5757759167063431,
+        "final_mean": 0.6011313613370934,
+        "sequence_equal_proposal": 0.6137527681694767,
+        "sequence_equal_final": 0.6450628101711913,
+        "matches": 10,
+        "unmatched_gt": 3,
+        "unmatched_detection": 40,
+        "recall": {
+          "0.25": 0.8461538461538461,
+          "0.5": 0.6923076923076923,
+          "0.7": 0.5384615384615384
+        },
+        "layers": {
+          "vfe": {
+            "occupancy": 0.00041354144061053234,
+            "occupied_norm_mean": 26.98662281036377,
+            "anchor_site_count": 180.33333333333334
+          },
+          "conv1": {
+            "occupancy": 0.0004034550640102755,
+            "occupied_norm_mean": 5.257915894190471,
+            "anchor_site_count": 180.33333333333334
+          },
+          "conv2": {
+            "occupancy": 0.004416490988756613,
+            "occupied_norm_mean": 6.538581927617391,
+            "anchor_site_count": 137.66666666666666
+          },
+          "conv3": {
+            "occupancy": 0.021255852798821546,
+            "occupied_norm_mean": 7.134488821029663,
+            "anchor_site_count": 31.666666666666668
+          },
+          "conv4": {
+            "occupancy": 0.06701388888888889,
+            "occupied_norm_mean": 10.878276348114014,
+            "anchor_site_count": 9.0
+          },
+          "conv_out": {
+            "occupancy": 0.09763816550925926,
+            "occupied_norm_mean": 5.47830057144165,
+            "anchor_site_count": 4.5
+          },
+          "height": {
+            "occupancy": 0.13075086805555555,
+            "occupied_norm_mean": 6.735300381978353,
+            "anchor_site_count": 4.5
+          },
+          "bev": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 13.384891351064047,
+            "anchor_site_count": 4.5
+          },
+          "radar_fusion": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 378.592529296875,
+            "anchor_site_count": 4.5
+          },
+          "dense_input": {
+            "occupancy": 1.0,
+            "occupied_norm_mean": 378.592529296875,
+            "anchor_site_count": 4.5
+          }
+        }
+      },
+      "pairs": [
+        {
+          "frame": "Clear/2025_04_14_03_15_38/13",
+          "before": [
+            {
+              "density": 297.8122647598707,
+              "support": 4225,
+              "proposal": 0.8688412894145903,
+              "final": 0.8881783615632084
+            },
+            {
+              "density": 29.0062212514879,
+              "support": 516,
+              "proposal": 0.8054551985069972,
+              "final": 0.8120339865142137
+            },
+            {
+              "density": 3.2116767813832907,
+              "support": 58,
+              "proposal": 0.6501162269557889,
+              "final": 0.6952020973517928
+            }
+          ],
+          "after": [
+            {
+              "density": 61.8180724720489,
+              "support": 877,
+              "proposal": 0.8422934670458584,
+              "final": 0.8639537731876976
+            },
+            {
+              "density": 6.014855957188383,
+              "support": 107,
+              "proposal": 0.707341075030611,
+              "final": 0.7468333907891964
+            },
+            {
+              "density": 0.6091111137106241,
+              "support": 11,
+              "proposal": 0.0,
+              "final": 0.0
+            }
+          ]
+        },
+        {
+          "frame": "Clear/2025_04_14_03_02_53/59",
+          "before": [
+            {
+              "density": 111.49234238511961,
+              "support": 1728,
+              "proposal": 0.8430416157567182,
+              "final": 0.8866764135433293
+            }
+          ],
+          "after": [
+            {
+              "density": 24.195386802326304,
+              "support": 375,
+              "proposal": 0.842314906220278,
+              "final": 0.8734333051008059
+            }
+          ]
+        },
+        {
+          "frame": "Fog/2025_04_16_06_09_59/14",
+          "before": [
+            {
+              "density": 99.12808785476707,
+              "support": 1607,
+              "proposal": 0.803471279400895,
+              "final": 0.813997567948956
+            }
+          ],
+          "after": [
+            {
+              "density": 19.245776857926153,
+              "support": 312,
+              "proposal": 0.7072993952113972,
+              "final": 0.7755877673199251
+            }
+          ]
+        },
+        {
+          "frame": "Heavy_Rain/2025_07_16_15_40_24/88",
+          "before": [
+            {
+              "density": 88.7769281846052,
+              "support": 1798,
+              "proposal": 0.845984703713212,
+              "final": 0.835501012498724
+            },
+            {
+              "density": 79.31469742886988,
+              "support": 1482,
+              "proposal": 0.8197472085259334,
+              "final": 0.8155995210607561
+            },
+            {
+              "density": 6.822906822906822,
+              "support": 361,
+              "proposal": 0.5266634154851184,
+              "final": 0.5801128941532676
+            }
+          ],
+          "after": [
+            {
+              "density": 18.120763428114632,
+              "support": 367,
+              "proposal": 0.8057059288114833,
+              "final": 0.8265919422049433
+            },
+            {
+              "density": 15.252826428628822,
+              "support": 285,
+              "proposal": 0.7586537316529087,
+              "final": 0.8169742552473994
+            },
+            {
+              "density": 1.0773010773010772,
+              "support": 57,
+              "proposal": 0.0,
+              "final": 0.0
+            }
+          ]
+        },
+        {
+          "frame": "Heavy_Snow/2025_02_12_07_54_14/91",
+          "before": [
+            {
+              "density": 65.41737593675877,
+              "support": 1162,
+              "proposal": 0.6779284325278374,
+              "final": 0.6623831737399347
+            },
+            {
+              "density": 1.2095676270261033,
+              "support": 18,
+              "proposal": 0.6740753628762931,
+              "final": 0.6773918005122047
+            }
+          ],
+          "after": [
+            {
+              "density": 12.723172944670813,
+              "support": 226,
+              "proposal": 0.6469025950213293,
+              "final": 0.7010622465342987
+            },
+            {
+              "density": 0.3359910075072509,
+              "support": 5,
+              "proposal": 0.2795660189882115,
+              "final": 0.2956992351812277
+            }
+          ]
+        },
+        {
+          "frame": "Light_Rain/2025_07_16_14_24_33/136",
+          "before": [
+            {
+              "density": 7.964945165629656,
+              "support": 200,
+              "proposal": 0.7287097896074377,
+              "final": 0.79746303451855
+            },
+            {
+              "density": 4.511481108761485,
+              "support": 72,
+              "proposal": 0.7886476358655258,
+              "final": 0.7932648260726326
+            },
+            {
+              "density": 13.426558590726044,
+              "support": 265,
+              "proposal": 0.7202006165380297,
+              "final": 0.8482082416410391
+            }
+          ],
+          "after": [
+            {
+              "density": 1.991236291407414,
+              "support": 50,
+              "proposal": 0.6284843722534649,
+              "final": 0.6098434264661399
+            },
+            {
+              "density": 0.9398918976586427,
+              "support": 15,
+              "proposal": 0.7756103174562728,
+              "final": 0.7110708748686297
+            },
+            {
+              "density": 2.482646682813495,
+              "support": 49,
+              "proposal": 0.49091510949064415,
+              "final": 0.5936574804819529
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "anchor_density_proposal_spearman": {
+    "SE": 0.6571428571428573,
+    "SER": 0.8857142857142858,
+    "dusk_clear_0": 0.7999999999999999,
+    "night_rain_1": -1.0,
+    "night_rain_2": -0.39999999999999997
+  }
+}

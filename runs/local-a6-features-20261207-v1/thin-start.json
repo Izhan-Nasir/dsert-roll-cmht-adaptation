@@ -1,0 +1,10 @@
+{
+  "planned_forwards": 12,
+  "preflight": {
+    "gpu": "NVIDIA GeForce RTX 3080, 8136",
+    "host_available_kib": 15085892
+  },
+  "roster_sha256": "04cb241e66f65fc045e561ed37d22dddd661a7b78ab43512210d4732413c0795",
+  "stage": "thin",
+  "thinning": "sha256(frame key and seed 2026); NumPy MT19937 sample without replacement"
+}

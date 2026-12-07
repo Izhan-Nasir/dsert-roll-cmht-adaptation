@@ -554,3 +554,7 @@ Investigate frozen domain shift on the separate branch. Candidate width calibrat
 ## 2026-12-07 - Close A7 and prepare frozen A6
 
 Retain the negative width-calibration result without tuning the multiplier. Require explicit approval for frozen feature extraction and a separate source thinning diagnostic. No backbone or A5 training is authorized.
+
+## 2026-12-07 - A6 training remains gated
+
+Preserve all frozen and thinning receipts. Conditional feature shifts do not select a backbone objective. Further work needs a separately approved training design.
