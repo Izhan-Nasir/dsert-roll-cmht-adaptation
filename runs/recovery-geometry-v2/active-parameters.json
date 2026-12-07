@@ -1,0 +1,8 @@
+{
+  "lidar.dense_head.heads_list.0.center.1.weight": 1152,
+  "lidar.dense_head.heads_list.0.center.1.bias": 2,
+  "lidar.dense_head.heads_list.0.center_z.1.weight": 576,
+  "lidar.dense_head.heads_list.0.center_z.1.bias": 1,
+  "lidar.dense_head.heads_list.0.hm.1.weight": 1728,
+  "lidar.dense_head.heads_list.0.hm.1.bias": 3
+}

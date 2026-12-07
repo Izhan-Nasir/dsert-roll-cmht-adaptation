@@ -1,5 +1,7 @@
 # Project progress
 
+**Geometry v2 saved.** Kaggle published the trained state, all validation predictions, training-sample predictions and six active tensors (3,462 parameters). Its [capacity census](runs/recovery-geometry-v2/capacity-inventory.json) identifies 12,322,507 existing parameters (10.1243% of 121,712,405) in the closest audited cumulative proposal/LiDAR block set. This is a candidate for subsequent training. Geometry AP awaits the paired CPU scorer.
+
 **Heatmap rotations and LiDAR review.** Combining the three saved rotations with night_rain_2, common-region Vehicle AP improved on three of four drives. The equal-drive mean change was +0.2101 AP points. LiDAR Alignment v2 saved six overlays and its [audit](runs/lidar-alignment-v2/alignment-audit.json). The three validation misses had 22, 22 and 32 returns inside their native labels. Their native and scored boxes coincide (zero roll and pitch); the closest-overlap proposals lie forward of one label and behind the other two. These examples support investigating center placement, while temporal alignment remains unresolved. The owner reported interactive Geometry completion; a published prediction folder is needed for scoring.
 
 **Primary metric confirmed.** The collaborator withdrew the release-settings rescore. LiDAR Alignment v2 was verified running; Geometry is running interactively per the owner. The [common-region geometry scorer](https://www.kaggle.com/code/izhannasir/cmht-geometry-development-ap) is prepared for the saved output.
