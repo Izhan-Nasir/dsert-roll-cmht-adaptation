@@ -1,0 +1,526 @@
+{
+  "diagnostics": {
+    "dusk_clear_0": {
+      "A3": {
+        "common_matches": 1332,
+        "detections": 33535,
+        "fn": 357,
+        "fp": 32198,
+        "fp_score_sum": 1238.3524887349631,
+        "gain_matches": 5,
+        "gt": 1694,
+        "lost_matches": 0,
+        "matched_center_error_m_sum": 334.63347938656807,
+        "matched_despite_top100_miss": 44,
+        "matched_iou_sum": 969.2227766833146,
+        "matched_score_sum": 586.4401501398534,
+        "paired_iou_delta_sum": 2.7525895088495638,
+        "paired_score_delta_sum": -228.37713584303856,
+        "proposal_miss": 398,
+        "reached_and_matched": 1293,
+        "reached_but_unmatched": 3
+      },
+      "A4": {
+        "common_matches": 1332,
+        "detections": 33544,
+        "fn": 361,
+        "fp": 32211,
+        "fp_score_sum": 1874.3488932343898,
+        "gain_matches": 1,
+        "gt": 1694,
+        "lost_matches": 0,
+        "matched_center_error_m_sum": 330.11580108478665,
+        "matched_despite_top100_miss": 42,
+        "matched_iou_sum": 965.6451135399672,
+        "matched_score_sum": 743.301000026986,
+        "paired_iou_delta_sum": 1.1995697235037774,
+        "paired_score_delta_sum": -71.33643804863095,
+        "proposal_miss": 398,
+        "reached_and_matched": 1291,
+        "reached_but_unmatched": 5
+      },
+      "Frozen": {
+        "detections": 33531,
+        "fn": 362,
+        "fp": 32199,
+        "fp_score_sum": 2369.2058435450017,
+        "gt": 1694,
+        "matched_center_error_m_sum": 327.67473599128425,
+        "matched_despite_top100_miss": 41,
+        "matched_iou_sum": 963.9437627732484,
+        "matched_score_sum": 814.4343488831073,
+        "proposal_miss": 398,
+        "reached_and_matched": 1291,
+        "reached_but_unmatched": 5
+      },
+      "strata": {
+        "0 points": {
+          "A3": {
+            "gt": 1,
+            "matched": 0,
+            "proposal_miss": 1
+          },
+          "A4": {
+            "gt": 1,
+            "matched": 0,
+            "proposal_miss": 1
+          },
+          "Frozen": {
+            "gt": 1,
+            "matched": 0,
+            "proposal_miss": 1
+          }
+        },
+        "0\u201320m": {
+          "A3": {
+            "gt": 953,
+            "matched": 936,
+            "proposal_miss": 36
+          },
+          "A4": {
+            "gt": 953,
+            "matched": 934,
+            "proposal_miss": 36
+          },
+          "Frozen": {
+            "gt": 953,
+            "matched": 933,
+            "proposal_miss": 36
+          }
+        },
+        "20\u201340m": {
+          "A3": {
+            "gt": 721,
+            "matched": 400,
+            "proposal_miss": 343
+          },
+          "A4": {
+            "gt": 721,
+            "matched": 398,
+            "proposal_miss": 343
+          },
+          "Frozen": {
+            "gt": 721,
+            "matched": 398,
+            "proposal_miss": 343
+          }
+        },
+        "40\u201370m": {
+          "A3": {
+            "gt": 20,
+            "matched": 1,
+            "proposal_miss": 19
+          },
+          "A4": {
+            "gt": 20,
+            "matched": 1,
+            "proposal_miss": 19
+          },
+          "Frozen": {
+            "gt": 20,
+            "matched": 1,
+            "proposal_miss": 19
+          }
+        },
+        "5+ points": {
+          "A3": {
+            "gt": 1693,
+            "matched": 1337,
+            "proposal_miss": 397
+          },
+          "A4": {
+            "gt": 1693,
+            "matched": 1333,
+            "proposal_miss": 397
+          },
+          "Frozen": {
+            "gt": 1693,
+            "matched": 1332,
+            "proposal_miss": 397
+          }
+        }
+      }
+    },
+    "night_rain_0": {
+      "A3": {
+        "common_matches": 2070,
+        "detections": 30085,
+        "fn": 724,
+        "fp": 27917,
+        "fp_score_sum": 2428.6972670165705,
+        "gain_matches": 98,
+        "gt": 2892,
+        "lost_matches": 4,
+        "matched_center_error_m_sum": 427.1752215400338,
+        "matched_despite_top100_miss": 328,
+        "matched_iou_sum": 1419.3633538278748,
+        "matched_score_sum": 964.1945461155847,
+        "paired_iou_delta_sum": 44.21259260682509,
+        "paired_score_delta_sum": -321.78372181300074,
+        "proposal_miss": 948,
+        "reached_and_matched": 1840,
+        "reached_but_unmatched": 104
+      },
+      "A4": {
+        "common_matches": 2072,
+        "detections": 30235,
+        "fn": 805,
+        "fp": 28148,
+        "fp_score_sum": 3529.7483706068597,
+        "gain_matches": 15,
+        "gt": 2892,
+        "lost_matches": 2,
+        "matched_center_error_m_sum": 414.26179001666605,
+        "matched_despite_top100_miss": 302,
+        "matched_iou_sum": 1341.5950005928662,
+        "matched_score_sum": 1161.7041264027357,
+        "paired_iou_delta_sum": 7.705520024938247,
+        "paired_score_delta_sum": -106.00366423651576,
+        "proposal_miss": 948,
+        "reached_and_matched": 1785,
+        "reached_but_unmatched": 159
+      },
+      "Frozen": {
+        "detections": 30282,
+        "fn": 818,
+        "fp": 28208,
+        "fp_score_sum": 4286.16529926256,
+        "gt": 2892,
+        "matched_center_error_m_sum": 414.0870310058817,
+        "matched_despite_top100_miss": 296,
+        "matched_iou_sum": 1327.3728262935895,
+        "matched_score_sum": 1263.8900262601674,
+        "proposal_miss": 948,
+        "reached_and_matched": 1778,
+        "reached_but_unmatched": 166
+      },
+      "strata": {
+        "0 points": {
+          "A3": {
+            "gt": 92,
+            "matched": 0,
+            "proposal_miss": 92
+          },
+          "A4": {
+            "gt": 92,
+            "matched": 0,
+            "proposal_miss": 92
+          },
+          "Frozen": {
+            "gt": 92,
+            "matched": 0,
+            "proposal_miss": 92
+          }
+        },
+        "0\u201320m": {
+          "A3": {
+            "gt": 2574,
+            "matched": 1981,
+            "proposal_miss": 783
+          },
+          "A4": {
+            "gt": 2574,
+            "matched": 1909,
+            "proposal_miss": 783
+          },
+          "Frozen": {
+            "gt": 2574,
+            "matched": 1897,
+            "proposal_miss": 783
+          }
+        },
+        "1\u20134 points": {
+          "A3": {
+            "gt": 35,
+            "matched": 1,
+            "proposal_miss": 34
+          },
+          "A4": {
+            "gt": 35,
+            "matched": 1,
+            "proposal_miss": 34
+          },
+          "Frozen": {
+            "gt": 35,
+            "matched": 1,
+            "proposal_miss": 34
+          }
+        },
+        "20\u201340m": {
+          "A3": {
+            "gt": 318,
+            "matched": 187,
+            "proposal_miss": 165
+          },
+          "A4": {
+            "gt": 318,
+            "matched": 178,
+            "proposal_miss": 165
+          },
+          "Frozen": {
+            "gt": 318,
+            "matched": 177,
+            "proposal_miss": 165
+          }
+        },
+        "5+ points": {
+          "A3": {
+            "gt": 2765,
+            "matched": 2167,
+            "proposal_miss": 822
+          },
+          "A4": {
+            "gt": 2765,
+            "matched": 2086,
+            "proposal_miss": 822
+          },
+          "Frozen": {
+            "gt": 2765,
+            "matched": 2073,
+            "proposal_miss": 822
+          }
+        }
+      }
+    },
+    "night_rain_1": {
+      "A3": {
+        "common_matches": 1375,
+        "detections": 14337,
+        "fn": 152,
+        "fp": 12947,
+        "fp_score_sum": 1050.4494129612576,
+        "gain_matches": 15,
+        "gt": 1542,
+        "lost_matches": 1,
+        "matched_center_error_m_sum": 337.0383202424273,
+        "matched_despite_top100_miss": 73,
+        "matched_iou_sum": 974.1306571386497,
+        "matched_score_sum": 543.8530337195843,
+        "paired_iou_delta_sum": 21.199080183434358,
+        "paired_score_delta_sum": -264.1439196318388,
+        "proposal_miss": 214,
+        "reached_and_matched": 1317,
+        "reached_but_unmatched": 11
+      },
+      "A4": {
+        "common_matches": 1376,
+        "detections": 14327,
+        "fn": 164,
+        "fp": 12949,
+        "fp_score_sum": 1697.1715107080527,
+        "gain_matches": 2,
+        "gt": 1542,
+        "lost_matches": 0,
+        "matched_center_error_m_sum": 336.9772653952241,
+        "matched_despite_top100_miss": 60,
+        "matched_iou_sum": 950.5867250025981,
+        "matched_score_sum": 727.2495480757207,
+        "paired_iou_delta_sum": 3.7491578975963744,
+        "paired_score_delta_sum": -78.6730193849653,
+        "proposal_miss": 214,
+        "reached_and_matched": 1318,
+        "reached_but_unmatched": 10
+      },
+      "Frozen": {
+        "detections": 14305,
+        "fn": 166,
+        "fp": 12929,
+        "fp_score_sum": 2162.9769973393995,
+        "gt": 1542,
+        "matched_center_error_m_sum": 336.48780898563564,
+        "matched_despite_top100_miss": 58,
+        "matched_iou_sum": 945.835036679678,
+        "matched_score_sum": 805.562472935766,
+        "proposal_miss": 214,
+        "reached_and_matched": 1318,
+        "reached_but_unmatched": 10
+      },
+      "strata": {
+        "0\u201320m": {
+          "A3": {
+            "gt": 1494,
+            "matched": 1352,
+            "proposal_miss": 198
+          },
+          "A4": {
+            "gt": 1494,
+            "matched": 1342,
+            "proposal_miss": 198
+          },
+          "Frozen": {
+            "gt": 1494,
+            "matched": 1340,
+            "proposal_miss": 198
+          }
+        },
+        "20\u201340m": {
+          "A3": {
+            "gt": 48,
+            "matched": 38,
+            "proposal_miss": 16
+          },
+          "A4": {
+            "gt": 48,
+            "matched": 36,
+            "proposal_miss": 16
+          },
+          "Frozen": {
+            "gt": 48,
+            "matched": 36,
+            "proposal_miss": 16
+          }
+        },
+        "5+ points": {
+          "A3": {
+            "gt": 1542,
+            "matched": 1390,
+            "proposal_miss": 214
+          },
+          "A4": {
+            "gt": 1542,
+            "matched": 1378,
+            "proposal_miss": 214
+          },
+          "Frozen": {
+            "gt": 1542,
+            "matched": 1376,
+            "proposal_miss": 214
+          }
+        }
+      }
+    },
+    "night_rain_2": {
+      "A3": {
+        "common_matches": 425,
+        "detections": 3370,
+        "fn": 94,
+        "fp": 2944,
+        "fp_score_sum": 208.2218255463231,
+        "gain_matches": 1,
+        "gt": 520,
+        "lost_matches": 1,
+        "matched_center_error_m_sum": 99.85960953682661,
+        "matched_despite_top100_miss": 21,
+        "matched_iou_sum": 299.83313750884116,
+        "matched_score_sum": 121.11658016499132,
+        "paired_iou_delta_sum": 4.868683263557364,
+        "paired_score_delta_sum": -82.81506311893463,
+        "proposal_miss": 114,
+        "reached_and_matched": 405,
+        "reached_but_unmatched": 1
+      },
+      "A4": {
+        "common_matches": 426,
+        "detections": 3362,
+        "fn": 94,
+        "fp": 2936,
+        "fp_score_sum": 335.0891702703666,
+        "gain_matches": 0,
+        "gt": 520,
+        "lost_matches": 0,
+        "matched_center_error_m_sum": 101.44526225049049,
+        "matched_despite_top100_miss": 21,
+        "matched_iou_sum": 296.1941392244272,
+        "matched_score_sum": 176.1965462639928,
+        "paired_iou_delta_sum": 1.231756440018947,
+        "paired_score_delta_sum": -27.692706337198615,
+        "proposal_miss": 114,
+        "reached_and_matched": 405,
+        "reached_but_unmatched": 1
+      },
+      "Frozen": {
+        "detections": 3374,
+        "fn": 94,
+        "fp": 2948,
+        "fp_score_sum": 435.0825692266808,
+        "gt": 520,
+        "matched_center_error_m_sum": 102.71085970941931,
+        "matched_despite_top100_miss": 21,
+        "matched_iou_sum": 294.9623827844083,
+        "matched_score_sum": 203.88925256207585,
+        "proposal_miss": 114,
+        "reached_and_matched": 405,
+        "reached_but_unmatched": 1
+      },
+      "strata": {
+        "0\u201320m": {
+          "A3": {
+            "gt": 379,
+            "matched": 329,
+            "proposal_miss": 61
+          },
+          "A4": {
+            "gt": 379,
+            "matched": 328,
+            "proposal_miss": 61
+          },
+          "Frozen": {
+            "gt": 379,
+            "matched": 328,
+            "proposal_miss": 61
+          }
+        },
+        "20\u201340m": {
+          "A3": {
+            "gt": 141,
+            "matched": 97,
+            "proposal_miss": 53
+          },
+          "A4": {
+            "gt": 141,
+            "matched": 98,
+            "proposal_miss": 53
+          },
+          "Frozen": {
+            "gt": 141,
+            "matched": 98,
+            "proposal_miss": 53
+          }
+        },
+        "5+ points": {
+          "A3": {
+            "gt": 520,
+            "matched": 426,
+            "proposal_miss": 114
+          },
+          "A4": {
+            "gt": 520,
+            "matched": 426,
+            "proposal_miss": 114
+          },
+          "Frozen": {
+            "gt": 520,
+            "matched": 426,
+            "proposal_miss": 114
+          }
+        }
+      }
+    }
+  },
+  "selection": {
+    "dusk_clear_0": {
+      "failed-refinement-example": 129,
+      "neutral": 2459,
+      "proposal-miss": 90,
+      "successful-refinement": 90
+    },
+    "night_rain_0": {
+      "failed-refinement-example": 315,
+      "neutral": 1879,
+      "proposal-miss": 0,
+      "successful-refinement": 0
+    },
+    "night_rain_1": {
+      "failed-refinement-example": 662,
+      "neutral": 953,
+      "proposal-miss": 22,
+      "successful-refinement": 0
+    },
+    "night_rain_2": {
+      "failed-refinement-example": 24,
+      "neutral": 326,
+      "proposal-miss": 0,
+      "successful-refinement": 11
+    }
+  }
+}

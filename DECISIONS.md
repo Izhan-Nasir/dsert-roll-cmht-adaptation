@@ -501,3 +501,10 @@ Keep the scoring contract and scientific limitations unchanged.
 
 [Approval and exact scope](runs/local-m4-recovery-final-20261206-v1/approval.json) ·
 [Measurement and limitations](runs/local-m4-recovery-final-20261206-v1/README.md)
+
+## 2026-12-07 - Original study findings preserved
+
+Retain negative A3 and A4 recovery as the primary findings. Use the
+prespecified frozen qualitative examples and disclose the supplemental
+earliest failed-refinement example and fixed-cutoff exploratory matcher.
+Keep renderings in private storage and preserve all immutable prior seals.

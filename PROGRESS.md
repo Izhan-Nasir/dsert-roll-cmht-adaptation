@@ -727,3 +727,12 @@ All results preserve the 682 documented proposal tolerance misses.
 
 [Final tables](runs/local-m4-recovery-final-20261206-v1/tables.md) ·
 [Execution and seal record](runs/local-m4-recovery-final-20261206-v1/README.md)
+
+## 2026-12-07 - Original study packaged at M5
+
+Reopened the four evidence sets and reconciled the final sealed values.
+Generated 14 synchronized private scene comparisons in PNG and PDF,
+two quantitative panels, and the reproduction and verification records.
+No new model execution or bootstrap scoring was needed.
+
+[M5 closure](runs/local-m5-final-20261206-v1/README.md)

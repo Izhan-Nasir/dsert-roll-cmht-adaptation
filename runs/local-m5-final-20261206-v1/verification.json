@@ -1,0 +1,92 @@
+{
+  "adapted_predictions": 17992,
+  "adapted_seal_sha256": "e2cccce3046584fa277084aa069f6924bfd2ded1957d7e1273e6712e43a9f1d3",
+  "checkpoints": 32,
+  "detector_revision": "158d3e1dce94ce804405ffbc2291351231431541",
+  "exclusions": 17,
+  "folds": [
+    {
+      "holdout": "dusk_clear_0",
+      "train": [
+        "night_rain_0",
+        "night_rain_1",
+        "night_rain_2"
+      ]
+    },
+    {
+      "holdout": "night_rain_0",
+      "train": [
+        "dusk_clear_0",
+        "night_rain_1",
+        "night_rain_2"
+      ]
+    },
+    {
+      "holdout": "night_rain_1",
+      "train": [
+        "dusk_clear_0",
+        "night_rain_0",
+        "night_rain_2"
+      ]
+    },
+    {
+      "holdout": "night_rain_2",
+      "train": [
+        "dusk_clear_0",
+        "night_rain_0",
+        "night_rain_1"
+      ]
+    }
+  ],
+  "frozen_predictions": 10052,
+  "m3_manifest_sha256": "d56de18b5827074fcc9ba25a64854a1aa70488173423e4fee195e37d61953e2f",
+  "pretrained_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034",
+  "reconciled_values": [
+    86.9175136089325,
+    59.13446620106697,
+    27.783047407865524,
+    57.726357877254486,
+    58.35128054022789,
+    -1.4081083238124847,
+    -0.7831856608390808,
+    -5.068228488908823,
+    -2.818933608475782,
+    -0.6249226629734039,
+    -1.413880828768015,
+    0.15128213912248603,
+    3.0401498079299927
+  ],
+  "recovery_manifest_sha256": "d8ea1dc0537a3b758302ffb1c64370025e09d08abbdc377dd79dd893f59f1a5f",
+  "shard_receipt_hashes": [
+    "244f2a95ba945fe98d5087c18278dd4085c68d70c9081403efa7d2998f012e77",
+    "4d5e3c73b5d63b7e8a4a0bb0080bb8be447881d34835fe8f453715b574784f16",
+    "81eff8b253a8b2a64d9889aa8c355d081416c75ede26ad0100a491caac2ac832",
+    "a3e6a6df3356f03f4e29412d0b97bea4d0f50a98c2361f420322472a388a01a3",
+    "a52d59d9ed717667b0caee53d0763c32d247f87e923a275b67d9821b79bdf48f",
+    "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+    "e4c52c21e0ab4a44cac79988fae1566820f09203f295563be1a159a816575325",
+    "f2795e46a6130540dd4b819d52de6c637cd50c630dd441bff5fa0ca359f15a70",
+    "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f"
+  ],
+  "status": "PASS",
+  "strict_misses": {
+    "A3": 326,
+    "A4": 356
+  },
+  "target_manifest_hashes": {
+    "dusk_clear_0": "15f21c0134a3a369604a15d41e81a05ac44c98647e84e2f791bc9deb1740b577",
+    "night_rain_0": "c3c25604f3b5e21e073797b823e6b89fb51aeb72d0ffbbf8c57512c37289c6d2",
+    "night_rain_1": "1ce4337174a6939d5252db30936b2854dbe9705efa844442ae9e3d166a91e6af",
+    "night_rain_2": "4c832cc624cd589f13d7b95afe65bbda89531325b0ab3917a5e0024f28b50724"
+  },
+  "training_receipts": {
+    "A3-dusk_clear_0": "705fbae41c77974a75d88efa11f8be6d8401f5570e7bd8efea440628bbc5a9f2",
+    "A3-night_rain_0": "c662cc157d157e573956be7c70df07feaf8421b28dc4e7be89a556543227ca61",
+    "A3-night_rain_1": "cc7e363ff060ab88f755fd2615d6f428b2e3ee65fdd5f7b557ab178c84cd0e18",
+    "A3-night_rain_2": "1daa5cbbf0bbc90661a20ac8980f89840e062aa89d85e79f6f311fae9c8a867c",
+    "A4-dusk_clear_0": "a6606edf23db41dd550b00baabe941f1a6680bba7c69a12f5742e444315bded0",
+    "A4-night_rain_0": "31c7ffd3b0397925272d3a22c24d6d13ccd314a9d84d931895a3c39cd7de25a2",
+    "A4-night_rain_1": "bcc50f364f1be5e1ba1791bbc6b9db9e1b0727c8256f19882d74d79bf14ad21e",
+    "A4-night_rain_2": "832b5f74bc1872c8c1515985e93c744dc1013088577bb17d242c9d027e2e1eb2"
+  }
+}
