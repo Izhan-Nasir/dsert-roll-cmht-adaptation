@@ -1,0 +1,38 @@
+{
+  "notebook": "izhannasir/cmht-recovery-diagnostics",
+  "version": 2,
+  "script_version_id": "379397456",
+  "scope": "Frozen development validation windows only",
+  "drives": {
+    "dusk_clear_0": {
+      "tp": 218,
+      "score_ge_0.5_tp": 206,
+      "fp": 5817,
+      "detected": 218,
+      "gt": 226,
+      "proposal_hits": 215,
+      "score_ge_0.5_fp": 131,
+      "miss_without_proposal": 7,
+      "miss_near_final_box": 1
+    },
+    "night_rain_0": {
+      "fp": 3635,
+      "score_ge_0.5_fp": 73,
+      "miss_without_proposal": 150,
+      "gt": 150,
+      "proposal_hits": 0
+    },
+    "night_rain_1": {
+      "tp": 200,
+      "score_ge_0.5_tp": 147,
+      "fp": 3072,
+      "detected": 200,
+      "gt": 251,
+      "proposal_hits": 195,
+      "miss_without_proposal": 43,
+      "score_ge_0.5_fp": 160,
+      "miss_without_near_final_box": 1,
+      "miss_near_final_box": 7
+    }
+  }
+}
