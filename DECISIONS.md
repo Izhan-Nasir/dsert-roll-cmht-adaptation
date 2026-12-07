@@ -1,6 +1,6 @@
 # Decisions and proposed study
 
-**Primary scoring for new experiments.** Follow the original paper and pinned dataset evaluation entry. Earlier project results used an additional ±35° azimuth mask, strict 70 m horizontal-radius cutoff and forced Level-1 population. Preserve them as historical transfer-study results. Use the released evaluator on matched predictions and document the CMHT difficulty fallback. [Metric audit](METRIC_AUDIT.md) · [Experiment plan](FIXED_ARCHITECTURE_EXPERIMENT.md)
+**Primary scoring for new experiments.** Retain the original common-region Vehicle AP for frozen, heatmap, geometry and larger fits. It provides matched spatial and difficulty eligibility across source and target. The collaborator withdrew the release-settings audit run. Report this as a transfer-study metric and disclose its differences from the original benchmark. [Metric definition comparison](METRIC_AUDIT.md)
 
 **Permanent fixed-architecture requirement.** All future adaptation fits use the existing DSERT-RoLL detector with the same study input handling as the frozen baseline. Preserve its modules, connections, forward computation, parameter names, shapes and total parameter count. Select existing checkpoint weights and biases for the optimizer. Verify the module and tensor inventories against the frozen model and audit the active tensors before each new recipe.
 

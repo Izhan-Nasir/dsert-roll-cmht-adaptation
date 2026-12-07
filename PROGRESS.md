@@ -1,5 +1,7 @@
 # Project progress
 
+**Primary metric confirmed.** The collaborator withdrew the release-settings rescore. LiDAR Alignment v2 was verified running; Geometry is running interactively per the owner. The [common-region geometry scorer](https://www.kaggle.com/code/izhannasir/cmht-geometry-development-ap) is prepared for the saved output.
+
 **Geometry, alignment, metric and capacity implementation.** Four private Kaggle notebooks were submitted. The geometry fit writes predictions separately from scoring and also writes a 10% capacity inventory. The alignment job reads actual LiDAR and labels on CPU. The standalone capacity notebook adds gradient probes. The release-metric notebook compares saved prediction pairs on CPU. Initial submissions omitted private inputs; owner attachment was requested for geometry, alignment and rescoring. See the [execution plan](FIXED_ARCHITECTURE_EXPERIMENT.md) and [metric audit](METRIC_AUDIT.md).
 
 **Completed heatmap rotations v2, historical transfer-study scoring.** Signed held-out changes were −0.0655 points on dusk_clear_0, +0.0767 on night_rain_0 and +0.3188 on night_rain_1. New primary scores require the release evaluator. [Original small receipts](runs/heatmap-rotations-v2)

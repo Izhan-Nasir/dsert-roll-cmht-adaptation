@@ -1,6 +1,6 @@
 # Recovering Vehicle AP on CMHT
 
-**Active implementation.** The [geometry, alignment and parameter-inventory plan](FIXED_ARCHITECTURE_EXPERIMENT.md) uses the pinned release evaluator for all new primary comparisons. Historical common-region AP values below retain their original definition.
+**Active implementation.** The [geometry, alignment and parameter-inventory plan](FIXED_ARCHITECTURE_EXPERIMENT.md) uses the same common-region Vehicle AP as the completed adaptation experiments. The optional release-settings rescore has been withdrawn.
 
 **Architecture constraint for future fits.** Follow the [fixed-architecture decision](DECISIONS.md). The proposed center and height trial would unfreeze existing output convolutions. Any capacity comparison would unfreeze additional existing weights within the same detector. This constraint supersedes the earlier option below to refit A4 using rank-four factors.
 

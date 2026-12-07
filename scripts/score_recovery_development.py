@@ -11,7 +11,7 @@ from upstream_eval import WaymoDetectionMetricsEstimator
 from waymo_vehicle_eval import evaluate
 
 
-def score(frozen, split, folder):
+def score(frozen, split, folder, output=None):
     manifest = json.loads(split.read_text())
     result = {"split_sha256": hashlib.sha256(split.read_bytes()).hexdigest(), "scores": {}}
     estimator = WaymoDetectionMetricsEstimator(iou_overrides={"Vehicle": 0.50})
@@ -43,7 +43,8 @@ def score(frozen, split, folder):
     if len(gains) != 3 or None in gains:
         raise ValueError("All three validation AP gains required for selection")
     result["mean_validation_gain_points"] = sum(gains)/3
-    (folder/"development-ap.json").write_text(json.dumps(result, indent=2))
+    path = output if output is not None else folder/"development-ap.json"
+    path.write_text(json.dumps(result, indent=2))
     print("DEVELOPMENT_AP", json.dumps(result), flush=True)
 
 
