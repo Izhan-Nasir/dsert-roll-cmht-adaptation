@@ -1,0 +1,18 @@
+{
+  "seed": 2026,
+  "drive": "night_rain_2",
+  "primary_width": 100,
+  "recovery_points": 0.510406494140625,
+  "frame_count": 647,
+  "widths": {
+    "100": {
+      "blocks": 8,
+      "valid": 1000,
+      "replicates": 1000,
+      "ci95": [
+        -0.10532490909099579,
+        1.2861783802509308
+      ]
+    }
+  }
+}
