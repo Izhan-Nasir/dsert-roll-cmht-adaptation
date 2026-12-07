@@ -1,0 +1,113 @@
+{
+  "drive": "night_rain_0",
+  "eligible_case_frames": {
+    "validation_missed": 150,
+    "train_detected": 659
+  },
+  "selection": "First, middle and last eligible case frames in each pool",
+  "interpretation": "Descriptive point support; counts depend on visibility, range and ground returns. Training-window controls differ in time. Same-frame overlays alone cannot verify synchronization.",
+  "examples": [
+    {
+      "group": "validation_missed",
+      "frame": 3715,
+      "label_index": 0,
+      "label_type": "Car",
+      "horizontal_range_m": 24.261762779875372,
+      "best_final_vehicle_iou": 0.03241979865654323,
+      "native_roll_pitch_rad": [
+        0.0,
+        0.0
+      ],
+      "points_inside_native": 22,
+      "points_inside_upright": 22,
+      "finite_lidar_points": 54523,
+      "figure": "validation_missed-3715.png",
+      "best_proposal_iou": 0.032617590526076365
+    },
+    {
+      "group": "validation_missed",
+      "frame": 4375,
+      "label_index": 0,
+      "label_type": "Car",
+      "horizontal_range_m": 11.080268322837036,
+      "best_final_vehicle_iou": 0.013848035412815417,
+      "native_roll_pitch_rad": [
+        0.0,
+        0.0
+      ],
+      "points_inside_native": 22,
+      "points_inside_upright": 22,
+      "finite_lidar_points": 46866,
+      "figure": "validation_missed-4375.png",
+      "best_proposal_iou": 0.09661245954550855
+    },
+    {
+      "group": "validation_missed",
+      "frame": 4530,
+      "label_index": 0,
+      "label_type": "Car",
+      "horizontal_range_m": 18.145551560286986,
+      "best_final_vehicle_iou": 0.00846090655417061,
+      "native_roll_pitch_rad": [
+        0.0,
+        0.0
+      ],
+      "points_inside_native": 32,
+      "points_inside_upright": 32,
+      "finite_lidar_points": 50604,
+      "figure": "validation_missed-4530.png",
+      "best_proposal_iou": 0.000606058007094599
+    },
+    {
+      "group": "train_detected",
+      "frame": 21,
+      "label_index": 2,
+      "label_type": "Van",
+      "horizontal_range_m": 16.41594524944861,
+      "best_final_vehicle_iou": 0.6046248743000162,
+      "native_roll_pitch_rad": [
+        0.0,
+        0.0
+      ],
+      "points_inside_native": 159,
+      "points_inside_upright": 159,
+      "finite_lidar_points": 52555,
+      "figure": "train_detected-21.png",
+      "best_proposal_iou": 0.5545300716428848
+    },
+    {
+      "group": "train_detected",
+      "frame": 848,
+      "label_index": 0,
+      "label_type": "Car",
+      "horizontal_range_m": 9.92207057374961,
+      "best_final_vehicle_iou": 0.682132291200341,
+      "native_roll_pitch_rad": [
+        0.0,
+        0.0
+      ],
+      "points_inside_native": 501,
+      "points_inside_upright": 501,
+      "finite_lidar_points": 59570,
+      "figure": "train_detected-848.png",
+      "best_proposal_iou": 0.6678333793536658
+    },
+    {
+      "group": "train_detected",
+      "frame": 2632,
+      "label_index": 0,
+      "label_type": "Car",
+      "horizontal_range_m": 13.159689666884892,
+      "best_final_vehicle_iou": 0.5355466411209069,
+      "native_roll_pitch_rad": [
+        0.0,
+        0.0
+      ],
+      "points_inside_native": 2,
+      "points_inside_upright": 2,
+      "finite_lidar_points": 56118,
+      "figure": "train_detected-2632.png",
+      "best_proposal_iou": 0.4905059389969053
+    }
+  ]
+}
