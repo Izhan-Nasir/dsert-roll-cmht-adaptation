@@ -767,3 +767,7 @@ No backward, weight updates, or restoration ran. See the preserved trace.
 ## 2026-12-07 - A5 phase-aware retry completed
 
 Eight supervised updates and fresh checkpoint recovery passed. Fixed-frame localization changed in both directions. See the retry receipts.
+
+## 2026-12-07 - A5 fixed nine-frame diagnostic complete
+
+Completed 32 updates and 146 forwards. Proposal localization improved while AP and matches stayed flat and false positives increased. Both checkpoints restored.

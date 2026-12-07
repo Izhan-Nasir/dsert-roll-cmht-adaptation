@@ -1,0 +1,10 @@
+{
+  "scope": "a5_fixed_nine",
+  "limits": {
+    "updates": 32,
+    "forwards": 146,
+    "seconds": 300
+  },
+  "roster_sha256": "63448fba58d191415f006113c6b07a04c74e80e9a85fb53894d4cebff9b47873",
+  "authority": "Sameer, scoped controlled tiny-set authorization"
+}

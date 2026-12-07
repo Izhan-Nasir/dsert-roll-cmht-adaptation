@@ -1,0 +1,225 @@
+[
+  {
+    "density": [],
+    "dimensions": [],
+    "distances": [],
+    "drive": "dusk_clear_0",
+    "eligible_gt": 0,
+    "frame": 2953,
+    "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+    "roi_seed": 2026,
+    "shard": 4,
+    "stratum": 0,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "9d3951c3c799d6b7551fc2e1cb82481371cece23b6756af7d4c835f7e313a233",
+      "rectified_crop_RGB_L": "c0fec34095bcdb15a798a34a88c86d61864d4c4a968ee5c927f58015f1348f77",
+      "rectified_THERMAL_L": "6be0d554ffbd22fdb34a4f6433bca303fc0b8b296861c1d443f13c0b6789e9ab",
+      "RADAR_Tilted": "681de51cc9bfdc9b2c7bea499bf1ec37f618a3f3075365912bbc09af551d0828"
+    }
+  },
+  {
+    "density": [
+      2526,
+      207
+    ],
+    "dimensions": [
+      [
+        5.864029884338379,
+        1.9712122678756714,
+        1.6243207454681396
+      ],
+      [
+        5.584177017211914,
+        2.6599605083465576,
+        4.61290168762207
+      ]
+    ],
+    "distances": [
+      6.101281642913818,
+      26.227685928344727
+    ],
+    "drive": "dusk_clear_0",
+    "eligible_gt": 2,
+    "frame": 3258,
+    "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+    "roi_seed": 2026,
+    "shard": 4,
+    "stratum": 1,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "862d944b27de0e5e43238c9c76d171902f23f9acaff41f9d5e91951548f1b95a",
+      "rectified_crop_RGB_L": "7454f20a6737b2e3ef2760b76308d07eca97c1c68b0a6c7431c2b5462804cbec",
+      "rectified_THERMAL_L": "2901fbb497015282ea7e98583c3882666c5acd27ec56aa33b62fc2aa9df9dfa2",
+      "RADAR_Tilted": "7ffdc9d56a19711a757a30120cca8b76372653e49f33bcc7d516426528ccbba5"
+    }
+  },
+  {
+    "density": [
+      214
+    ],
+    "dimensions": [
+      [
+        5.584177017211914,
+        2.6599605083465576,
+        4.61290168762207
+      ]
+    ],
+    "distances": [
+      26.56789207458496
+    ],
+    "drive": "dusk_clear_0",
+    "eligible_gt": 1,
+    "frame": 3248,
+    "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+    "roi_seed": 2026,
+    "shard": 4,
+    "stratum": 2,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "b6f33a4092617a9860383f7e1bdf3b47316f3d9bbc13a1347a0cc389d5bcf98e",
+      "rectified_crop_RGB_L": "f0af4d00418e77c689175a49b5c91bba74a9313e6e81f075d841253d976d3d77",
+      "rectified_THERMAL_L": "ffa60419cba67a8e7371ccabb7d54357d30abc105b1c0c9495ce9e073ccd5e6c",
+      "RADAR_Tilted": "1122c2dc2f5b369c521f9954da35f35fc38780826d22b02a00caa583aa8183a1"
+    }
+  },
+  {
+    "density": [],
+    "dimensions": [],
+    "distances": [],
+    "drive": "night_rain_1",
+    "eligible_gt": 0,
+    "frame": 1002,
+    "input_receipt_sha256": "4d5e3c73b5d63b7e8a4a0bb0080bb8be447881d34835fe8f453715b574784f16",
+    "roi_seed": 2026,
+    "shard": 9,
+    "stratum": 0,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "5cb30f621ec99b433382ba92933db765da7d03e0a3ce01fdc6141e9e80c2cece",
+      "rectified_crop_RGB_L": "81f6c91bedb225b5b5a5af017b08621b2e1a0c0d0d86c7a8c361b77171f657ad",
+      "rectified_THERMAL_L": "a11f22df0ac282170c2627d6f3ba6ab8e2a09b9ec062e229043d54ea23b496b3"
+    }
+  },
+  {
+    "density": [
+      947
+    ],
+    "dimensions": [
+      [
+        4.319974422454834,
+        1.6645687818527222,
+        1.5513076782226562
+      ]
+    ],
+    "distances": [
+      6.892940998077393
+    ],
+    "drive": "night_rain_1",
+    "eligible_gt": 1,
+    "frame": 722,
+    "input_receipt_sha256": "4d5e3c73b5d63b7e8a4a0bb0080bb8be447881d34835fe8f453715b574784f16",
+    "roi_seed": 2026,
+    "shard": 9,
+    "stratum": 1,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "54eff8b48215abd6d2d68e77ecd143d6fc60a079a4e329862b994c428d00bdbe",
+      "rectified_crop_RGB_L": "6754d4fe879822648b0964826e8f74900fe19c9c055baa33cbb9527ab8627c01",
+      "rectified_THERMAL_L": "6a429478264f6c44cc941cf32e50707fc282af6eafacfa5d358ff8ba3f02fa87"
+    }
+  },
+  {
+    "density": [
+      78
+    ],
+    "dimensions": [
+      [
+        4.845301628112793,
+        1.8456928730010986,
+        1.656300663948059
+      ]
+    ],
+    "distances": [
+      22.63698959350586
+    ],
+    "drive": "night_rain_1",
+    "eligible_gt": 1,
+    "frame": 1480,
+    "input_receipt_sha256": "81eff8b253a8b2a64d9889aa8c355d081416c75ede26ad0100a491caac2ac832",
+    "roi_seed": 2026,
+    "shard": 10,
+    "stratum": 2,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "f54a99517d13c55531147f7e4ed288e104cb42b5cea9475b25b88277e3d4a8ba",
+      "rectified_crop_RGB_L": "d3bd1aa74818f48a0a04c73c8c7d55b5b57475d6bbc18b15da61fd6e2c41a1e2",
+      "rectified_THERMAL_L": "0bc578c9b64421e5bfd5a686c1cec02959c3a42f4bbef8bfefab1f1640e6e21e"
+    }
+  },
+  {
+    "density": [],
+    "dimensions": [],
+    "distances": [],
+    "drive": "night_rain_2",
+    "eligible_gt": 0,
+    "frame": 343,
+    "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+    "roi_seed": 2026,
+    "shard": 11,
+    "stratum": 0,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "8d984d458fa672bbb0fcf1d39519ef06b55b75b5a8b444f58068465579021d45",
+      "rectified_crop_RGB_L": "b5518556e5e4bc6307920b06ec00b8715121bb527762de35b37db66cd337c514",
+      "rectified_THERMAL_L": "1d6c5081d08cbca24211602c0e58c464fc24b4f7f5db10a17352759698312c6b"
+    }
+  },
+  {
+    "density": [
+      750
+    ],
+    "dimensions": [
+      [
+        4.548529148101807,
+        1.7781662940979004,
+        1.6038243770599365
+      ]
+    ],
+    "distances": [
+      8.691892623901367
+    ],
+    "drive": "night_rain_2",
+    "eligible_gt": 1,
+    "frame": 330,
+    "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+    "roi_seed": 2026,
+    "shard": 11,
+    "stratum": 1,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "c4a19e5c72906419ec0b918801eb636a9023f69de7a80feb6591b37c373731bc",
+      "rectified_crop_RGB_L": "3eddf3fd06357d18a0d1239d8ea55f2af78e3ba71e89784141c913721029a777",
+      "rectified_THERMAL_L": "0c5b2be63377e6ca146889dab405bcb264ccda098b1482c26345a618eaadac15"
+    }
+  },
+  {
+    "density": [
+      39
+    ],
+    "dimensions": [
+      [
+        4.565074920654297,
+        1.667627215385437,
+        1.6143568754196167
+      ]
+    ],
+    "distances": [
+      24.646188735961914
+    ],
+    "drive": "night_rain_2",
+    "eligible_gt": 1,
+    "frame": 256,
+    "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+    "roi_seed": 2026,
+    "shard": 11,
+    "stratum": 2,
+    "verified_inputs": {
+      "LIDAR_LIVOX_Tilted": "3866c364a197823847f5ca6610b7e2d850258501be63c233c974ce2484fc0c26",
+      "rectified_crop_RGB_L": "9cc486c57cbcc7fecd9bf6b78a07330572262d622a51eb9f24137e4df41aaaa1",
+      "rectified_THERMAL_L": "701d023236801e0dd33b8f3bf78e3332cbab41912eb43608f1248f1ef58170a5"
+    }
+  }
+]

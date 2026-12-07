@@ -1,0 +1,177 @@
+[
+  {
+    "density": [],
+    "dimensions": [],
+    "distances": [],
+    "drive": "dusk_clear_0",
+    "eligible_gt": 0,
+    "frame": 2953,
+    "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+    "roi_seed": 2026,
+    "shard": 4,
+    "stratum": 0
+  },
+  {
+    "density": [
+      2526,
+      207
+    ],
+    "dimensions": [
+      [
+        5.864029884338379,
+        1.9712122678756714,
+        1.6243207454681396
+      ],
+      [
+        5.584177017211914,
+        2.6599605083465576,
+        4.61290168762207
+      ]
+    ],
+    "distances": [
+      6.101281642913818,
+      26.227685928344727
+    ],
+    "drive": "dusk_clear_0",
+    "eligible_gt": 2,
+    "frame": 3258,
+    "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+    "roi_seed": 2026,
+    "shard": 4,
+    "stratum": 1
+  },
+  {
+    "density": [
+      214
+    ],
+    "dimensions": [
+      [
+        5.584177017211914,
+        2.6599605083465576,
+        4.61290168762207
+      ]
+    ],
+    "distances": [
+      26.56789207458496
+    ],
+    "drive": "dusk_clear_0",
+    "eligible_gt": 1,
+    "frame": 3248,
+    "input_receipt_sha256": "fb6c5a4bb1af79fdbc62a9245e8378ec88bc7feca3a9d01a9efd88e82db55e5f",
+    "roi_seed": 2026,
+    "shard": 4,
+    "stratum": 2
+  },
+  {
+    "density": [],
+    "dimensions": [],
+    "distances": [],
+    "drive": "night_rain_1",
+    "eligible_gt": 0,
+    "frame": 1002,
+    "input_receipt_sha256": "4d5e3c73b5d63b7e8a4a0bb0080bb8be447881d34835fe8f453715b574784f16",
+    "roi_seed": 2026,
+    "shard": 9,
+    "stratum": 0
+  },
+  {
+    "density": [
+      947
+    ],
+    "dimensions": [
+      [
+        4.319974422454834,
+        1.6645687818527222,
+        1.5513076782226562
+      ]
+    ],
+    "distances": [
+      6.892940998077393
+    ],
+    "drive": "night_rain_1",
+    "eligible_gt": 1,
+    "frame": 722,
+    "input_receipt_sha256": "4d5e3c73b5d63b7e8a4a0bb0080bb8be447881d34835fe8f453715b574784f16",
+    "roi_seed": 2026,
+    "shard": 9,
+    "stratum": 1
+  },
+  {
+    "density": [
+      78
+    ],
+    "dimensions": [
+      [
+        4.845301628112793,
+        1.8456928730010986,
+        1.656300663948059
+      ]
+    ],
+    "distances": [
+      22.63698959350586
+    ],
+    "drive": "night_rain_1",
+    "eligible_gt": 1,
+    "frame": 1480,
+    "input_receipt_sha256": "81eff8b253a8b2a64d9889aa8c355d081416c75ede26ad0100a491caac2ac832",
+    "roi_seed": 2026,
+    "shard": 10,
+    "stratum": 2
+  },
+  {
+    "density": [],
+    "dimensions": [],
+    "distances": [],
+    "drive": "night_rain_2",
+    "eligible_gt": 0,
+    "frame": 343,
+    "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+    "roi_seed": 2026,
+    "shard": 11,
+    "stratum": 0
+  },
+  {
+    "density": [
+      750
+    ],
+    "dimensions": [
+      [
+        4.548529148101807,
+        1.7781662940979004,
+        1.6038243770599365
+      ]
+    ],
+    "distances": [
+      8.691892623901367
+    ],
+    "drive": "night_rain_2",
+    "eligible_gt": 1,
+    "frame": 330,
+    "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+    "roi_seed": 2026,
+    "shard": 11,
+    "stratum": 1
+  },
+  {
+    "density": [
+      39
+    ],
+    "dimensions": [
+      [
+        4.565074920654297,
+        1.667627215385437,
+        1.6143568754196167
+      ]
+    ],
+    "distances": [
+      24.646188735961914
+    ],
+    "drive": "night_rain_2",
+    "eligible_gt": 1,
+    "frame": 256,
+    "input_receipt_sha256": "dc82ed5662ee463f891d2fe03b6ca754af62f75a3c7bf2183db3e04add8be81e",
+    "roi_seed": 2026,
+    "shard": 11,
+    "stratum": 2
+  }
+]

@@ -141,8 +141,16 @@ def diagnostic_update(model,optimizer,entries,datasets,phase):
         smoke.load_data_to_gpu(batch)
         torch.cuda.synchronize()
         start=perf_counter()
+        roi_samples={}
         def objective(m,b,f):
             loss,metrics,_=native_loss(m,b,f,phase)
+            if 'rcnn_loss' in metrics:
+                ret=m.lidar.roi_head.forward_ret_dict
+                mask=ret['reg_valid_mask'].bool()
+                assert (ret['rois'][mask][...,3:6]>0).all()
+                roi_samples.update(regression_valid=int(mask.sum()),
+                    cls_targets=ret['rcnn_cls_labels'].detach().cpu().flatten().tolist(),
+                    sampled_iou=ret['gt_iou_of_rois'].detach().cpu().flatten().tolist())
             return {'loss':loss},metrics,{}
         (value,losses,_),suppression=check(model,batch,flags,phase,objective)
         suppression['event_file_reads']=0
@@ -155,7 +163,7 @@ def diagnostic_update(model,optimizer,entries,datasets,phase):
         (loss/ACCUMULATION).backward()
         torch.cuda.synchronize()
         record.append(dict(frame=e['frame'],drive=e['drive'],losses=losses,suppression=suppression,
-                           forward_seconds=forward,backward_seconds=perf_counter()-start))
+                           forward_seconds=forward,backward_seconds=perf_counter()-start,roi_samples=roi_samples))
     has_roi = any('rcnn_loss' in x['losses'] for x in record)
     gradients={}
     for name, p in model.named_parameters():
