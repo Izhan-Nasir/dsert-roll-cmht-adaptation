@@ -1,5 +1,9 @@
 # Project progress
 
+**7 December 2026 — recovery follow-up.** The [approved implementation plan](RECOVERY_IMPLEMENTATION_PLAN.md) reserves validation frames on three development drives before selecting a new adaptation recipe. Across the three complete drives, 1,560 of 6,128 eligible Vehicle labels had no top-100 proposal reaching 0.50 3D IoU. The new CPU diagnostic measures how often those labels are also missed by the final detector and counts misses after a suitable proposal was available. [Frozen counts](runs/frozen-target-ap-v4/summary.json)
+
+The split generator and diagnostic notebook are implemented. Private [Recovery Diagnostics v1](https://www.kaggle.com/code/izhannasir/cmht-recovery-diagnostics) reached the analysis cell but found zero copies of `frozen-target-ap.json` under its input mount. The requested private Frozen Target Predictions v4 output needs to be attached in the owner editor. No validation diagnosis or new fit has completed at this checkpoint.
+
 The [IEEE-format PDF](reports/ieee/dsert-cmht.pdf) and [editable conference manuscript](reports/ieee/dsert-cmht.tex) credit Sameer Khan, Izhan Nasir and Ali Asjad. The report explains the released detector architecture, diagrams the adaptation sites, and distinguishes four-drive frozen results from the single completed adaptation holdout. No frozen bootstrap result file was available at report preparation.
 
 Both night_rain_2 fits are now scored. A3 scored 60.85% and A4 scored 63.42%, compared with 65.01% frozen AP. Their changes were −4.17 and −1.59 points on the same 647 frames. A4 passed its initialization check. The report presents the four frozen transfer results and the completed matched adaptation fold. The frozen bootstrap and six additional fits remain pending. [Report](reports/dsert-roll-cmht-report.md) · [Adaptation receipt](runs/adapted-night-rain-2/summary.json)

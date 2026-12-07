@@ -1,5 +1,7 @@
 # DSERT-RoLL to CMHT implementation plan
 
+The approved follow-up starts with cached development-drive predictions, then chooses a new adaptation experiment based on validation evidence. [Recovery implementation plan](RECOVERY_IMPLEMENTATION_PLAN.md)
+
 The frozen point estimates for Step 7 are saved across the full target cohort. Izhan approved running the CPU uncertainty analysis alongside GPU adaptation. [Frozen target results](runs/frozen-target-ap-v4/summary.json)
 
 The primary deliverable is the frozen detector’s change in Vehicle 3D AP from the source validation pilot to each CMHT drive. The second deliverable is the AP recovered by A3 and A4 on held-out drives. Use this file for execution order, [DECISIONS.md](DECISIONS.md) for the exact recipes and approval history, and [PROGRESS.md](PROGRESS.md) for current evidence and blockers.

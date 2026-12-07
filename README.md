@@ -1,5 +1,7 @@
 # DSERT-RoLL to CMHT
 
+The [approved recovery plan](RECOVERY_IMPLEMENTATION_PLAN.md) covers error diagnosis, blocked validation and the next controlled adaptation experiments.
+
 Read the [IEEE-format project report](reports/ieee/dsert-cmht.pdf) or edit its [IEEEtran source](reports/ieee/dsert-cmht.tex). It covers frozen transfer on all four CMHT drives and the two completed adaptation fits on Night rain 2.
 
 Follow the [step-by-step implementation plan](IMPLEMENTATION_PLAN.md) from input verification through frozen evaluation, adaptation and the final paper.
