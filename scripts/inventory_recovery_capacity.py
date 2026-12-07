@@ -59,6 +59,7 @@ def check_training_path(model, dataset, split, report):
     """Probe existing gradients on up to two labeled training frames without an optimizer."""
     import numpy as np
     import torch
+    from spconv.pytorch.conv import SparseConvolution
     from al3d_det.models import load_data_to_gpu
 
     train_ids = set(split[dataset.drive]["train"])
@@ -75,6 +76,11 @@ def check_training_path(model, dataset, split, report):
         raise ValueError("Selecting trainable tensors changed the model structure")
     model.eval()
     model.lidar.training = model.lidar.dense_head.training = model.lidar.roi_head.training = True
+    # Sparse convolutions need training-mode masks for backward. Set their
+    # flags directly so batch normalization and dropout stay in eval mode.
+    for module in model.lidar.modules():
+        if isinstance(module, SparseConvolution):
+            module.training = True
     active, losses = set(), []
     torch.cuda.reset_peak_memory_stats()
     for i in samples:
