@@ -1,0 +1,87 @@
+{
+  "dusk_clear_0": {
+    "validation_frames": 676,
+    "validation": {
+      "tp": 218,
+      "score_ge_0.5_tp": 206,
+      "fp": 5817,
+      "detected": 218,
+      "gt": 226,
+      "proposal_hits": 215,
+      "score_ge_0.5_fp": 131,
+      "miss_without_proposal": 7,
+      "miss_near_final_box": 1
+    },
+    "by_range_m": {
+      "0_to_20": {
+        "detected": 173,
+        "gt": 178,
+        "proposal_hits": 173,
+        "miss_near_final_box": 1,
+        "miss_without_proposal": 4
+      },
+      "20_to_40": {
+        "miss_without_proposal": 3,
+        "gt": 48,
+        "proposal_hits": 42,
+        "detected": 45
+      },
+      "40_to_70": {}
+    }
+  },
+  "night_rain_0": {
+    "validation_frames": 622,
+    "validation": {
+      "fp": 3635,
+      "score_ge_0.5_fp": 73,
+      "miss_without_proposal": 150,
+      "gt": 150,
+      "proposal_hits": 0
+    },
+    "by_range_m": {
+      "0_to_20": {
+        "miss_without_proposal": 110,
+        "gt": 110,
+        "proposal_hits": 0
+      },
+      "20_to_40": {
+        "miss_without_proposal": 40,
+        "gt": 40,
+        "proposal_hits": 0
+      },
+      "40_to_70": {}
+    }
+  },
+  "night_rain_1": {
+    "validation_frames": 373,
+    "validation": {
+      "tp": 200,
+      "score_ge_0.5_tp": 147,
+      "fp": 3072,
+      "detected": 200,
+      "gt": 251,
+      "proposal_hits": 195,
+      "miss_without_proposal": 43,
+      "score_ge_0.5_fp": 160,
+      "miss_without_near_final_box": 1,
+      "miss_near_final_box": 7
+    },
+    "by_range_m": {
+      "0_to_20": {
+        "detected": 189,
+        "gt": 239,
+        "proposal_hits": 185,
+        "miss_without_proposal": 42,
+        "miss_without_near_final_box": 1,
+        "miss_near_final_box": 7
+      },
+      "20_to_40": {
+        "detected": 11,
+        "gt": 12,
+        "proposal_hits": 10,
+        "miss_without_proposal": 1
+      },
+      "40_to_70": {}
+    }
+  }
+}

@@ -56,7 +56,7 @@ def prediction_parity(reference, candidate):
                     "max_nearest_score_delta": score_delta[row, closest].max().item()}
 
 
-def train_fold(model, shards, method, holdout, out):
+def train_fold(model, shards, method, holdout, out, recovery_split=None):
     out = out / method / holdout
     out.mkdir(parents=True, exist_ok=True)
     ids = {}
@@ -74,13 +74,22 @@ def train_fold(model, shards, method, holdout, out):
                 raise ValueError("Identical RGB, thermal and LiDAR file signatures across drives")
             ids.setdefault(shard.drive, []).append((shard, idx))
     counts = {d: len(v) for d, v in ids.items()}
-    if counts != {"dusk_clear_0":3377, "night_rain_0":3108, "night_rain_1":1864, "night_rain_2":647}:
+    expected = {"dusk_clear_0":3377, "night_rain_0":3108, "night_rain_1":1864, "night_rain_2":647}
+    if recovery_split is not None:
+        if method != "heatmap" or holdout != "development":
+            raise ValueError("Invalid development run")
+        del expected["night_rain_2"]
+    if counts != expected:
         raise ValueError("Incomplete fold data")
     train_drives = sorted(d for d in ids if d != holdout)
     if len(train_drives) != 3:
         raise ValueError("Invalid held-out drive")
     for rows in ids.values():
         rows.sort(key=lambda row: row[0].frame_ids[row[1]])
+    if recovery_split is not None:
+        from recovery_development import partition
+        training, evaluation = partition(ids, recovery_split)
+        ids = training
     rng = random.Random(2026)
     order = [rng.choice(ids[rng.choice(train_drives)]) for _ in range(256*4)]
     split = [(s.drive, s.frame_ids[i]) for s, i in order]
@@ -103,7 +112,13 @@ def train_fold(model, shards, method, holdout, out):
     initial = parity_prediction() if method == "A4" else None
     repeated = parity_prediction() if method == "A4" else None
     torch.manual_seed(2026)
-    trainable = configure(model, method)
+    if recovery_split is None:
+        trainable = configure(model, method)
+    else:
+        from recovery_heatmap import configure_heatmap
+        trainable = configure_heatmap(model)
+        (out/"active-parameters.json").write_text(json.dumps(
+            {name: p.numel() for name, p in trainable.items()}, indent=2))
     if initial is not None:
         model.eval()
         adapted = parity_prediction()
@@ -167,6 +182,13 @@ def train_fold(model, shards, method, holdout, out):
     if set(trainable) != active or freeze_digest(model) != frozen:
         raise ValueError("Gradient coverage or frozen-state verification failed")
     model.eval()
+    if recovery_split is not None:
+        for group, views in evaluation.items():
+            folder = out / group
+            folder.mkdir(exist_ok=True)
+            for view in views:
+                run_shard(model, view, folder)
+        return
     for shard in shards:
         if shard.drive == holdout:
             run_shard(model, shard, out)
