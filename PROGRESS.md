@@ -771,3 +771,7 @@ Eight supervised updates and fresh checkpoint recovery passed. Fixed-frame local
 ## 2026-12-07 - A5 fixed nine-frame diagnostic complete
 
 Completed 32 updates and 146 forwards. Proposal localization improved while AP and matches stayed flat and false positives increased. Both checkpoints restored.
+
+## 2026-12-07 - A5 CPU ranking and sampler review complete
+
+Native AP replay matched both endpoints. Prepared a nine-forward update-16 probe and optional trace. No new GPU work ran.

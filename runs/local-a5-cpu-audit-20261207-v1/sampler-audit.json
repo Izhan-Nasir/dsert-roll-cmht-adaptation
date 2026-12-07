@@ -1,0 +1,65 @@
+{
+  "dusk_clear_0/3258": {
+    "exposures": 8,
+    "sampled_fg": 8,
+    "sampled_easy_bg": 987,
+    "sampled_hard_bg": 29,
+    "regression_valid": 8
+  },
+  "dusk_clear_0/3248": {
+    "exposures": 7,
+    "sampled_fg": 0,
+    "sampled_easy_bg": 876,
+    "sampled_hard_bg": 20,
+    "regression_valid": 0
+  },
+  "night_rain_1/1002": {
+    "exposures": 7,
+    "sampled_fg": 14,
+    "sampled_easy_bg": 875,
+    "sampled_hard_bg": 7,
+    "regression_valid": 14
+  },
+  "night_rain_1/722": {
+    "exposures": 7,
+    "sampled_fg": 15,
+    "sampled_easy_bg": 845,
+    "sampled_hard_bg": 36,
+    "regression_valid": 15
+  },
+  "night_rain_1/1480": {
+    "exposures": 7,
+    "sampled_fg": 14,
+    "sampled_easy_bg": 861,
+    "sampled_hard_bg": 21,
+    "regression_valid": 14
+  },
+  "night_rain_2/343": {
+    "exposures": 7,
+    "sampled_fg": 0,
+    "sampled_easy_bg": 892,
+    "sampled_hard_bg": 4,
+    "regression_valid": 0
+  },
+  "night_rain_2/330": {
+    "exposures": 7,
+    "sampled_fg": 11,
+    "sampled_easy_bg": 882,
+    "sampled_hard_bg": 3,
+    "regression_valid": 11
+  },
+  "night_rain_2/256": {
+    "exposures": 7,
+    "sampled_fg": 7,
+    "sampled_easy_bg": 861,
+    "sampled_hard_bg": 28,
+    "regression_valid": 7
+  },
+  "dusk_clear_0/2953": {
+    "exposures": 7,
+    "sampled_fg": 0,
+    "sampled_easy_bg": 896,
+    "sampled_hard_bg": 0,
+    "regression_valid": 0
+  }
+}

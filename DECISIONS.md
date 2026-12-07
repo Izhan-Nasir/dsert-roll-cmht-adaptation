@@ -542,3 +542,7 @@ Keep the phase-aware A5 checker and preserve the original failed attempt. No fur
 ## 2026-12-07 - A5 controlled learning gate reviewed
 
 Preserve the mixed learning result. Review ROI ranking and annotation support before any longer execution. No production or outer evaluation is authorized.
+
+## 2026-12-07 - A5 phase isolation pending approval
+
+Prioritize the dense-only checkpoint comparison. Preserve both measured joint endpoints and the native evaluator. Any trace or supervision amendment needs separate approval.

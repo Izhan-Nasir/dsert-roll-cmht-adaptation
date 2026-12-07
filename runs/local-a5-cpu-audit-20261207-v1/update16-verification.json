@@ -1,0 +1,12 @@
+{
+  "sha256": "7a1a375bf3d3aad2673393ed1bf159786b9489d251e1408c2f43292280f9559c",
+  "phase": 1,
+  "update": 16,
+  "counts": {
+    "lidar.dense_head": 485963,
+    "lidar.roi_head": 264200
+  },
+  "stored_tensors": 30,
+  "dense_optimizer_slots": 22,
+  "previous_fresh_restore": "PASS"
+}
