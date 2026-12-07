@@ -7,7 +7,7 @@ from build_target_shard_forward import build as build_frozen
 
 
 def build(method="heatmap"):
-    if method not in ("heatmap", "geometry"):
+    if method not in ("heatmap", "geometry", "capacity"):
         raise ValueError("Unknown development recipe")
     notebook = build_frozen(with_scoring=False)
     driver, runtime = notebook["cells"][-2:]
@@ -29,29 +29,39 @@ def build(method="heatmap"):
             shard.close()
 """ + source[end:]
     source = source.replace('train_fold(model, shards, "heatmap",', 'train_fold(model, shards, ' + repr(method) + ',')
-    if method == "geometry":
+    if method in ("geometry", "capacity"):
         source = source.replace("    from train_cmht_fold import train_fold", """    from inventory_recovery_capacity import inventory
     capacity = inventory(model)
     (out/"capacity-inventory.json").write_text(json.dumps(capacity, indent=2))
     from train_cmht_fold import train_fold""")
+    if method == "capacity":
+        receipt = Path(__file__).resolve().parents[1] / "runs/recovery-capacity-v3/capacity-inventory.json"
+        verified = json.loads(receipt.read_text())
+        locked = {key: verified[key] for key in ("topology_sha256", "candidate_count", "candidate_tensors")}
+        source = source.replace('    (out/"capacity-inventory.json")', """    locked = {!r}
+    if any(capacity[key] != value for key, value in locked.items()):
+        raise ValueError("Capacity selection differs from the successful probe")
+    (out/"capacity-inventory.json")""".format(locked))
+        source = source.replace("recovery_split=split)", "recovery_split=split, capacity=capacity)")
     driver["source"] = source.splitlines(True)
     ast.parse(source.split("\n", 1)[1], feature_version=(3, 6))
-    if method == "heatmap":
-        runtime["source"] += """
+    if method in ("heatmap", "capacity"):
+        scoring = """
 import shutil
 shutil.copyfile(root/"source/detection/al3d_det/datasets/dsert/dsert_eval_detection.py", "/tmp/upstream_eval.py")
 folder = Path("/kaggle/working/heatmap/development")
 subprocess.run([str(prefix/"bin/python"), "/tmp/score_recovery_development.py",
                 str(mounted("frozen-target-ap.json").parent), str(mounted("recovery-split.json")), str(folder)],
                cwd="/tmp", env=dict(env, CUDA_VISIBLE_DEVICES=""), check=True)
-""".splitlines(True)
+"""
+        runtime["source"] += scoring.replace("/heatmap/development", "/" + method + "/development").splitlines(True)
     else:
         runtime["source"] += ['print("GEOMETRY_PREDICTIONS_SAVED", "/kaggle/working/geometry/development", flush=True)\n']
     helpers = []
     names = ["recovery_heatmap", "recovery_development", "cmht_adaptation", "train_cmht_fold"]
-    if method == "geometry":
+    if method in ("geometry", "capacity"):
         names.append("inventory_recovery_capacity")
-    if method == "heatmap":
+    if method in ("heatmap", "capacity"):
         names.extend(["score_cmht_adapted", "waymo_vehicle_eval", "proposal_recall",
                       "diagnose_recovery", "score_recovery_development"])
     for name in names:

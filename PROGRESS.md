@@ -1,5 +1,7 @@
 # Project progress
 
+**8 December 2026 — 10.12% development fit submitted.** [CMHT Recovery Capacity Fit](https://www.kaggle.com/code/izhannasir/cmht-recovery-capacity-fit) uses the exact 118 existing tensors from the successful probe, AdamW at 0.0001, and 256 updates on the established development split. Its first optimizer step counts toward the fit. It saves weights, predictions and common-region development AP. The connector omitted private inputs from v1. Interactive owner launch was requested.
+
 **8 December 2026 — capacity probe passed.** [Capacity Inventory v3](https://www.kaggle.com/code/izhannasir/cmht-recovery-capacity-inventory) published the [receipt](runs/recovery-capacity-v3/capacity-inventory.json). The topology and selected tensors match the Geometry census. All 118 selected tensors (12,322,507 parameters, 10.1243%) produced finite, nonzero gradients at least once across two labeled night_rain_1 training frames. Peak allocated memory during backward was 1,337,861,120 bytes (1.25 GiB). The probe took zero optimizer steps. A full optimizer-step memory measurement and development AP remain pending.
 
 **8 December 2026 — capacity probe repair.** The interactive T4 run verified the 12,322,507-parameter census, then failed in sparse-convolution backward with a missing forward mask. The revised probe enables the existing sparse convolution modules' training flags directly to retain backward masks. Batch normalization and dropout stay in evaluation mode. Gradient coverage and peak memory await the corrected run.

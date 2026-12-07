@@ -56,7 +56,7 @@ def prediction_parity(reference, candidate):
                     "max_nearest_score_delta": score_delta[row, closest].max().item()}
 
 
-def train_fold(model, shards, method, holdout, out, recovery_split=None):
+def train_fold(model, shards, method, holdout, out, recovery_split=None, capacity=None):
     out = out / method / holdout
     out.mkdir(parents=True, exist_ok=True)
     ids = {}
@@ -76,7 +76,7 @@ def train_fold(model, shards, method, holdout, out, recovery_split=None):
     counts = {d: len(v) for d, v in ids.items()}
     expected = {"dusk_clear_0":3377, "night_rain_0":3108, "night_rain_1":1864, "night_rain_2":647}
     if recovery_split is not None:
-        if method not in ("heatmap", "geometry") or holdout != "development":
+        if method not in ("heatmap", "geometry", "capacity") or holdout != "development":
             raise ValueError("Invalid development run")
         del expected["night_rain_2"]
     if counts != expected:
@@ -112,7 +112,13 @@ def train_fold(model, shards, method, holdout, out, recovery_split=None):
     initial = parity_prediction() if method == "A4" else None
     repeated = parity_prediction() if method == "A4" else None
     torch.manual_seed(2026)
-    if method not in ("heatmap", "geometry"):
+    if method == "capacity":
+        from inventory_recovery_capacity import configure_capacity
+        trainable = configure_capacity(model, capacity)
+        (out/"active-parameters.json").write_text(json.dumps(
+            {name: p.numel() for name, p in trainable.items()}, indent=2))
+        torch.cuda.reset_peak_memory_stats()
+    elif method not in ("heatmap", "geometry"):
         trainable = configure(model, method)
     else:
         from recovery_heatmap import configure_heatmap
@@ -172,7 +178,10 @@ def train_fold(model, shards, method, holdout, out, recovery_split=None):
                     active.add(name)
         optimizer.step()
         history.append(loss_sum)
-        if (step+1) % 16 == 0:
+        first_capacity_step = method == "capacity" and step == 0
+        if first_capacity_step:
+            print("CAPACITY_FIRST_UPDATE peak_allocated_bytes", torch.cuda.max_memory_allocated(), flush=True)
+        if first_capacity_step or (step+1) % 16 == 0:
             tmp = out/"training-state.tmp"
             torch.save(dict(method=method, holdout=holdout, updates=step+1, losses=history, active=sorted(active),
                             order=split, frozen=frozen, optimizer=optimizer.state_dict(),

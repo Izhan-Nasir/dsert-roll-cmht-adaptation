@@ -55,21 +55,11 @@ def inventory(model):
                 target_reachable_with_eligible_capacity=cumulative >= target)
 
 
-def check_training_path(model, dataset, split, report):
-    """Probe existing gradients on up to two labeled training frames without an optimizer."""
-    import numpy as np
-    import torch
+def configure_capacity(model, report):
     from spconv.pytorch.conv import SparseConvolution
-    from al3d_det.models import load_data_to_gpu
 
-    train_ids = set(split[dataset.drive]["train"])
-    samples = [i for i, info in enumerate(dataset.infos)
-               if dataset.frame_ids[i] in train_ids and np.any(info["annos"]["name"] == "Vehicle")]
-    if not samples:
-        raise ValueError("No labeled training frames in the mounted development shard")
-    samples = sorted(set((samples[0], samples[-1])))
-    params = dict(model.named_parameters())
     selected = set(report["candidate_tensors"])
+    params = dict(model.named_parameters())
     for name, param in params.items():
         param.requires_grad_(name in selected)
     if topology(model) != report["topology_sha256"]:
@@ -81,6 +71,23 @@ def check_training_path(model, dataset, split, report):
     for module in model.lidar.modules():
         if isinstance(module, SparseConvolution):
             module.training = True
+    return {name: param for name, param in params.items() if param.requires_grad}
+
+
+def check_training_path(model, dataset, split, report):
+    """Probe existing gradients on up to two labeled training frames without an optimizer."""
+    import numpy as np
+    import torch
+    from al3d_det.models import load_data_to_gpu
+
+    train_ids = set(split[dataset.drive]["train"])
+    samples = [i for i, info in enumerate(dataset.infos)
+               if dataset.frame_ids[i] in train_ids and np.any(info["annos"]["name"] == "Vehicle")]
+    if not samples:
+        raise ValueError("No labeled training frames in the mounted development shard")
+    samples = sorted(set((samples[0], samples[-1])))
+    params = configure_capacity(model, report)
+    selected = set(params)
     active, losses = set(), []
     torch.cuda.reset_peak_memory_stats()
     for i in samples:
