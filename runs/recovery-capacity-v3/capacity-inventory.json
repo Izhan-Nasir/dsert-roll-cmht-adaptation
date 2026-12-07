@@ -1,0 +1,785 @@
+{
+  "total": 121712405,
+  "target_percent": 10.0,
+  "target_count": 12171240.5,
+  "topology_sha256": "9f8851b5ab9825e012df1b6723211184ad48080569e50936998e9c021b82c126",
+  "blocks": [
+    {
+      "unit": "proposal head",
+      "modules": [
+        "lidar.dense_head"
+      ],
+      "count": 486731,
+      "cumulative": 486731,
+      "percent": 0.3999025407475926,
+      "names": [
+        "lidar.dense_head.heads_list.0.center.0.0.bias",
+        "lidar.dense_head.heads_list.0.center.0.0.weight",
+        "lidar.dense_head.heads_list.0.center.0.1.bias",
+        "lidar.dense_head.heads_list.0.center.0.1.weight",
+        "lidar.dense_head.heads_list.0.center.1.bias",
+        "lidar.dense_head.heads_list.0.center.1.weight",
+        "lidar.dense_head.heads_list.0.center_z.0.0.bias",
+        "lidar.dense_head.heads_list.0.center_z.0.0.weight",
+        "lidar.dense_head.heads_list.0.center_z.0.1.bias",
+        "lidar.dense_head.heads_list.0.center_z.0.1.weight",
+        "lidar.dense_head.heads_list.0.center_z.1.bias",
+        "lidar.dense_head.heads_list.0.center_z.1.weight",
+        "lidar.dense_head.heads_list.0.dim.0.0.bias",
+        "lidar.dense_head.heads_list.0.dim.0.0.weight",
+        "lidar.dense_head.heads_list.0.dim.0.1.bias",
+        "lidar.dense_head.heads_list.0.dim.0.1.weight",
+        "lidar.dense_head.heads_list.0.dim.1.bias",
+        "lidar.dense_head.heads_list.0.dim.1.weight",
+        "lidar.dense_head.heads_list.0.hm.0.0.bias",
+        "lidar.dense_head.heads_list.0.hm.0.0.weight",
+        "lidar.dense_head.heads_list.0.hm.0.1.bias",
+        "lidar.dense_head.heads_list.0.hm.0.1.weight",
+        "lidar.dense_head.heads_list.0.hm.1.bias",
+        "lidar.dense_head.heads_list.0.hm.1.weight",
+        "lidar.dense_head.heads_list.0.rot.0.0.bias",
+        "lidar.dense_head.heads_list.0.rot.0.0.weight",
+        "lidar.dense_head.heads_list.0.rot.0.1.bias",
+        "lidar.dense_head.heads_list.0.rot.0.1.weight",
+        "lidar.dense_head.heads_list.0.rot.1.bias",
+        "lidar.dense_head.heads_list.0.rot.1.weight",
+        "lidar.dense_head.shared_conv.0.bias",
+        "lidar.dense_head.shared_conv.0.weight",
+        "lidar.dense_head.shared_conv.1.bias",
+        "lidar.dense_head.shared_conv.1.weight"
+      ]
+    },
+    {
+      "unit": "BEV fusion",
+      "modules": [
+        "lidar.backbone2d_radar.fusion"
+      ],
+      "count": 4718592,
+      "cumulative": 5205323,
+      "percent": 4.2767399099541255,
+      "names": [
+        "lidar.backbone2d_radar.fusion.weight"
+      ]
+    },
+    {
+      "unit": "late BEV",
+      "modules": [
+        "lidar.backbone2d.blocks.1",
+        "lidar.backbone2d.deblocks.1"
+      ],
+      "count": 3509760,
+      "cumulative": 8715083,
+      "percent": 7.160390101567708,
+      "names": [
+        "lidar.backbone2d.blocks.1.1.weight",
+        "lidar.backbone2d.blocks.1.10.weight",
+        "lidar.backbone2d.blocks.1.11.bias",
+        "lidar.backbone2d.blocks.1.11.weight",
+        "lidar.backbone2d.blocks.1.13.weight",
+        "lidar.backbone2d.blocks.1.14.bias",
+        "lidar.backbone2d.blocks.1.14.weight",
+        "lidar.backbone2d.blocks.1.16.weight",
+        "lidar.backbone2d.blocks.1.17.bias",
+        "lidar.backbone2d.blocks.1.17.weight",
+        "lidar.backbone2d.blocks.1.2.bias",
+        "lidar.backbone2d.blocks.1.2.weight",
+        "lidar.backbone2d.blocks.1.4.weight",
+        "lidar.backbone2d.blocks.1.5.bias",
+        "lidar.backbone2d.blocks.1.5.weight",
+        "lidar.backbone2d.blocks.1.7.weight",
+        "lidar.backbone2d.blocks.1.8.bias",
+        "lidar.backbone2d.blocks.1.8.weight",
+        "lidar.backbone2d.deblocks.1.0.weight",
+        "lidar.backbone2d.deblocks.1.1.bias",
+        "lidar.backbone2d.deblocks.1.1.weight"
+      ]
+    },
+    {
+      "unit": "early BEV",
+      "modules": [
+        "lidar.backbone2d.blocks.0",
+        "lidar.backbone2d.deblocks.0"
+      ],
+      "count": 1067008,
+      "cumulative": 9782091,
+      "percent": 8.0370534129204,
+      "names": [
+        "lidar.backbone2d.blocks.0.1.weight",
+        "lidar.backbone2d.blocks.0.10.weight",
+        "lidar.backbone2d.blocks.0.11.bias",
+        "lidar.backbone2d.blocks.0.11.weight",
+        "lidar.backbone2d.blocks.0.13.weight",
+        "lidar.backbone2d.blocks.0.14.bias",
+        "lidar.backbone2d.blocks.0.14.weight",
+        "lidar.backbone2d.blocks.0.16.weight",
+        "lidar.backbone2d.blocks.0.17.bias",
+        "lidar.backbone2d.blocks.0.17.weight",
+        "lidar.backbone2d.blocks.0.2.bias",
+        "lidar.backbone2d.blocks.0.2.weight",
+        "lidar.backbone2d.blocks.0.4.weight",
+        "lidar.backbone2d.blocks.0.5.bias",
+        "lidar.backbone2d.blocks.0.5.weight",
+        "lidar.backbone2d.blocks.0.7.weight",
+        "lidar.backbone2d.blocks.0.8.bias",
+        "lidar.backbone2d.blocks.0.8.weight",
+        "lidar.backbone2d.deblocks.0.0.weight",
+        "lidar.backbone2d.deblocks.0.1.bias",
+        "lidar.backbone2d.deblocks.0.1.weight"
+      ]
+    },
+    {
+      "unit": "conv_out",
+      "modules": [
+        "lidar.backbone3d.conv_out"
+      ],
+      "count": 49408,
+      "cumulative": 9831499,
+      "percent": 8.077647467404821,
+      "names": [
+        "lidar.backbone3d.conv_out.0.weight",
+        "lidar.backbone3d.conv_out.1.bias",
+        "lidar.backbone3d.conv_out.1.weight"
+      ]
+    },
+    {
+      "unit": "conv4",
+      "modules": [
+        "lidar.backbone3d.conv4"
+      ],
+      "count": 1992448,
+      "cumulative": 11823947,
+      "percent": 9.71466055575847,
+      "names": [
+        "lidar.backbone3d.conv4.0.0.weight",
+        "lidar.backbone3d.conv4.0.1.bias",
+        "lidar.backbone3d.conv4.0.1.weight",
+        "lidar.backbone3d.conv4.1.bn1.bias",
+        "lidar.backbone3d.conv4.1.bn1.weight",
+        "lidar.backbone3d.conv4.1.bn2.bias",
+        "lidar.backbone3d.conv4.1.bn2.weight",
+        "lidar.backbone3d.conv4.1.conv1.bias",
+        "lidar.backbone3d.conv4.1.conv1.weight",
+        "lidar.backbone3d.conv4.1.conv2.bias",
+        "lidar.backbone3d.conv4.1.conv2.weight",
+        "lidar.backbone3d.conv4.2.bn1.bias",
+        "lidar.backbone3d.conv4.2.bn1.weight",
+        "lidar.backbone3d.conv4.2.bn2.bias",
+        "lidar.backbone3d.conv4.2.bn2.weight",
+        "lidar.backbone3d.conv4.2.conv1.bias",
+        "lidar.backbone3d.conv4.2.conv1.weight",
+        "lidar.backbone3d.conv4.2.conv2.bias",
+        "lidar.backbone3d.conv4.2.conv2.weight"
+      ]
+    },
+    {
+      "unit": "conv3",
+      "modules": [
+        "lidar.backbone3d.conv3"
+      ],
+      "count": 498560,
+      "cumulative": 12322507,
+      "percent": 10.124281908651792,
+      "names": [
+        "lidar.backbone3d.conv3.0.0.weight",
+        "lidar.backbone3d.conv3.0.1.bias",
+        "lidar.backbone3d.conv3.0.1.weight",
+        "lidar.backbone3d.conv3.1.bn1.bias",
+        "lidar.backbone3d.conv3.1.bn1.weight",
+        "lidar.backbone3d.conv3.1.bn2.bias",
+        "lidar.backbone3d.conv3.1.bn2.weight",
+        "lidar.backbone3d.conv3.1.conv1.bias",
+        "lidar.backbone3d.conv3.1.conv1.weight",
+        "lidar.backbone3d.conv3.1.conv2.bias",
+        "lidar.backbone3d.conv3.1.conv2.weight",
+        "lidar.backbone3d.conv3.2.bn1.bias",
+        "lidar.backbone3d.conv3.2.bn1.weight",
+        "lidar.backbone3d.conv3.2.bn2.bias",
+        "lidar.backbone3d.conv3.2.bn2.weight",
+        "lidar.backbone3d.conv3.2.conv1.bias",
+        "lidar.backbone3d.conv3.2.conv1.weight",
+        "lidar.backbone3d.conv3.2.conv2.bias",
+        "lidar.backbone3d.conv3.2.conv2.weight"
+      ]
+    },
+    {
+      "unit": "conv2",
+      "modules": [
+        "lidar.backbone3d.conv2"
+      ],
+      "count": 124864,
+      "cumulative": 12447371,
+      "percent": 10.226871287277579,
+      "names": [
+        "lidar.backbone3d.conv2.0.0.weight",
+        "lidar.backbone3d.conv2.0.1.bias",
+        "lidar.backbone3d.conv2.0.1.weight",
+        "lidar.backbone3d.conv2.1.bn1.bias",
+        "lidar.backbone3d.conv2.1.bn1.weight",
+        "lidar.backbone3d.conv2.1.bn2.bias",
+        "lidar.backbone3d.conv2.1.bn2.weight",
+        "lidar.backbone3d.conv2.1.conv1.bias",
+        "lidar.backbone3d.conv2.1.conv1.weight",
+        "lidar.backbone3d.conv2.1.conv2.bias",
+        "lidar.backbone3d.conv2.1.conv2.weight",
+        "lidar.backbone3d.conv2.2.bn1.bias",
+        "lidar.backbone3d.conv2.2.bn1.weight",
+        "lidar.backbone3d.conv2.2.bn2.bias",
+        "lidar.backbone3d.conv2.2.bn2.weight",
+        "lidar.backbone3d.conv2.2.conv1.bias",
+        "lidar.backbone3d.conv2.2.conv1.weight",
+        "lidar.backbone3d.conv2.2.conv2.bias",
+        "lidar.backbone3d.conv2.2.conv2.weight"
+      ]
+    },
+    {
+      "unit": "conv1",
+      "modules": [
+        "lidar.backbone3d.conv1"
+      ],
+      "count": 27840,
+      "cumulative": 12475211,
+      "percent": 10.249744880154163,
+      "names": [
+        "lidar.backbone3d.conv1.0.bn1.bias",
+        "lidar.backbone3d.conv1.0.bn1.weight",
+        "lidar.backbone3d.conv1.0.bn2.bias",
+        "lidar.backbone3d.conv1.0.bn2.weight",
+        "lidar.backbone3d.conv1.0.conv1.bias",
+        "lidar.backbone3d.conv1.0.conv1.weight",
+        "lidar.backbone3d.conv1.0.conv2.bias",
+        "lidar.backbone3d.conv1.0.conv2.weight",
+        "lidar.backbone3d.conv1.1.bn1.bias",
+        "lidar.backbone3d.conv1.1.bn1.weight",
+        "lidar.backbone3d.conv1.1.bn2.bias",
+        "lidar.backbone3d.conv1.1.bn2.weight",
+        "lidar.backbone3d.conv1.1.conv1.bias",
+        "lidar.backbone3d.conv1.1.conv1.weight",
+        "lidar.backbone3d.conv1.1.conv2.bias",
+        "lidar.backbone3d.conv1.1.conv2.weight"
+      ]
+    },
+    {
+      "unit": "conv_input",
+      "modules": [
+        "lidar.backbone3d.conv_input"
+      ],
+      "count": 1760,
+      "cumulative": 12476971,
+      "percent": 10.25119091188774,
+      "names": [
+        "lidar.backbone3d.conv_input.0.weight",
+        "lidar.backbone3d.conv_input.1.bias",
+        "lidar.backbone3d.conv_input.1.weight"
+      ]
+    }
+  ],
+  "candidate_modules": [
+    "lidar.dense_head",
+    "lidar.backbone2d_radar.fusion",
+    "lidar.backbone2d.blocks.1",
+    "lidar.backbone2d.deblocks.1",
+    "lidar.backbone2d.blocks.0",
+    "lidar.backbone2d.deblocks.0",
+    "lidar.backbone3d.conv_out",
+    "lidar.backbone3d.conv4",
+    "lidar.backbone3d.conv3"
+  ],
+  "candidate_tensors": {
+    "lidar.dense_head.heads_list.0.center.0.0.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.center.0.0.weight": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.center.0.1.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.center.0.1.weight": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.center.1.bias": [
+      2
+    ],
+    "lidar.dense_head.heads_list.0.center.1.weight": [
+      2,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.center_z.0.0.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.center_z.0.0.weight": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.center_z.0.1.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.center_z.0.1.weight": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.center_z.1.bias": [
+      1
+    ],
+    "lidar.dense_head.heads_list.0.center_z.1.weight": [
+      1,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.dim.0.0.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.dim.0.0.weight": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.dim.0.1.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.dim.0.1.weight": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.dim.1.bias": [
+      3
+    ],
+    "lidar.dense_head.heads_list.0.dim.1.weight": [
+      3,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.hm.0.0.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.hm.0.0.weight": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.hm.0.1.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.hm.0.1.weight": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.hm.1.bias": [
+      3
+    ],
+    "lidar.dense_head.heads_list.0.hm.1.weight": [
+      3,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.rot.0.0.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.rot.0.0.weight": [
+      64,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.heads_list.0.rot.0.1.bias": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.rot.0.1.weight": [
+      64
+    ],
+    "lidar.dense_head.heads_list.0.rot.1.bias": [
+      2
+    ],
+    "lidar.dense_head.heads_list.0.rot.1.weight": [
+      2,
+      64,
+      3,
+      3
+    ],
+    "lidar.dense_head.shared_conv.0.bias": [
+      64
+    ],
+    "lidar.dense_head.shared_conv.0.weight": [
+      64,
+      512,
+      3,
+      3
+    ],
+    "lidar.dense_head.shared_conv.1.bias": [
+      64
+    ],
+    "lidar.dense_head.shared_conv.1.weight": [
+      64
+    ],
+    "lidar.backbone2d_radar.fusion.weight": [
+      512,
+      1024,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.1.1.weight": [
+      256,
+      128,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.1.10.weight": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.1.11.bias": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.11.weight": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.13.weight": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.1.14.bias": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.14.weight": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.16.weight": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.1.17.bias": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.17.weight": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.2.bias": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.2.weight": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.4.weight": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.1.5.bias": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.5.weight": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.7.weight": [
+      256,
+      256,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.1.8.bias": [
+      256
+    ],
+    "lidar.backbone2d.blocks.1.8.weight": [
+      256
+    ],
+    "lidar.backbone2d.deblocks.1.0.weight": [
+      256,
+      256,
+      2,
+      2
+    ],
+    "lidar.backbone2d.deblocks.1.1.bias": [
+      256
+    ],
+    "lidar.backbone2d.deblocks.1.1.weight": [
+      256
+    ],
+    "lidar.backbone2d.blocks.0.1.weight": [
+      128,
+      256,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.0.10.weight": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.0.11.bias": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.11.weight": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.13.weight": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.0.14.bias": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.14.weight": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.16.weight": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.0.17.bias": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.17.weight": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.2.bias": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.2.weight": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.4.weight": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.0.5.bias": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.5.weight": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.7.weight": [
+      128,
+      128,
+      3,
+      3
+    ],
+    "lidar.backbone2d.blocks.0.8.bias": [
+      128
+    ],
+    "lidar.backbone2d.blocks.0.8.weight": [
+      128
+    ],
+    "lidar.backbone2d.deblocks.0.0.weight": [
+      128,
+      256,
+      1,
+      1
+    ],
+    "lidar.backbone2d.deblocks.0.1.bias": [
+      256
+    ],
+    "lidar.backbone2d.deblocks.0.1.weight": [
+      256
+    ],
+    "lidar.backbone3d.conv_out.0.weight": [
+      128,
+      3,
+      1,
+      1,
+      128
+    ],
+    "lidar.backbone3d.conv_out.1.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv_out.1.weight": [
+      128
+    ],
+    "lidar.backbone3d.conv4.0.0.weight": [
+      128,
+      3,
+      3,
+      3,
+      64
+    ],
+    "lidar.backbone3d.conv4.0.1.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.0.1.weight": [
+      128
+    ],
+    "lidar.backbone3d.conv4.1.bn1.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.1.bn1.weight": [
+      128
+    ],
+    "lidar.backbone3d.conv4.1.bn2.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.1.bn2.weight": [
+      128
+    ],
+    "lidar.backbone3d.conv4.1.conv1.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.1.conv1.weight": [
+      128,
+      3,
+      3,
+      3,
+      128
+    ],
+    "lidar.backbone3d.conv4.1.conv2.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.1.conv2.weight": [
+      128,
+      3,
+      3,
+      3,
+      128
+    ],
+    "lidar.backbone3d.conv4.2.bn1.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.2.bn1.weight": [
+      128
+    ],
+    "lidar.backbone3d.conv4.2.bn2.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.2.bn2.weight": [
+      128
+    ],
+    "lidar.backbone3d.conv4.2.conv1.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.2.conv1.weight": [
+      128,
+      3,
+      3,
+      3,
+      128
+    ],
+    "lidar.backbone3d.conv4.2.conv2.bias": [
+      128
+    ],
+    "lidar.backbone3d.conv4.2.conv2.weight": [
+      128,
+      3,
+      3,
+      3,
+      128
+    ],
+    "lidar.backbone3d.conv3.0.0.weight": [
+      64,
+      3,
+      3,
+      3,
+      32
+    ],
+    "lidar.backbone3d.conv3.0.1.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.0.1.weight": [
+      64
+    ],
+    "lidar.backbone3d.conv3.1.bn1.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.1.bn1.weight": [
+      64
+    ],
+    "lidar.backbone3d.conv3.1.bn2.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.1.bn2.weight": [
+      64
+    ],
+    "lidar.backbone3d.conv3.1.conv1.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.1.conv1.weight": [
+      64,
+      3,
+      3,
+      3,
+      64
+    ],
+    "lidar.backbone3d.conv3.1.conv2.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.1.conv2.weight": [
+      64,
+      3,
+      3,
+      3,
+      64
+    ],
+    "lidar.backbone3d.conv3.2.bn1.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.2.bn1.weight": [
+      64
+    ],
+    "lidar.backbone3d.conv3.2.bn2.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.2.bn2.weight": [
+      64
+    ],
+    "lidar.backbone3d.conv3.2.conv1.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.2.conv1.weight": [
+      64,
+      3,
+      3,
+      3,
+      64
+    ],
+    "lidar.backbone3d.conv3.2.conv2.bias": [
+      64
+    ],
+    "lidar.backbone3d.conv3.2.conv2.weight": [
+      64,
+      3,
+      3,
+      3,
+      64
+    ]
+  },
+  "candidate_count": 12322507,
+  "candidate_percent": 10.124281908651792,
+  "all_eligible_count": 12476971,
+  "target_reachable_with_eligible_capacity": true,
+  "checkpoint_sha256": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034",
+  "gradient_probe": {
+    "drive": "night_rain_1",
+    "frame_ids": [
+      0,
+      1415
+    ],
+    "losses": [
+      2.8371691703796387,
+      5.961843490600586
+    ],
+    "tensors_with_observed_nonzero_gradient": 118,
+    "unverified_tensors": [],
+    "peak_backward_bytes": 1337861120,
+    "optimizer_steps": 0
+  }
+}
