@@ -1,5 +1,7 @@
 # Project progress
 
+**7 December 2026 — heatmap training reached 256 updates.** The interactive notebook entered prediction after saving the final training state and passing the gradient and frozen-parameter checks. Its frame subset wrapper omitted the class names needed to decode predictions. The wrapper now forwards the original shard's class mapping. The existing session can resume from `heatmap/development/training-state.pt`. Development AP is pending.
+
 **7 December 2026 — proposal-head trial implemented.** Recovery Diagnostics v4 saved the split, the same validated counts, three figures and nine example records. After reviewing them, we selected the heatmap branch and submitted [CMHT Recovery Heatmap v1](https://www.kaggle.com/code/izhannasir/cmht-recovery-heatmap) on T4. The connector saved zero private inputs. The training and scoring code is ready, and the first optimizer update and AP result await an owner-attached run. [Plan and input list](RECOVERY_IMPLEMENTATION_PLAN.md) · [Small result files](runs/recovery-diagnostics-v4)
 
 Recovery Diagnostics v3 found no private input after the connector saved the plotting cells. The owner attachment requested for v3 is the same Frozen Target Predictions v4 used successfully by v2. The completed v2 results remain available by version.

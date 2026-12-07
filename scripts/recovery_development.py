@@ -8,6 +8,7 @@ class FrameView:
         self.indices = indices
         self.frame_ids = [shard.frame_ids[i] for i in indices]
         self.infos = [shard.infos[i] for i in indices]
+        self.class_names = shard.class_names
         self.drive, self.group = shard.drive, shard.group
         self.collate_batch, self.suppress_radar = shard.collate_batch, shard.suppress_radar
 
