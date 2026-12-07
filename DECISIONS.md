@@ -528,3 +528,9 @@ to target assignment, loss policy or taxonomy was approved or enabled.
 Keep center-validity, shared-cell ownership, Bike loss masking and
 empty-proposal handling opt-in. Require review of background support
 and separate execution approval before the bounded GPU run.
+
+## 2026-12-07 - A5 diagnostic approval and halt
+
+The approved supervision policies and 7,500 MiB memory threshold apply
+only to the bounded learning diagnostic. On the failed integrity check,
+stopped without a retry. Production background supervision remains open.

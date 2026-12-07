@@ -757,3 +757,9 @@ original scoring contract and all M3/M4/M5 records.
 Verified corrected dense counts and the masked native head fixture.
 The GPU memory preflight and scientific approval gates remain open.
 [Correction record](runs/local-a5-cpu-audit-20261207-v1/corrections.md)
+
+## 2026-12-07 - A5 first GPU probe halted at instrumentation gate
+
+GPU preflight and initial checkpoint parity passed. The first dense-only
+exposure stopped at the inherited ROI-dependent event verification hook.
+No backward, weight updates, or restoration ran. See the preserved trace.

@@ -1,0 +1,62 @@
+{
+  "baseline": {
+    "dusk_clear_0": {
+      "best_proposal_iou": [
+        0.5745603940355578,
+        0.43189547824561714,
+        0.5982876699430434
+      ],
+      "detections": 21,
+      "fp": 18,
+      "gt": 3,
+      "matched_iou": [
+        0.6347030587499163,
+        0.5375794946185027,
+        0.649162144370602
+      ],
+      "matches": 3,
+      "proposal_hits": {
+        "0.25": 3,
+        "0.5": 2,
+        "0.7": 0
+      }
+    },
+    "night_rain_1": {
+      "best_proposal_iou": [
+        0.6256499889100315
+      ],
+      "detections": 9,
+      "fp": 8,
+      "gt": 1,
+      "matched_iou": [
+        0.7131210822309567
+      ],
+      "matches": 1,
+      "proposal_hits": {
+        "0.25": 1,
+        "0.5": 1,
+        "0.7": 0
+      }
+    },
+    "night_rain_2": {
+      "best_proposal_iou": [
+        0.42245366118579575
+      ],
+      "detections": 8,
+      "fp": 8,
+      "gt": 1,
+      "matched_iou": [],
+      "matches": 0,
+      "proposal_hits": {
+        "0.25": 1,
+        "0.5": 0,
+        "0.7": 0
+      }
+    }
+  },
+  "checkpoint": "0f248b0affdc0ff09333bd7c4cc751a2535299abb7491e8acd6340851d7dc034",
+  "resources": {
+    "gpu": "NVIDIA GeForce RTX 3080, 8376",
+    "host_available_kib": 15088812
+  }
+}

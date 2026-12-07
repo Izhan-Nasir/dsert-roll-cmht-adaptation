@@ -1,0 +1,14 @@
+{
+  "scope": "a5_bounded_gradient_and_tiny_set",
+  "holdout": "night_rain_0",
+  "limits": {
+    "phase1_updates": 4,
+    "phase2_updates": 4,
+    "gpu_forwards": 41,
+    "timeout_seconds": 300
+  },
+  "supervision_resolution": "approved",
+  "scientific_confirmation_reference": "Sameer bounded diagnostic approval, subject to documented authority",
+  "cpu_audit_sha256": "671c5c0577109a48917d09b0fbdb8c759bee731d0267b5d4b4c66aba0611562f",
+  "supervision_audit_sha256": "fe4faaa0cd1ecfdb58170e69accf665c53841a85bc830cb812d2b1a809b15cf4"
+}
