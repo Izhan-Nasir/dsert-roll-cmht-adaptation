@@ -546,3 +546,7 @@ Preserve the mixed learning result. Review ROI ranking and annotation support be
 ## 2026-12-07 - A5 phase isolation pending approval
 
 Prioritize the dense-only checkpoint comparison. Preserve both measured joint endpoints and the native evaluator. Any trace or supervision amendment needs separate approval.
+
+## 2026-12-07 - Pause A5 and preserve original seals
+
+Investigate frozen domain shift on the separate branch. Candidate width calibration is an exploratory proposal only. Do not change conversion, point clouds or the scoring contract.

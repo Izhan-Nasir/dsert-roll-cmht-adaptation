@@ -775,3 +775,7 @@ Completed 32 updates and 146 forwards. Proposal localization improved while AP a
 ## 2026-12-07 - A5 CPU ranking and sampler review complete
 
 Native AP replay matched both endpoints. Prepared a nine-forward update-16 probe and optional trace. No new GPU work ran.
+
+## 2026-12-07 - CPU domain-shift investigation
+
+Completed frozen geometry, sparse support, model error and native oracle audits on the permitted development population. A7 and A6 proposals remain separately gated.
