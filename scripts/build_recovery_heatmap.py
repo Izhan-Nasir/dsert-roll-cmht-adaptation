@@ -6,9 +6,11 @@ from pathlib import Path
 from build_target_shard_forward import build as build_frozen
 
 
-def build(method="heatmap"):
+def build(method="heatmap", refit=False):
     if method not in ("heatmap", "geometry", "capacity"):
         raise ValueError("Unknown development recipe")
+    if refit and method != "capacity":
+        raise ValueError("Refit requires the selected capacity recipe")
     notebook = build_frozen(with_scoring=False)
     driver, runtime = notebook["cells"][-2:]
     source = "".join(driver["source"])
@@ -43,6 +45,12 @@ def build(method="heatmap"):
         raise ValueError("Capacity selection differs from the successful probe")
     (out/"capacity-inventory.json")""".format(locked))
         source = source.replace("recovery_split=split)", "recovery_split=split, capacity=capacity)")
+    if refit:
+        start = source.index("    import hashlib\n    split_path")
+        end = source.index("    shards = [dataset]", start)
+        source = source[:start] + source[end:]
+        source = source.replace("'capacity', \"development\", out, recovery_split=split, capacity=capacity",
+                                "'capacity', 'night_rain_2', out, capacity=capacity")
     driver["source"] = source.splitlines(True)
     ast.parse(source.split("\n", 1)[1], feature_version=(3, 6))
     if method in ("heatmap", "capacity"):
@@ -53,6 +61,15 @@ folder = Path("/kaggle/working/heatmap/development")
 subprocess.run([str(prefix/"bin/python"), "/tmp/score_recovery_development.py",
                 str(mounted("frozen-target-ap.json").parent), str(mounted("recovery-split.json")), str(folder)],
                cwd="/tmp", env=dict(env, CUDA_VISIBLE_DEVICES=""), check=True)
+"""
+        if refit:
+            scoring = """
+import shutil
+shutil.copyfile(root/"source/detection/al3d_det/datasets/dsert/dsert_eval_detection.py", "/tmp/upstream_eval.py")
+folder = Path("/kaggle/working/capacity/night_rain_2")
+subprocess.run([str(prefix/"bin/python"), "/tmp/score_cmht_adapted.py",
+                str(mounted("frozen-target-ap.json").parent), str(folder), "capacity", "night_rain_2",
+                str(folder/"adapted-target-ap.json")], cwd="/tmp", env=dict(env, CUDA_VISIBLE_DEVICES=""), check=True)
 """
         runtime["source"] += scoring.replace("/heatmap/development", "/" + method + "/development").splitlines(True)
     else:

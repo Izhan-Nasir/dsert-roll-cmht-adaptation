@@ -40,7 +40,7 @@ def score(frozen, adapted, method, drive):
     ap = metrics["vehicle_ap"]
     metrics.update(method=method, drive=drive, frozen_vehicle_ap=baseline["vehicle_ap"],
                    recovery_points=None if ap is None else 100*(ap-baseline["vehicle_ap"]))
-    if method == "heatmap":
+    if method in ("heatmap", "capacity"):
         from collections import Counter
         from diagnose_recovery import diagnose
         diagnostics = {}
@@ -65,7 +65,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("frozen", type=Path)
     parser.add_argument("adapted", type=Path)
-    parser.add_argument("method", choices=("A3", "A4", "heatmap"))
+    parser.add_argument("method", choices=("A3", "A4", "heatmap", "capacity"))
     parser.add_argument("drive")
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
