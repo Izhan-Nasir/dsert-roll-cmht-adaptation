@@ -9,7 +9,7 @@ from build_target_shard_forward import build as build_frozen
 
 def build(method, drive):
     drives = ("dusk_clear_0", "night_rain_0", "night_rain_1", "night_rain_2")
-    if method not in ("A3", "A4") or drive not in drives:
+    if method not in ("A3", "A4", "heatmap") or drive not in drives:
         raise ValueError("Unknown fold")
     notebook = build_frozen(with_scoring=False)
     driver, runtime = notebook["cells"][-2:]
@@ -36,7 +36,10 @@ def build(method, drive):
     lines = lines[:begin] + replacement.replace("METHOD", repr(method)).replace("HOLDOUT", repr(drive)) + lines[end:]
     driver["source"] = lines.splitlines(True)
     helpers = []
-    for name in ("cmht_adaptation", "train_cmht_fold", "waymo_vehicle_eval", "score_cmht_adapted"):
+    modules = ["cmht_adaptation", "train_cmht_fold", "waymo_vehicle_eval", "score_cmht_adapted"]
+    if method == "heatmap":
+        modules.extend(["recovery_heatmap", "proposal_recall", "diagnose_recovery"])
+    for name in modules:
         src = (Path(__file__).resolve().parent / (name + ".py")).read_text(encoding="utf-8")
         ast.parse(src, feature_version=(3, 6))
         helpers.append(dict(id=name, cell_type="code", metadata={}, outputs=[], execution_count=None,

@@ -1,10 +1,12 @@
 # Cross-dataset Vehicle 3D detection from DSERT-RoLL to CMHT
 
-**Results available as of 6 December 2026**
+**Results available as of 7 December 2026**
 
 ## Abstract
 
 We measured how a released DSERT-RoLL multimodal 3D detector transfers to CMHT and whether updating a small part of the detector recovers Vehicle average precision (AP). We scored 352 frames from 22 DSERT-RoLL validation sequences and 8,996 eligible frames from four CMHT drives. The frozen detector lost 15.25–46.44 AP points across target drives relative to source evaluations with the same active sensor types. On the completed held-out drive, `night_rain_2`, partial fine-tuning (A3) scored 60.85% AP and rank-four adaptation (A4) scored 63.42%, compared with 65.01% before adaptation. A4 lost less AP than A3 on this fold. Both adaptation methods finished below the frozen baseline. The other six fits and bootstrap confidence intervals remain pending.
+
+In the subsequent proposal-head experiment, we updated 1,731 parameters and scored 1,671 reserved validation frames from the three development drives. Vehicle AP changed from 84.38% to 84.22% on dusk_clear_0, from 0.00% to 0.00% on night_rain_0, and from 47.70% to 48.13% on night_rain_1. Equal-drive mean AP increased by 0.09 points, meeting the prespecified selection rule. Across the three windows, high-confidence unmatched detections fell from 364 to 294, while top-100 proposal hits fell from 410 to 407 of 627 labels. The corresponding held-out heatmap evaluation is pending. [Development scores](../runs/recovery-heatmap-v3/development-ap.json)
 
 ## 1. Research questions
 

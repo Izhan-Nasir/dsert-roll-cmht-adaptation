@@ -1,5 +1,7 @@
 # Recovering Vehicle AP on CMHT
 
+**Selection checkpoint, 7 December 2026.** The [completed development fit](runs/recovery-heatmap-v3/development-ap.json) improved equal-drive mean AP by 0.09023 points. Lock the final center-heatmap convolution (1,728 weights and 3 biases), seed 2026, drive-balanced sampling, AdamW at 0.0001, zero weight decay, and 256 updates of four frames each. Refit from the released weights on all 8,349 eligible frames of the three development drives, sampled with replacement. Score night_rain_2 once with the existing evaluator and frozen reference. The validation gain has no paired confidence interval.
+
 **Approved 7 December 2026.** The immediate objective is positive held-out recovery under the existing Vehicle metric. On the previously examined `night_rain_2` holdout, the frozen reference is 65.01% AP. Its matched source reference is 83.39%. A3 achieved 60.85% and A4 achieved 63.42%. A positive gain over frozen and closure of the full 18.37-point gap are distinct outcomes. [Verified results](runs/adapted-night-rain-2/summary.json)
 
 ## 1. Freeze the development split

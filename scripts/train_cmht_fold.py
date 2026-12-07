@@ -112,7 +112,7 @@ def train_fold(model, shards, method, holdout, out, recovery_split=None):
     initial = parity_prediction() if method == "A4" else None
     repeated = parity_prediction() if method == "A4" else None
     torch.manual_seed(2026)
-    if recovery_split is None:
+    if method != "heatmap":
         trainable = configure(model, method)
     else:
         from recovery_heatmap import configure_heatmap

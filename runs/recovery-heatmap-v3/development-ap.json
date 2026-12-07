@@ -1,0 +1,136 @@
+{
+  "split_sha256": "2f96a92681cf2115399a91560bcd729d12ce4d1ad7b26d35e6022939faa8182b",
+  "scores": {
+    "validation": {
+      "dusk_clear_0": {
+        "frozen": {
+          "vehicle_ap": 0.8438172936439514,
+          "frame_count": 676,
+          "predicted_boxes": 6035,
+          "gt_boxes": 226,
+          "proposal_hits": 215,
+          "proposal_recall": 0.9513274336283186,
+          "unmatched_score_ge_0.5": 131
+        },
+        "adapted": {
+          "vehicle_ap": 0.8422375321388245,
+          "frame_count": 676,
+          "predicted_boxes": 5587,
+          "gt_boxes": 226,
+          "proposal_hits": 215,
+          "proposal_recall": 0.9513274336283186,
+          "unmatched_score_ge_0.5": 99
+        },
+        "gain_points": -0.1579761505126953
+      },
+      "night_rain_0": {
+        "frozen": {
+          "vehicle_ap": 0.0,
+          "frame_count": 622,
+          "predicted_boxes": 3635,
+          "gt_boxes": 150,
+          "proposal_hits": 0,
+          "proposal_recall": 0.0,
+          "unmatched_score_ge_0.5": 73
+        },
+        "adapted": {
+          "vehicle_ap": 0.0,
+          "frame_count": 622,
+          "predicted_boxes": 3559,
+          "gt_boxes": 150,
+          "proposal_hits": 0,
+          "proposal_recall": 0.0,
+          "unmatched_score_ge_0.5": 68
+        },
+        "gain_points": 0.0
+      },
+      "night_rain_1": {
+        "frozen": {
+          "vehicle_ap": 0.4769948720932007,
+          "frame_count": 373,
+          "predicted_boxes": 3272,
+          "gt_boxes": 251,
+          "proposal_hits": 195,
+          "proposal_recall": 0.7768924302788844,
+          "unmatched_score_ge_0.5": 160
+        },
+        "adapted": {
+          "vehicle_ap": 0.48128148913383484,
+          "frame_count": 373,
+          "predicted_boxes": 3104,
+          "gt_boxes": 251,
+          "proposal_hits": 192,
+          "proposal_recall": 0.7649402390438247,
+          "unmatched_score_ge_0.5": 127
+        },
+        "gain_points": 0.4286617040634155
+      }
+    },
+    "train_sample": {
+      "dusk_clear_0": {
+        "frozen": {
+          "vehicle_ap": 0.7609192728996277,
+          "frame_count": 64,
+          "predicted_boxes": 1136,
+          "gt_boxes": 217,
+          "proposal_hits": 174,
+          "proposal_recall": 0.8018433179723502,
+          "unmatched_score_ge_0.5": 4
+        },
+        "adapted": {
+          "vehicle_ap": 0.7690080404281616,
+          "frame_count": 64,
+          "predicted_boxes": 1092,
+          "gt_boxes": 217,
+          "proposal_hits": 174,
+          "proposal_recall": 0.8018433179723502,
+          "unmatched_score_ge_0.5": 2
+        },
+        "gain_points": 0.8088767528533936
+      },
+      "night_rain_0": {
+        "frozen": {
+          "vehicle_ap": 0.817481517791748,
+          "frame_count": 64,
+          "predicted_boxes": 663,
+          "gt_boxes": 107,
+          "proposal_hits": 91,
+          "proposal_recall": 0.8504672897196262,
+          "unmatched_score_ge_0.5": 2
+        },
+        "adapted": {
+          "vehicle_ap": 0.8203898668289185,
+          "frame_count": 64,
+          "predicted_boxes": 622,
+          "gt_boxes": 107,
+          "proposal_hits": 91,
+          "proposal_recall": 0.8504672897196262,
+          "unmatched_score_ge_0.5": 1
+        },
+        "gain_points": 0.290834903717041
+      },
+      "night_rain_1": {
+        "frozen": {
+          "vehicle_ap": 0.9848723411560059,
+          "frame_count": 64,
+          "predicted_boxes": 493,
+          "gt_boxes": 64,
+          "proposal_hits": 60,
+          "proposal_recall": 0.9375,
+          "unmatched_score_ge_0.5": 0
+        },
+        "adapted": {
+          "vehicle_ap": 0.9844762682914734,
+          "frame_count": 64,
+          "predicted_boxes": 491,
+          "gt_boxes": 64,
+          "proposal_hits": 60,
+          "proposal_recall": 0.9375,
+          "unmatched_score_ge_0.5": 0
+        },
+        "gain_points": -0.03960728645324707
+      }
+    }
+  },
+  "mean_validation_gain_points": 0.09022851785024007
+}
