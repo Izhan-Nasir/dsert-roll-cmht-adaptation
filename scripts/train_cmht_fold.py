@@ -76,7 +76,7 @@ def train_fold(model, shards, method, holdout, out, recovery_split=None):
     counts = {d: len(v) for d, v in ids.items()}
     expected = {"dusk_clear_0":3377, "night_rain_0":3108, "night_rain_1":1864, "night_rain_2":647}
     if recovery_split is not None:
-        if method != "heatmap" or holdout != "development":
+        if method not in ("heatmap", "geometry") or holdout != "development":
             raise ValueError("Invalid development run")
         del expected["night_rain_2"]
     if counts != expected:
@@ -112,11 +112,11 @@ def train_fold(model, shards, method, holdout, out, recovery_split=None):
     initial = parity_prediction() if method == "A4" else None
     repeated = parity_prediction() if method == "A4" else None
     torch.manual_seed(2026)
-    if method != "heatmap":
+    if method not in ("heatmap", "geometry"):
         trainable = configure(model, method)
     else:
         from recovery_heatmap import configure_heatmap
-        trainable = configure_heatmap(model)
+        trainable = configure_heatmap(model, geometry=(method == "geometry"))
         (out/"active-parameters.json").write_text(json.dumps(
             {name: p.numel() for name, p in trainable.items()}, indent=2))
     if initial is not None:

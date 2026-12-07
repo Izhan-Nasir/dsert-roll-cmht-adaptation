@@ -6,7 +6,9 @@ from pathlib import Path
 from build_target_shard_forward import build as build_frozen
 
 
-def build():
+def build(method="heatmap"):
+    if method not in ("heatmap", "geometry"):
+        raise ValueError("Unknown development recipe")
     notebook = build_frozen(with_scoring=False)
     driver, runtime = notebook["cells"][-2:]
     source = "".join(driver["source"])
@@ -26,9 +28,16 @@ def build():
         for shard in shards:
             shard.close()
 """ + source[end:]
+    source = source.replace('train_fold(model, shards, "heatmap",', 'train_fold(model, shards, ' + repr(method) + ',')
+    if method == "geometry":
+        source = source.replace("    from train_cmht_fold import train_fold", """    from inventory_recovery_capacity import inventory
+    capacity = inventory(model)
+    (out/"capacity-inventory.json").write_text(json.dumps(capacity, indent=2))
+    from train_cmht_fold import train_fold""")
     driver["source"] = source.splitlines(True)
     ast.parse(source.split("\n", 1)[1], feature_version=(3, 6))
-    runtime["source"] += """
+    if method == "heatmap":
+        runtime["source"] += """
 import shutil
 shutil.copyfile(root/"source/detection/al3d_det/datasets/dsert/dsert_eval_detection.py", "/tmp/upstream_eval.py")
 folder = Path("/kaggle/working/heatmap/development")
@@ -36,10 +45,16 @@ subprocess.run([str(prefix/"bin/python"), "/tmp/score_recovery_development.py",
                 str(mounted("frozen-target-ap.json").parent), str(mounted("recovery-split.json")), str(folder)],
                cwd="/tmp", env=dict(env, CUDA_VISIBLE_DEVICES=""), check=True)
 """.splitlines(True)
+    else:
+        runtime["source"] += ['print("GEOMETRY_PREDICTIONS_SAVED", "/kaggle/working/geometry/development", flush=True)\n']
     helpers = []
-    for name in ("recovery_heatmap", "recovery_development", "cmht_adaptation", "train_cmht_fold",
-                 "score_cmht_adapted", "waymo_vehicle_eval", "proposal_recall", "diagnose_recovery",
-                 "score_recovery_development"):
+    names = ["recovery_heatmap", "recovery_development", "cmht_adaptation", "train_cmht_fold"]
+    if method == "geometry":
+        names.append("inventory_recovery_capacity")
+    if method == "heatmap":
+        names.extend(["score_cmht_adapted", "waymo_vehicle_eval", "proposal_recall",
+                      "diagnose_recovery", "score_recovery_development"])
+    for name in names:
         source = Path(__file__).with_name(name + ".py").read_text(encoding="utf-8")
         ast.parse(source, feature_version=(3, 6))
         helpers.append(dict(id=name, cell_type="code", metadata={}, outputs=[], execution_count=None,

@@ -1,0 +1,24 @@
+{
+  "vehicle_ap": 0.6637470722198486,
+  "frame_count": 3377,
+  "predicted_boxes": 48921,
+  "gt_boxes": 1694,
+  "method": "heatmap",
+  "drive": "dusk_clear_0",
+  "frozen_vehicle_ap": 0.6644017696380615,
+  "recovery_points": -0.06546974182128906,
+  "diagnostics": {
+    "frozen": {
+      "proposal_hits": 1296,
+      "proposal_recall": 0.7650531286894924,
+      "matched_vehicle_labels": 1332,
+      "unmatched_score_ge_05": 393
+    },
+    "adapted": {
+      "proposal_hits": 1301,
+      "proposal_recall": 0.768004722550177,
+      "matched_vehicle_labels": 1335,
+      "unmatched_score_ge_05": 333
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Recovering Vehicle AP on CMHT
 
+**Active implementation.** The [geometry, alignment and parameter-inventory plan](FIXED_ARCHITECTURE_EXPERIMENT.md) uses the pinned release evaluator for all new primary comparisons. Historical common-region AP values below retain their original definition.
+
 **Architecture constraint for future fits.** Follow the [fixed-architecture decision](DECISIONS.md). The proposed center and height trial would unfreeze existing output convolutions. Any capacity comparison would unfreeze additional existing weights within the same detector. This constraint supersedes the earlier option below to refit A4 using rank-four factors.
 
 **10% fine-tuning experiment.** Target approximately 12,171,241 of the released model's 121,712,405 existing parameters. Count distinct parameter elements on the restored detector with `named_parameters()`. Record module names, tensor shapes, exact numerator and percentage before training. Use complete functional blocks and report the achieved percentage. Start with the dense proposal head and late bird's-eye-view LiDAR features that supply it. Inventory the final active LiDAR backbone blocks if more capacity is needed. Exclude suppressed sensor branches and verify gradient coverage on representative training frames. The exact block list awaits this inventory.
