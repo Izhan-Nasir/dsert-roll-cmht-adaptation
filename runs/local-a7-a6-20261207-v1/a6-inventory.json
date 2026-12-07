@@ -1,0 +1,58 @@
+{
+  "total": 121712405,
+  "hooks": {
+    "lidar.vfe": {
+      "type": "DynamicMeanVFE",
+      "parameters": 0
+    },
+    "lidar.backbone3d.conv1": {
+      "type": "SparseSequential",
+      "parameters": 27840
+    },
+    "lidar.backbone3d.conv2": {
+      "type": "SparseSequential",
+      "parameters": 124864
+    },
+    "lidar.backbone3d.conv3": {
+      "type": "SparseSequential",
+      "parameters": 498560
+    },
+    "lidar.backbone3d.conv4": {
+      "type": "SparseSequential",
+      "parameters": 1992448
+    },
+    "lidar.backbone3d.conv_out": {
+      "type": "SparseSequential",
+      "parameters": 49408
+    },
+    "lidar.map_to_bev": {
+      "type": "HeightCompression",
+      "parameters": 0
+    },
+    "lidar.backbone2d": {
+      "type": "Backbone2D",
+      "parameters": 4576768
+    },
+    "lidar.backbone2d_radar.fusion": {
+      "type": "Conv2d",
+      "parameters": 4718592
+    },
+    "lidar.lidar_radar_union": {
+      "type": "LidarRadarUnion",
+      "parameters": 76288
+    },
+    "lidar.dense_head": {
+      "type": "CenterHead",
+      "parameters": 486731
+    },
+    "lidar.dense_head.shared_conv": {
+      "type": "Sequential",
+      "parameters": 295104
+    }
+  },
+  "sparse_grid": [
+    41,
+    768,
+    384
+  ]
+}

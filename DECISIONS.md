@@ -550,3 +550,7 @@ Prioritize the dense-only checkpoint comparison. Preserve both measured joint en
 ## 2026-12-07 - Pause A5 and preserve original seals
 
 Investigate frozen domain shift on the separate branch. Candidate width calibration is an exploratory proposal only. Do not change conversion, point clouds or the scoring contract.
+
+## 2026-12-07 - Close A7 and prepare frozen A6
+
+Retain the negative width-calibration result without tuning the multiplier. Require explicit approval for frozen feature extraction and a separate source thinning diagnostic. No backbone or A5 training is authorized.

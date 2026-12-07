@@ -779,3 +779,7 @@ Native AP replay matched both endpoints. Prepared a nine-forward update-16 probe
 ## 2026-12-07 - CPU domain-shift investigation
 
 Completed frozen geometry, sparse support, model error and native oracle audits on the permitted development population. A7 and A6 proposals remain separately gated.
+
+## 2026-12-07 - A7 pilot complete and archived
+
+Three CPU internal splits produced +0.203 equal-drive AP with −1.077 on dusk. The prespecified gate failed. The A6 hooks, 24-frame-forward roster and thinning proposal are ready for separate review.

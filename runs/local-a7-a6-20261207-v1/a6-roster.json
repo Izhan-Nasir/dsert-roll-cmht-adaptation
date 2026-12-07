@@ -1,0 +1,355 @@
+{
+  "forwards": 24,
+  "source": [
+    {
+      "frame": "Clear/2025_04_14_03_15_38/13",
+      "gt_index": 0,
+      "distance": 8.247427694543152,
+      "dimensions": [
+        4.64719,
+        1.909678,
+        1.598577
+      ],
+      "object_points": 4225,
+      "sealed_prediction_sha256": "8897a975d5b93ded078a4d305a66018a32f36a3774535e9e2d4db98edb2d51a9",
+      "matched_target_anchor": "dusk_clear_0/3999",
+      "mode": "SE",
+      "radar_retained": true
+    },
+    {
+      "frame": "Clear/2025_04_14_03_15_38/13",
+      "gt_index": 0,
+      "distance": 8.247427694543152,
+      "dimensions": [
+        4.64719,
+        1.909678,
+        1.598577
+      ],
+      "object_points": 4225,
+      "sealed_prediction_sha256": "ab7575e05071276b9c4e647b4c13a63fbfe4cd45b7c73e821de50228a2b6d632",
+      "matched_target_anchor": "dusk_clear_0/3999",
+      "mode": "SER",
+      "radar_retained": false
+    },
+    {
+      "frame": "Clear/2025_04_14_03_02_53/59",
+      "gt_index": 0,
+      "distance": 14.638743482727058,
+      "dimensions": [
+        4.722451,
+        2.031306,
+        1.615682
+      ],
+      "object_points": 1728,
+      "sealed_prediction_sha256": "4917239b6b6b12e1921020f5cb3d98728534ac383c67ed1afdeaec7a3f118da3",
+      "matched_target_anchor": "dusk_clear_0/1677",
+      "mode": "SE",
+      "radar_retained": true
+    },
+    {
+      "frame": "Clear/2025_04_14_03_02_53/59",
+      "gt_index": 0,
+      "distance": 14.638743482727058,
+      "dimensions": [
+        4.722451,
+        2.031306,
+        1.615682
+      ],
+      "object_points": 1728,
+      "sealed_prediction_sha256": "2d653185e3a1c32fec14f2187bd893d73fc6c625767a70b8ce07a4835d3cab82",
+      "matched_target_anchor": "dusk_clear_0/1677",
+      "mode": "SER",
+      "radar_retained": false
+    },
+    {
+      "frame": "Fog/2025_04_16_06_09_59/14",
+      "gt_index": 0,
+      "distance": 8.134346681151195,
+      "dimensions": [
+        4.409099,
+        2.049005,
+        1.794429
+      ],
+      "object_points": 1607,
+      "sealed_prediction_sha256": "03b4a7cb67410fcaeaa5a75aa869b76d604fc498b5b4c5b110e620ac61236935",
+      "matched_target_anchor": "night_rain_1/711",
+      "mode": "SE",
+      "radar_retained": true
+    },
+    {
+      "frame": "Fog/2025_04_16_06_09_59/14",
+      "gt_index": 0,
+      "distance": 8.134346681151195,
+      "dimensions": [
+        4.409099,
+        2.049005,
+        1.794429
+      ],
+      "object_points": 1607,
+      "sealed_prediction_sha256": "27a795ef62bbaf93771f4d0f65c4532c200c43fb965119cdf25f50b9f5a9643d",
+      "matched_target_anchor": "night_rain_1/711",
+      "mode": "SER",
+      "radar_retained": false
+    },
+    {
+      "frame": "Heavy_Rain/2025_07_16_15_40_24/88",
+      "gt_index": 1,
+      "distance": 11.863977976493334,
+      "dimensions": [
+        4.701139,
+        2.1,
+        1.892658
+      ],
+      "object_points": 1482,
+      "sealed_prediction_sha256": "180c1cf7c64fcc0b033e598628774bb437afc9d54cc700fbc9d94d64cafa4205",
+      "matched_target_anchor": "night_rain_1/650",
+      "mode": "SE",
+      "radar_retained": true
+    },
+    {
+      "frame": "Heavy_Rain/2025_07_16_15_40_24/88",
+      "gt_index": 1,
+      "distance": 11.863977976493334,
+      "dimensions": [
+        4.701139,
+        2.1,
+        1.892658
+      ],
+      "object_points": 1482,
+      "sealed_prediction_sha256": "11c7b136942852a3f6a75cc61cc98e25931cf17c7d81d973937e76975f846857",
+      "matched_target_anchor": "night_rain_1/650",
+      "mode": "SER",
+      "radar_retained": false
+    },
+    {
+      "frame": "Heavy_Snow/2025_02_12_07_54_14/91",
+      "gt_index": 0,
+      "distance": 18.76853917743381,
+      "dimensions": [
+        4.674115,
+        2.323548,
+        1.635543
+      ],
+      "object_points": 1162,
+      "sealed_prediction_sha256": "c419cebd7f92255ec58f68e2c578cc5e5ae20a26b10c5c27b757aa0ecf0b2282",
+      "matched_target_anchor": "night_rain_2/331",
+      "mode": "SE",
+      "radar_retained": true
+    },
+    {
+      "frame": "Heavy_Snow/2025_02_12_07_54_14/91",
+      "gt_index": 0,
+      "distance": 18.76853917743381,
+      "dimensions": [
+        4.674115,
+        2.323548,
+        1.635543
+      ],
+      "object_points": 1162,
+      "sealed_prediction_sha256": "740110446508ed907e59a4d2ecdddc83cbf95d1c12381df38b090bce46155c79",
+      "matched_target_anchor": "night_rain_2/331",
+      "mode": "SER",
+      "radar_retained": false
+    },
+    {
+      "frame": "Light_Rain/2025_07_16_14_24_33/136",
+      "gt_index": 2,
+      "distance": 23.459417329063257,
+      "dimensions": [
+        4.934052,
+        2.285541,
+        1.750203
+      ],
+      "object_points": 265,
+      "sealed_prediction_sha256": "87b389e17597110a51661dec749cd5013d6e8608dc888a1a7e0cc938a834f918",
+      "matched_target_anchor": "night_rain_2/562",
+      "mode": "SE",
+      "radar_retained": true
+    },
+    {
+      "frame": "Light_Rain/2025_07_16_14_24_33/136",
+      "gt_index": 2,
+      "distance": 23.459417329063257,
+      "dimensions": [
+        4.934052,
+        2.285541,
+        1.750203
+      ],
+      "object_points": 265,
+      "sealed_prediction_sha256": "ce17de97cb91d9a3fb6821855548fca5f2983678667ae386ab651fc4a230d15c",
+      "matched_target_anchor": "night_rain_2/562",
+      "mode": "SER",
+      "radar_retained": false
+    }
+  ],
+  "target": [
+    {
+      "frame": "dusk_clear_0/3999",
+      "gt_index": 0,
+      "distance": 8.342705726623535,
+      "dimensions": [
+        4.443786144256592,
+        2.0549206733703613,
+        1.440223217010498
+      ],
+      "object_points": 572,
+      "sealed_prediction_sha256": "ae3ac3510d1a7fbbd8aa43cf0d1bf5cda3d7788b8a019d2895f1eceff4d0b590",
+      "mode": "CMHT",
+      "radar_retained": true
+    },
+    {
+      "frame": "dusk_clear_0/380",
+      "gt_index": 0,
+      "distance": 11.03842830657959,
+      "dimensions": [
+        4.209687232971191,
+        2.411799192428589,
+        1.7623629570007324
+      ],
+      "object_points": 458,
+      "sealed_prediction_sha256": "b593ef7ac17fef2b42ccd169d39695010c83d06065228ed34307e9a8b41a7f95",
+      "mode": "CMHT",
+      "radar_retained": true
+    },
+    {
+      "frame": "dusk_clear_0/1677",
+      "gt_index": 0,
+      "distance": 15.091111183166504,
+      "dimensions": [
+        4.482931613922119,
+        2.0427029132843018,
+        1.6281105279922485
+      ],
+      "object_points": 199,
+      "sealed_prediction_sha256": "509726969cdb147bb562497b2c092b479e62f174f63e2dfa656b82705f9e70c2",
+      "mode": "CMHT",
+      "radar_retained": true
+    },
+    {
+      "frame": "dusk_clear_0/4723",
+      "gt_index": 0,
+      "distance": 18.105253219604492,
+      "dimensions": [
+        4.702749252319336,
+        2.0802230834960938,
+        1.6125495433807373
+      ],
+      "object_points": 152,
+      "sealed_prediction_sha256": "62634363b06979ae1de28045ce831910e974f7c898a2093e94f8e3bdfc5524e0",
+      "mode": "CMHT",
+      "radar_retained": true
+    },
+    {
+      "frame": "night_rain_1/711",
+      "gt_index": 2,
+      "distance": 6.612488746643066,
+      "dimensions": [
+        4.193565368652344,
+        1.6954998970031738,
+        1.4521667957305908
+      ],
+      "object_points": 830,
+      "sealed_prediction_sha256": "a67895d5f7af68c63633b7d52a0c4fe27582c7ba90edb1e60047622853d018b8",
+      "mode": "CMHT",
+      "radar_retained": false
+    },
+    {
+      "frame": "night_rain_1/1440",
+      "gt_index": 1,
+      "distance": 8.232584953308105,
+      "dimensions": [
+        5.29484748840332,
+        2.0234322547912598,
+        1.814078450202942
+      ],
+      "object_points": 1382,
+      "sealed_prediction_sha256": "d639df788f3f650c85280700b38d6ec7d1b6b7aaa4519873777a7ba31e397814",
+      "mode": "CMHT",
+      "radar_retained": false
+    },
+    {
+      "frame": "night_rain_1/650",
+      "gt_index": 3,
+      "distance": 10.938429832458496,
+      "dimensions": [
+        4.550185203552246,
+        1.9384595155715942,
+        1.4822648763656616
+      ],
+      "object_points": 445,
+      "sealed_prediction_sha256": "fe6679cd16cb9bbf2c5ccf4bba2f182140488e930d01ef95a274ee540976bb8d",
+      "mode": "CMHT",
+      "radar_retained": false
+    },
+    {
+      "frame": "night_rain_1/67",
+      "gt_index": 1,
+      "distance": 14.451383590698242,
+      "dimensions": [
+        5.101273059844971,
+        1.9513431787490845,
+        1.6422983407974243
+      ],
+      "object_points": 132,
+      "sealed_prediction_sha256": "7e45c05c970e618f7483cfeb9641784fcb194d7ee307f8f899393928a79ab6dc",
+      "mode": "CMHT",
+      "radar_retained": false
+    },
+    {
+      "frame": "night_rain_2/331",
+      "gt_index": 0,
+      "distance": 8.149127006530762,
+      "dimensions": [
+        4.548529148101807,
+        1.7781662940979004,
+        1.6038243770599365
+      ],
+      "object_points": 912,
+      "sealed_prediction_sha256": "4022e3f257678ed874adf456a58527341cedb7cf6c743bcc9943d4758e17543b",
+      "mode": "CMHT",
+      "radar_retained": false
+    },
+    {
+      "frame": "night_rain_2/408",
+      "gt_index": 2,
+      "distance": 11.040377616882324,
+      "dimensions": [
+        4.160572052001953,
+        1.8769692182540894,
+        1.6010934114456177
+      ],
+      "object_points": 401,
+      "sealed_prediction_sha256": "e7be0cff86f9b610432045a172f4bcd15b16147b747e1059af59a65490b2e1d3",
+      "mode": "CMHT",
+      "radar_retained": false
+    },
+    {
+      "frame": "night_rain_2/562",
+      "gt_index": 0,
+      "distance": 13.912442207336426,
+      "dimensions": [
+        4.919397830963135,
+        1.7993659973144531,
+        1.3657567501068115
+      ],
+      "object_points": 179,
+      "sealed_prediction_sha256": "97ebef850d0386933c5fac7ef739de76a6094b9824236d9f6237db55c5e3d710",
+      "mode": "CMHT",
+      "radar_retained": false
+    },
+    {
+      "frame": "night_rain_2/315",
+      "gt_index": 0,
+      "distance": 17.579204559326172,
+      "dimensions": [
+        4.548529148101807,
+        1.7781662940979004,
+        1.6038243770599365
+      ],
+      "object_points": 114,
+      "sealed_prediction_sha256": "e92cba7017fd1d7f1c289b9750b6571ae554394b29bbc4ea2c6a58dcef0e1d6e",
+      "mode": "CMHT",
+      "radar_retained": false
+    }
+  ]
+}
