@@ -1,5 +1,20 @@
 # Project progress
 
+## Stopping point · 8 December 2026
+
+Training and held-out scoring are complete. The team stopped further experimentation for time. The final recipe fine-tuned 12,322,507 existing detector parameters (10.12%) and preserved the architecture. Across 8,996 eligible frames, equal-drive mean Vehicle AP rose from 59.13% frozen to 65.60% adapted. Each drive was held out from its own fit. [Kaggle rotations v3](https://www.kaggle.com/code/izhannasir/cmht-recovery-capacity-rotations?scriptVersionId=379593015) · [Score receipt](runs/capacity-rotations-v3/capacity-rotations-summary.json)
+
+| Held-out drive | Frozen AP | Adapted AP | Change (AP points) |
+|---|---:|---:|---:|
+| dusk_clear_0 | 66.44% | 64.28% | −2.16 |
+| night_rain_0 | 36.94% | 56.36% | +19.41 |
+| night_rain_1 | 68.14% | 72.53% | +4.39 |
+| night_rain_2 | 65.01% | 69.23% | +4.21 |
+
+The observed recovery was concentrated on night_rain_0. Excluding that drive leaves a mean gain of 2.15 AP points. Three drives informed recipe selection, so this result describes the four evaluated drives. The differences use unrounded scores and the study's common-region Vehicle 3D AP at 0.50 IoU.
+
+At closeout, Kaggle reported the private CPU paired-interval notebook **running** as version 2 with all four inputs attached. Its output listing contained no result file. Statistical significance remains undetermined. If the result is needed later, read the primary 100-frame / 10-second equal-drive interval and valid replicate count from the saved output, followed by the half- and double-width sensitivity results. [Paired interval notebook](https://www.kaggle.com/code/izhannasir/cmht-capacity-paired-interval)
+
 **8 December 2026 — all four 10.12% rotations complete.** [Kaggle v3](https://www.kaggle.com/code/izhannasir/cmht-recovery-capacity-rotations?scriptVersionId=379593015) published the [combined receipt](runs/capacity-rotations-v3/capacity-rotations-summary.json). The locked recipe scored all 8,996 eligible frames and gained 6.4632 common-region Vehicle AP points over frozen and 6.2531 over heatmap-only in the equal-drive mean. Changes over frozen were +4.2107 on night_rain_2, −2.1577 on dusk_clear_0, +19.4126 on night_rain_0 and +4.3873 on night_rain_1. Each drive was excluded from its own fit. The three development drives informed recipe selection, and prior results on night_rain_2 motivated the follow-up. The completed rotations provide point estimates. A paired capacity confidence interval is pending.
 
 **8 December 2026 — capacity rotations consolidated.** The [private rotations notebook](https://www.kaggle.com/code/izhannasir/cmht-recovery-capacity-rotations) restores the runtime once and runs each of the four CMHT holdouts in a separate cell from the released checkpoint. Each fold saves its state and score. The final cell combines the 8,996 eligible frames and reports equal-drive mean AP change from frozen and heatmap. This supersedes the unstarted single-drive launch. The other three drives contributed to recipe selection.
@@ -267,6 +282,6 @@ The A100 notebook request was accepted, but yielded no hardware report during th
 
 ### Capacity recovery uncertainty, 8 December 2026
 
-Saved the private CPU notebook [CMHT Capacity Paired Interval](https://www.kaggle.com/code/izhannasir/cmht-capacity-paired-interval). Version 1 metadata omitted the requested private inputs. The owner attachment is pending. No significance result has been verified.
+Version 1 of the private CPU notebook omitted the requested private inputs. Version 2 included all four and was running at closeout. [CMHT Capacity Paired Interval](https://www.kaggle.com/code/izhannasir/cmht-capacity-paired-interval)
 
 The primary comparison is the equal-drive mean of paired capacity-minus-frozen AP differences across the four observed drives and fitted models. Each of 1,000 replicates resamples contiguous blocks independently within each drive, applies the identical draw to both detectors, recomputes Waymo Vehicle AP and averages the four differences. Primary widths are 10 seconds at dusk and 100 frames at night, with half/double-width sensitivity. Two-sided percentile limits are in AP points. Per-drive intervals are descriptive. An interval entirely above zero supports a positive conditional recovery on these drives. This analysis does not capture uncertainty across new drives, training seeds or model selection. Interpret valid replicate counts and sensitivity alongside the primary interval.

@@ -2,7 +2,7 @@
 
 **Final capacity run.** The fixed-architecture 10.12% recipe achieved 69.23% Vehicle AP on night_rain_2, up 4.21 points from frozen. The four rotations gained 6.46 points over frozen in the equal-drive mean. Dusk AP decreased by 2.16 points, and the three night drives improved. These are common-region point estimates. Training and scoring for the four capacity rotations are complete. [Verified results](runs/capacity-rotations-v3/capacity-rotations-summary.json)
 
-**Active implementation.** The [geometry, alignment and parameter-inventory plan](FIXED_ARCHITECTURE_EXPERIMENT.md) uses the same common-region Vehicle AP as the completed adaptation experiments. The optional release-settings rescore has been withdrawn.
+**Closed on 8 December 2026.** The team stopped after the four capacity rotations. The observed mean recovery was +6.46 AP points. The paired uncertainty notebook was running on CPU at closeout. The sections below retain the experiment design and earlier checkpoints. [Final per-drive results and uncertainty status](PROGRESS.md#stopping-point--8-december-2026) · [Geometry, alignment and parameter-inventory plan](FIXED_ARCHITECTURE_EXPERIMENT.md)
 
 **Architecture constraint for future fits.** Follow the [fixed-architecture decision](DECISIONS.md). The proposed center and height trial would unfreeze existing output convolutions. Any capacity comparison would unfreeze additional existing weights within the same detector. This constraint supersedes the earlier option below to refit A4 using rank-four factors.
 
