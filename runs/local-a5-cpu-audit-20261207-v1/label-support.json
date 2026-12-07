@@ -1,0 +1,51 @@
+{
+  "held_out": "night_rain_0",
+  "training_only": {
+    "dusk_clear_0": {
+      "native_supervision": {
+        "bike_positive": 0,
+        "clamped_centers": 205,
+        "conflicting_regression_cells": 0,
+        "empty_native_gt": 1425,
+        "frames": 3377,
+        "native_gt": 2635,
+        "outside_map_centers": 205,
+        "outside_map_vehicle_centers": 204,
+        "pedestrian_positive": 27
+      },
+      "unmapped_raw_objects_in_scoring_region": {}
+    },
+    "night_rain_1": {
+      "native_supervision": {
+        "bike_positive": 0,
+        "clamped_centers": 488,
+        "conflicting_regression_cells": 3,
+        "empty_native_gt": 168,
+        "frames": 1864,
+        "native_gt": 4134,
+        "outside_map_centers": 488,
+        "outside_map_vehicle_centers": 488,
+        "pedestrian_positive": 98
+      },
+      "unmapped_raw_objects_in_scoring_region": {
+        "BabyCart": 56,
+        "BicycleRider": 28,
+        "FireHydrant": 1
+      }
+    },
+    "night_rain_2": {
+      "native_supervision": {
+        "bike_positive": 0,
+        "clamped_centers": 105,
+        "conflicting_regression_cells": 0,
+        "empty_native_gt": 150,
+        "frames": 647,
+        "native_gt": 999,
+        "outside_map_centers": 105,
+        "outside_map_vehicle_centers": 105,
+        "pedestrian_positive": 0
+      },
+      "unmapped_raw_objects_in_scoring_region": {}
+    }
+  }
+}

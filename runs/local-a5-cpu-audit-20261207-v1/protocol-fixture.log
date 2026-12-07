@@ -1,0 +1,2 @@
+No CUDA runtime is found, using CUDA_HOME='/home/khanh/dsert-build/cuda-11.1'
+PASS: phase boundaries, convolution-only trainables, normalization/dropout frozen, approval gate, optimizer/parameter/RNG restore

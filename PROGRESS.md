@@ -736,3 +736,18 @@ two quantitative panels, and the reproduction and verification records.
 No new model execution or bootstrap scoring was needed.
 
 [M5 closure](runs/local-m5-final-20261206-v1/README.md)
+
+## 2026-12-07 - A5 CPU audit completed on extension branch
+
+A5 starts from the original checkpoint on a separate research branch.
+Held-out night 0 was excluded from target inspection for this pilot. The
+pinned architecture exposes 485,963 dense and 264,200 ROI convolution
+parameters. Three private training-frame target views and CPU fixtures
+verified the selected parameter roster and the native dense and ROI
+loss gradients. No GPU forward or optimizer update ran.
+
+GPU work is blocked pending a decision on 798 clamped out-of-map targets,
+missing Bike supervision, and empty proposal padding. Preserve the
+original scoring contract and all M3/M4/M5 records.
+
+[A5 evidence and GPU diagnostic proposal](runs/local-a5-cpu-audit-20261207-v1/README.md)

@@ -508,3 +508,17 @@ Retain negative A3 and A4 recovery as the primary findings. Use the
 prespecified frozen qualitative examples and disclose the supplemental
 earliest failed-refinement example and fixed-cutoff exploratory matcher.
 Keep renderings in private storage and preserve all immutable prior seals.
+
+## 2026-12-07 - A5 exploratory branch and supervision gate
+
+Preserve the original sealed study on `sameer/full-study`. Keep A5
+opt-in, start from the released checkpoint, and freeze every component
+outside the requested prediction convolutions. Freeze normalization and
+dropout in both phases. Use original sensor suppression and preserve
+the unchanged primary evaluator and scoring roster.
+
+The CPU audit identified out-of-grid centers clipped into positives,
+unsupported categories that contribute to background supervision, and
+native zero-proposal padding as material risks. Hold all GPU work for
+scientific resolution and a separate bounded authorization. No correction
+to target assignment, loss policy or taxonomy was approved or enabled.

@@ -1,0 +1,51 @@
+{
+  "background_indices": 128,
+  "dense_losses": {
+    "hm_loss_head_0": 9.208498001098633,
+    "loc_loss_head_0": 5.33606481552124,
+    "rpn_loss": 14.544563293457031
+  },
+  "dense_norms": {
+    "lidar.dense_head.heads_list.0.center.0.0.bias": 0.2397579699754715,
+    "lidar.dense_head.heads_list.0.center.0.0.weight": 1.5444059371948242,
+    "lidar.dense_head.heads_list.0.center.1.bias": 2.8284270763397217,
+    "lidar.dense_head.heads_list.0.center.1.weight": 12.28396987915039,
+    "lidar.dense_head.heads_list.0.center_z.0.0.bias": 0.900348961353302,
+    "lidar.dense_head.heads_list.0.center_z.0.0.weight": 5.801241874694824,
+    "lidar.dense_head.heads_list.0.center_z.1.bias": 2.0,
+    "lidar.dense_head.heads_list.0.center_z.1.weight": 13.286253929138184,
+    "lidar.dense_head.heads_list.0.dim.0.0.bias": 1.4516143798828125,
+    "lidar.dense_head.heads_list.0.dim.0.0.weight": 9.353103637695312,
+    "lidar.dense_head.heads_list.0.dim.1.bias": 3.464101552963257,
+    "lidar.dense_head.heads_list.0.dim.1.weight": 18.657886505126953,
+    "lidar.dense_head.heads_list.0.hm.0.0.bias": 6.042704531195042e-12,
+    "lidar.dense_head.heads_list.0.hm.0.0.weight": 3.051221081351585e-11,
+    "lidar.dense_head.heads_list.0.hm.1.bias": 4.929761460159554e-12,
+    "lidar.dense_head.heads_list.0.hm.1.weight": 5.29479307620484e-11,
+    "lidar.dense_head.heads_list.0.rot.0.0.bias": 0.9762799739837646,
+    "lidar.dense_head.heads_list.0.rot.0.0.weight": 6.289363384246826,
+    "lidar.dense_head.heads_list.0.rot.1.bias": 2.8284270763397217,
+    "lidar.dense_head.heads_list.0.rot.1.weight": 16.37318992614746,
+    "lidar.dense_head.shared_conv.0.bias": 0.008492138236761093,
+    "lidar.dense_head.shared_conv.0.weight": 0.2472667247056961
+  },
+  "gpu_forwards": 0,
+  "optimizer_steps": 0,
+  "roi_losses": {
+    "rcnn_loss": 7.883998394012451,
+    "rcnn_loss_cls": 7.8347249031066895,
+    "rcnn_loss_corner": 0.025395886972546577,
+    "rcnn_loss_reg": 0.02387741580605507
+  },
+  "roi_norms": {
+    "lidar.roi_head.cls_layers.0.weight": 8.603507041931152,
+    "lidar.roi_head.cls_layers.4.weight": 4.321124076843262,
+    "lidar.roi_head.cls_layers.7.bias": 0.4249998927116394,
+    "lidar.roi_head.cls_layers.7.weight": 9.296699523925781,
+    "lidar.roi_head.reg_layers.0.weight": 0.1447109580039978,
+    "lidar.roi_head.reg_layers.4.weight": 0.1631670445203781,
+    "lidar.roi_head.reg_layers.7.bias": 1.4541494846343994,
+    "lidar.roi_head.reg_layers.7.weight": 0.7966080904006958
+  },
+  "trainable_names": 30
+}

@@ -1,0 +1,51 @@
+2026-12-07 18:52:30,326   INFO  Loading DSERT dataset
+2026-12-07 18:52:30,375   INFO  Total skipped info 0
+2026-12-07 18:52:30,375   INFO  Total samples for DSERT dataset: 1368
+2026-12-07 18:52:30,541   INFO  Loading DSERT dataset
+2026-12-07 18:52:30,541   INFO  Loading DSERT dataset
+2026-12-07 18:52:30,608   INFO  Total skipped info 0
+2026-12-07 18:52:30,608   INFO  Total skipped info 0
+2026-12-07 18:52:30,608   INFO  Total samples for DSERT dataset: 1228
+2026-12-07 18:52:30,608   INFO  Total samples for DSERT dataset: 1228
+2026-12-07 18:52:30,690   INFO  Loading DSERT dataset
+2026-12-07 18:52:30,690   INFO  Loading DSERT dataset
+2026-12-07 18:52:30,690   INFO  Loading DSERT dataset
+2026-12-07 18:52:30,720   INFO  Total skipped info 0
+2026-12-07 18:52:30,720   INFO  Total skipped info 0
+2026-12-07 18:52:30,720   INFO  Total skipped info 0
+2026-12-07 18:52:30,720   INFO  Total samples for DSERT dataset: 647
+2026-12-07 18:52:30,720   INFO  Total samples for DSERT dataset: 647
+2026-12-07 18:52:30,720   INFO  Total samples for DSERT dataset: 647
+No CUDA runtime is found, using CUDA_HOME='/home/khanh/dsert-build/cuda-11.1'
+Traceback (most recent call last):
+  File "runs/local-a5-cpu-audit-20261207-v1/cpu_audit.py", line 188, in <module>
+    main(Path(sys.argv[1]).resolve(),Path(sys.argv[2]).resolve())
+  File "runs/local-a5-cpu-audit-20261207-v1/cpu_audit.py", line 158, in main
+    model,batches,census=prepare_model(private,roster,fold)
+  File "runs/local-a5-cpu-audit-20261207-v1/cpu_audit.py", line 97, in prepare_model
+    model=build(smoke.cfg.MODEL,len(smoke.cfg.CLASS_NAMES),ds,flags)
+  File "/home/khanh/CV project/dsert-roll-cmht-adaptation/overlays/dsert.py", line 105, in build
+    model = build_network(model_cfg, num_class, dataset)
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/__init__.py", line 22, in build_network
+    dataset=dataset
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/centerpoint_MM_waymo.py", line 88, in __init__
+    model_cfg=model_cfg, num_class=num_class, dataset=dataset)
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/centerpoint_MM_waymo.py", line 21, in __init__
+    super().__init__(model_cfg, num_class, dataset)
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/centerpoint_waymo.py", line 24, in __init__
+    self.module_list = self.build_networks()
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/centerpoint_waymo.py", line 166, in build_networks
+    point_cloud_range=model_info_dict['point_cloud_range']
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/modules/roi_heads/LoGoHead.py", line 636, in __init__
+    super().__init__(input_channels, model_cfg, point_cloud_range, voxel_size, num_class, kwargs=kwargs)
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/modules/roi_heads/LoGoHead.py", line 352, in __init__
+    fuse_out=True
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/fusion_modules/voxel_with_point_projectionv2.py", line 67, in __init__
+    double_flip=double_flip)
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/fusion_modules/point_to_image_projectionv2.py", line 40, in __init__
+    voxel_size=self.voxel_size)
+  File "/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/fusion_modules/point_to_image_projectionv2.py", line 58, in grid_to_lidar_unproject
+    device=self.device)  # (4, 4)
+  File "/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/cuda/__init__.py", line 214, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: No CUDA GPUs are available

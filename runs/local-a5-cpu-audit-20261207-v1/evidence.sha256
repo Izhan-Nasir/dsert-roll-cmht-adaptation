@@ -1,0 +1,12 @@
+2efa16d673b0182f348c029cafb005218530a2dc6e9f00fe73e967e70bb4aca7  overlays/dsert_a5.py
+6a0c1557969e9bfc31478116ff0de61dc55560a3578dbcf85da3c33da08a02d3  runs/local-a5-cpu-audit-20261207-v1/README.md
+671c5c0577109a48917d09b0fbdb8c759bee731d0267b5d4b4c66aba0611562f  runs/local-a5-cpu-audit-20261207-v1/audit.json
+21020b3952bc1538929839bf41fb57a83dbbded1fa5c6f91b072c833cea8b01b  runs/local-a5-cpu-audit-20261207-v1/label-support.json
+136081afc36f298a6fb68022658ae25f0b3c6fcd163704560262a47d7e4e6aeb  runs/local-a5-cpu-audit-20261207-v1/cpu_audit.py
+5fbe3aec9f73a84d2d54448d3f21bbdb872774c4b04c4f73f09a41d0e1fa59eb  runs/local-a5-cpu-audit-20261207-v1/label_support.py
+202709e5c4d8062638424cf47d477f7c772904d2a9b3013bb012c6ed893cf279  runs/local-a5-cpu-audit-20261207-v1/verify_heads.py
+073ceabf9df7c857e32bc7d88175641b50c1ca14579865f81e61399df7376e2f  runs/local-a5-cpu-audit-20261207-v1/gpu_diagnostic.py
+4e14afa083db7fd34f7a086010f4e4e21a21ceb6e8b2426a54ea2b8f90296e64  runs/local-a5-cpu-audit-20261207-v1/run-gpu-diagnostic.sh
+20bd32d9dfafb26183d12bc9a88d8356be73cea63758b178b8186f4cf84d9395  runs/local-a5-cpu-audit-20261207-v1/head-fixture.json
+d83c6da141446cda19d2aafd134c4d30521ac393640c7a46212ed58a5b7c1608  runs/local-a5-cpu-audit-20261207-v1/private-target-checks.sha256
+e041b69805352b7051fc376744f0bd75b315b72c527ae31da92c4ffeeadab127  runs/local-a5-cpu-audit-20261207-v1/protocol-fixture.log
