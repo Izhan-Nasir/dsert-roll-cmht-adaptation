@@ -6,6 +6,7 @@ import sys
 import torch
 
 from cpu_audit import HELD, audit, prepare_model
+from overlays.a5_supervision import assign, dense_loss, select
 from overlays.dsert_a5 import configure_phase, local_training
 
 
@@ -23,6 +24,10 @@ def main(private, receipt):
     dense=model.lidar.dense_head
     roi=model.lidar.roi_head
     active=configure_phase(model,2)
+    assert sum(p.numel() for p in configure_phase(model,1).values())==485963
+    active=configure_phase(model,2)
+    assert sum(p.numel() for p in active.values())==750163
+    frozen={k:v.clone() for k,v in model.state_dict().items() if k not in active}
     snapshot={n:p.detach().clone() for n,p in active.items()}
     stride=dense.feature_map_stride
     width=dense.shared_conv[0].in_channels
@@ -32,10 +37,24 @@ def main(private, receipt):
     features=torch.randn(1,width,12,12)
     before=[x.detach().clone() for x in dense.shared_conv(features)]
     with local_training(dense):
-        dense.forward_ret_dict['target_dicts']=dense.assign_targets(gt,feature_map_size=(12,12))
+        dense.forward_ret_dict['target_dicts']=assign(dense,dense.assign_targets,gt,feature_map_size=(12,12))
         dense.forward_ret_dict['pred_dicts']=[head(dense.shared_conv(features)) for head in dense.heads_list]
-        loss,log=dense.get_loss()
-    loss.backward()
+        logits=dense.forward_ret_dict['pred_dicts'][0]['hm']
+        logits.retain_grad()
+        loss,log=dense_loss(dense)
+    (loss/4).backward()
+    assert logits.grad[:, :2].abs().sum()>0 and not logits.grad[:, 2].any()
+    boxes=gt[0].repeat(6,1)
+    boxes[:,0]=torch.tensor([x0,x0-.1,x0+12*dx,x0+11.875*dx,x0+.45*dx,x0+.75*dx])
+    boxes[:,1]=float(y0+.5*dy)
+    boxes[-1,-1]=3
+    kept,xy=select(boxes,(12,12),dense.voxel_size,dense.point_cloud_range,stride)
+    assert len(kept)==2 and kept[0,0]==boxes[3,0] and kept[1,0]==boxes[4,0]
+    targets=assign(dense,dense.assign_targets,boxes.unsqueeze(0),feature_map_size=(12,12))
+    assert targets['heatmaps'][0].max()==1 and targets['masks'][0].sum()==2
+    assert torch.allclose(targets['target_boxes'][0][0,:2,:2]+xy.floor(),xy)
+    empty=assign(dense,dense.assign_targets,boxes[1:3].unsqueeze(0),feature_map_size=(12,12))
+    assert not empty['heatmaps'][0].any() and not empty['masks'][0].any()
     dense_norms={k:norm(p.grad) for k,p in active.items() if k.startswith('lidar.dense_head.')}
     assert all(p.grad is None for k,p in active.items() if k.startswith('lidar.roi_head.'))
     assert any('hm.' in k and v>0 for k,v in dense_norms.items())
@@ -54,7 +73,8 @@ def main(private, receipt):
         rcnn_cls=roi.cls_layers(shared).transpose(1,2).squeeze(1),
         rcnn_reg=roi.reg_layers(shared).transpose(1,2).squeeze(1))
     roi_loss,roi_log=roi.get_loss()
-    roi_loss.backward()
+    (roi_loss/4).backward()
+    assert all(torch.equal(v,model.state_dict()[k]) for k,v in frozen.items())
     roi_norms={k:norm(p.grad) for k,p in active.items() if k.startswith('lidar.roi_head.')}
     assert any('.cls_layers.' in k and v>0 for k,v in roi_norms.items())
     assert any('.reg_layers.' in k and v>0 for k,v in roi_norms.items())

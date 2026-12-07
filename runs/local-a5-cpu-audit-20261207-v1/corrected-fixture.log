@@ -1,0 +1,21 @@
+2026-12-07 19:11:53,354   INFO  Loading DSERT dataset
+2026-12-07 19:11:53,470   INFO  Total skipped info 0
+2026-12-07 19:11:53,470   INFO  Total samples for DSERT dataset: 1368
+2026-12-07 19:11:53,635   INFO  Loading DSERT dataset
+2026-12-07 19:11:53,635   INFO  Loading DSERT dataset
+2026-12-07 19:11:53,704   INFO  Total skipped info 0
+2026-12-07 19:11:53,704   INFO  Total skipped info 0
+2026-12-07 19:11:53,704   INFO  Total samples for DSERT dataset: 1228
+2026-12-07 19:11:53,704   INFO  Total samples for DSERT dataset: 1228
+2026-12-07 19:11:53,789   INFO  Loading DSERT dataset
+2026-12-07 19:11:53,789   INFO  Loading DSERT dataset
+2026-12-07 19:11:53,789   INFO  Loading DSERT dataset
+2026-12-07 19:11:53,822   INFO  Total skipped info 0
+2026-12-07 19:11:53,822   INFO  Total skipped info 0
+2026-12-07 19:11:53,822   INFO  Total skipped info 0
+2026-12-07 19:11:53,823   INFO  Total samples for DSERT dataset: 647
+2026-12-07 19:11:53,823   INFO  Total samples for DSERT dataset: 647
+2026-12-07 19:11:53,823   INFO  Total samples for DSERT dataset: 647
+/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/functional.py:445: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  ../aten/src/ATen/native/TensorShape.cpp:2157.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+No CUDA runtime is found, using CUDA_HOME='/home/khanh/dsert-build/cuda-11.1'

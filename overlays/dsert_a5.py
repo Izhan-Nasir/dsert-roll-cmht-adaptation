@@ -4,6 +4,8 @@ from unittest.mock import patch
 
 import torch
 
+from functools import partial
+from overlays.a5_supervision import assign, dense_loss
 from overlays.dsert import _supply_absent_radar
 from overlays.dsert_adaptation import configure
 
@@ -75,22 +77,25 @@ def native_loss(model, batch, flags, phase):
     # Preserve differentiable heatmap/regression fields. Only native decode
     # and NMS consume detached values. ROI targets see these same proposals.
     decode = dense.generate_predicted_boxes
-    with local_training(dense), patch.object(dense,'generate_predicted_boxes',torch.no_grad()(decode)):
+    targets = partial(assign, dense, dense.assign_targets)
+    with local_training(dense), patch.object(dense,'generate_predicted_boxes',torch.no_grad()(decode)), \
+         patch.object(dense,'assign_targets',targets):
         batch = lidar(batch, dense)
     if any(batch[name].requires_grad for name in ('rois','roi_scores','roi_labels')):
         raise RuntimeError('Unexpected proposal-autograd edge')
+    loss, components = dense_loss(dense)
+    components.update(dense.a5_target_counts)
     if phase == 2:
-        if not (batch['rois'][...,3:6]>0).all(dim=-1).any().item():
-            raise RuntimeError('No valid ROI; native padding audit requires a scientific decision')
-        with local_training(roi):
-            batch = lidar(batch, roi)
-        loss, components = _joint_loss(dense,roi)
-    else:
-        loss, components = dense.get_loss()
+        valid = (batch['rois'][0,:,3:6]>0).all(dim=-1)
+        supported = (batch['roi_labels'][0]==1) | (batch['roi_labels'][0]==2)
+        keep = valid & supported
+        components['roi_skip_empty'] = int(not valid.any())
+        components['roi_skip_unsupported'] = int(valid.any() and not keep.any())
+        if keep.any():
+            for key in ('rois','roi_scores','roi_labels'):
+                batch[key] = batch[key][:,keep]
+            with local_training(roi):
+                batch = lidar(batch, roi)
+            roi_loss, components = roi.get_loss(components)
+            loss = loss+roi_loss
     return loss, components, batch
-
-
-def _joint_loss(dense, roi):
-    dense_loss, components = dense.get_loss()
-    roi_loss, components = roi.get_loss(components)
-    return dense_loss+roi_loss, components

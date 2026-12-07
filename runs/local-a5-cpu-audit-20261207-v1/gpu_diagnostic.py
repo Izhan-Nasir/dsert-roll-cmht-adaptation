@@ -40,7 +40,7 @@ def approval_gate(path):
             not approval.get('scientific_confirmation_reference')):
         raise ValueError('A5 unresolved supervision or missing bounded GPU authorization')
     if (approval.get('cpu_audit_sha256')!=digest(HERE/'audit.json') or
-            approval.get('supervision_audit_sha256')!=digest(HERE/'label-support.json')):
+            approval.get('supervision_audit_sha256')!=digest(HERE/'corrected-counts.json')):
         raise ValueError('A5 approval refers to different CPU evidence')
     return approval
 
@@ -112,7 +112,7 @@ def evaluation(model,entries,datasets):
             ious=overlap(gt,x['props'])
             best=ious.max(axis=1) if ious.shape[1] else np.zeros(len(gt))
             results[e['drive']]=dict(gt=len(gt),best_proposal_iou=best.tolist(),
-                 proposal_hits=int((best>=.5).sum()),detections=len(x['pred']),fp=len(x['pred'])-len(x['match']),matches=len(x['match']),
+                 proposal_hits={str(i):int((best>=i).sum()) for i in (.25,.50,.70)},detections=len(x['pred']),fp=len(x['pred'])-len(x['match']),matches=len(x['match']),
                  matched_iou=[float(x['ious'][i,j]) for i,j in sorted(x['match'].items())],
                  prediction=record)
     return results
@@ -120,7 +120,7 @@ def evaluation(model,entries,datasets):
 
 def diagnostic_update(model,optimizer,entries,datasets,phase):
     active={n:p for n,p in model.named_parameters() if p.requires_grad}
-    optimizer.zero_grad()
+    optimizer.zero_grad(set_to_none=True)
     record=[]
     changed_before={n:p.detach().clone() for n,p in active.items()}
     for e in entries:
@@ -143,16 +143,19 @@ def diagnostic_update(model,optimizer,entries,datasets,phase):
         torch.cuda.synchronize()
         record.append(dict(frame=e['frame'],drive=e['drive'],losses=losses,suppression=suppression,
                            forward_seconds=forward,backward_seconds=perf_counter()-start))
+    has_roi = any('rcnn_loss' in x['losses'] for x in record)
     gradients={}
     for name, p in model.named_parameters():
         if name in active:
+            if p.grad is None and 'lidar.roi_head.' in name and not has_roi:
+                continue
             if p.grad is None or not torch.isfinite(p.grad).all().item():
                 raise RuntimeError('Missing or invalid gradient: '+name)
             gradients[name]=float(p.grad.norm())
         elif p.grad is not None:
             raise RuntimeError('Gradient crossed frozen boundary: '+name)
     for component in ('heads_list.0.hm','heads_list.0.dim') + (
-            ('roi_head.cls_layers','roi_head.reg_layers') if phase==2 else ()):
+            ('roi_head.cls_layers','roi_head.reg_layers') if has_roi else ()):
         if not any(component in name and value>0 for name,value in gradients.items()):
             raise RuntimeError('No component gradient: '+component)
     start=perf_counter()

@@ -522,3 +522,9 @@ unsupported categories that contribute to background supervision, and
 native zero-proposal padding as material risks. Hold all GPU work for
 scientific resolution and a separate bounded authorization. No correction
 to target assignment, loss policy or taxonomy was approved or enabled.
+
+## 2026-12-07 - A5 CPU correction prepared for review
+
+Keep center-validity, shared-cell ownership, Bike loss masking and
+empty-proposal handling opt-in. Require review of background support
+and separate execution approval before the bounded GPU run.

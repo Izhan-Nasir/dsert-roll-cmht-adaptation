@@ -751,3 +751,9 @@ missing Bike supervision, and empty proposal padding. Preserve the
 original scoring contract and all M3/M4/M5 records.
 
 [A5 evidence and GPU diagnostic proposal](runs/local-a5-cpu-audit-20261207-v1/README.md)
+
+## 2026-12-07 - A5 corrected CPU supervision
+
+Verified corrected dense counts and the masked native head fixture.
+The GPU memory preflight and scientific approval gates remain open.
+[Correction record](runs/local-a5-cpu-audit-20261207-v1/corrections.md)
