@@ -1,5 +1,10 @@
 """Bounded A5 GPU diagnostic. Requires a separate scientific and execution receipt."""
 import argparse
+import builtins
+import io
+import cv2
+from contextlib import ExitStack
+from a5_checks import check
 import json
 import os
 from pathlib import Path
@@ -124,15 +129,23 @@ def diagnostic_update(model,optimizer,entries,datasets,phase):
     record=[]
     changed_before={n:p.detach().clone() for n,p in active.items()}
     for e in entries:
-        _,batch,flags=prepare_batch(datasets,e,HELD)
+        reads=[]
+        with ExitStack() as stack:
+            for owner,name in ((builtins,'open'),(io,'open'),(np,'load'),(cv2,'imread')):
+                wrapper=feasibility.target.audit.record_open(getattr(owner,name),name,reads,ROOT)
+                stack.enter_context(patch.object(owner,name,wrapper))
+            _,batch,flags=prepare_batch(datasets,e,HELD)
+        if any('rectified_event' in row['path'].lower() or '/voxel_l/' in row['path'].lower()
+               for row in reads):
+            raise RuntimeError('Unexpected event input file access')
         smoke.load_data_to_gpu(batch)
         torch.cuda.synchronize()
         start=perf_counter()
         def objective(m,b,f):
             loss,metrics,_=native_loss(m,b,f,phase)
             return {'loss':loss},metrics,{}
-        with patch.object(feasibility,'native_loss',objective):
-            (value,losses,_),suppression=feasibility.loss_with_suppression_checks(model,batch,flags)
+        (value,losses,_),suppression=check(model,batch,flags,phase,objective)
+        suppression['event_file_reads']=0
         torch.cuda.synchronize()
         forward=perf_counter()-start
         loss=value['loss']

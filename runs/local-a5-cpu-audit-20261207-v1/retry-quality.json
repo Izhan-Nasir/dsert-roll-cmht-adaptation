@@ -1,0 +1,113 @@
+{
+  "after": {
+    "dusk_clear_0": {
+      "best_proposal_iou": [
+        0.5141906230016593,
+        0.3507670029051631,
+        0.5801104496121086
+      ],
+      "detections": 23,
+      "fp": 21,
+      "gt": 3,
+      "matched_iou": [
+        0.5738865093749359,
+        0.6591781250856893
+      ],
+      "matches": 2,
+      "proposal_hits": {
+        "0.25": 3,
+        "0.5": 2,
+        "0.7": 0
+      }
+    },
+    "night_rain_1": {
+      "best_proposal_iou": [
+        0.804933451675633
+      ],
+      "detections": 9,
+      "fp": 8,
+      "gt": 1,
+      "matched_iou": [
+        0.8451626064066874
+      ],
+      "matches": 1,
+      "proposal_hits": {
+        "0.25": 1,
+        "0.5": 1,
+        "0.7": 1
+      }
+    },
+    "night_rain_2": {
+      "best_proposal_iou": [
+        0.44478702453935715
+      ],
+      "detections": 8,
+      "fp": 8,
+      "gt": 1,
+      "matched_iou": [],
+      "matches": 0,
+      "proposal_hits": {
+        "0.25": 1,
+        "0.5": 0,
+        "0.7": 0
+      }
+    }
+  },
+  "before": {
+    "dusk_clear_0": {
+      "best_proposal_iou": [
+        0.5745603114785841,
+        0.4318954128989024,
+        0.5982881054161132
+      ],
+      "detections": 21,
+      "fp": 18,
+      "gt": 3,
+      "matched_iou": [
+        0.6347032174944345,
+        0.5375794946185027,
+        0.6491621646024444
+      ],
+      "matches": 3,
+      "proposal_hits": {
+        "0.25": 3,
+        "0.5": 2,
+        "0.7": 0
+      }
+    },
+    "night_rain_1": {
+      "best_proposal_iou": [
+        0.62564994556454
+      ],
+      "detections": 9,
+      "fp": 8,
+      "gt": 1,
+      "matched_iou": [
+        0.7131208926379362
+      ],
+      "matches": 1,
+      "proposal_hits": {
+        "0.25": 1,
+        "0.5": 1,
+        "0.7": 0
+      }
+    },
+    "night_rain_2": {
+      "best_proposal_iou": [
+        0.4224537391568004
+      ],
+      "detections": 8,
+      "fp": 8,
+      "gt": 1,
+      "matched_iou": [],
+      "matches": 0,
+      "proposal_hits": {
+        "0.25": 1,
+        "0.5": 0,
+        "0.7": 0
+      }
+    }
+  },
+  "best_iou_delta": 0.008388207443796092,
+  "pass_gate": false
+}

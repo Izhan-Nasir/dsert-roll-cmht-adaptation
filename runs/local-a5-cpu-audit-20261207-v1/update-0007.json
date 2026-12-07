@@ -1,0 +1,235 @@
+{
+  "changes": {
+    "lidar.dense_head.heads_list.0.center.0.0.bias": 0.00041380265611223876,
+    "lidar.dense_head.heads_list.0.center.0.0.weight": 0.007967379875481129,
+    "lidar.dense_head.heads_list.0.center.1.bias": 5.752509969170205e-05,
+    "lidar.dense_head.heads_list.0.center.1.weight": 0.0015262148808687925,
+    "lidar.dense_head.heads_list.0.center_z.0.0.bias": 0.0003957583103328943,
+    "lidar.dense_head.heads_list.0.center_z.0.0.weight": 0.007526504807174206,
+    "lidar.dense_head.heads_list.0.center_z.1.bias": 5.3200870752334595e-05,
+    "lidar.dense_head.heads_list.0.center_z.1.weight": 0.0009799825493246317,
+    "lidar.dense_head.heads_list.0.dim.0.0.bias": 0.0004696106188930571,
+    "lidar.dense_head.heads_list.0.dim.0.0.weight": 0.008223878219723701,
+    "lidar.dense_head.heads_list.0.dim.1.bias": 0.00012201052595628425,
+    "lidar.dense_head.heads_list.0.dim.1.weight": 0.0020649945363402367,
+    "lidar.dense_head.heads_list.0.hm.0.0.bias": 0.0006507436628453434,
+    "lidar.dense_head.heads_list.0.hm.0.0.weight": 0.016009489074349403,
+    "lidar.dense_head.heads_list.0.hm.1.bias": 9.897156996885315e-05,
+    "lidar.dense_head.heads_list.0.hm.1.weight": 0.003078984096646309,
+    "lidar.dense_head.heads_list.0.rot.0.0.bias": 0.0004338063590694219,
+    "lidar.dense_head.heads_list.0.rot.0.0.weight": 0.008592536672949791,
+    "lidar.dense_head.heads_list.0.rot.1.bias": 0.0001050047212629579,
+    "lidar.dense_head.heads_list.0.rot.1.weight": 0.001828565145842731,
+    "lidar.dense_head.shared_conv.0.bias": 0.0005373581661842763,
+    "lidar.dense_head.shared_conv.0.weight": 0.042308710515499115,
+    "lidar.roi_head.cls_layers.0.weight": 0.0213326308876276,
+    "lidar.roi_head.cls_layers.4.weight": 0.017657946795225143,
+    "lidar.roi_head.cls_layers.7.bias": 9.973347187042236e-05,
+    "lidar.roi_head.cls_layers.7.weight": 0.0012924805050715804,
+    "lidar.roi_head.reg_layers.0.weight": 0.01684342510998249,
+    "lidar.roi_head.reg_layers.4.weight": 0.007496250327676535,
+    "lidar.roi_head.reg_layers.7.bias": 0.0002530876372475177,
+    "lidar.roi_head.reg_layers.7.weight": 0.0015105847269296646
+  },
+  "exposures": [
+    {
+      "backward_seconds": 0.005290232999868749,
+      "drive": "dusk_clear_0",
+      "forward_seconds": 0.15490542299994559,
+      "frame": 90,
+      "losses": {
+        "hm_loss_head_0": 0.3686719834804535,
+        "ignored": 0,
+        "loc_loss_head_0": 4.563616752624512,
+        "positive": 3,
+        "rcnn_loss": 0.8335334658622742,
+        "rcnn_loss_cls": 0.1415068358182907,
+        "rcnn_loss_corner": 0.41867417097091675,
+        "rcnn_loss_reg": 0.2733524441719055,
+        "roi_skip_empty": 0,
+        "roi_skip_unsupported": 0,
+        "rpn_loss": 4.932288646697998
+      },
+      "suppression": {
+        "event_file_reads": 0,
+        "module_calls": {
+          "backbone2d_radar": 1,
+          "backbone3d_radar": 1,
+          "fusion": 1,
+          "gate": 1,
+          "img_backbone": 1,
+          "map_to_bev_radar": 1,
+          "roi": 1,
+          "thermal_backbone": 1,
+          "vfe_radar": 1
+        },
+        "nonzero_counts": {
+          "event_after": 0,
+          "event_before": 0,
+          "radar_dense": 1332815,
+          "radar_sparse_0": 7673,
+          "radar_sparse_1": 54987,
+          "radar_sparse_2": 81424,
+          "radar_sparse_3": 73015,
+          "radar_sparse_4": 21397
+        }
+      }
+    },
+    {
+      "backward_seconds": 0.014486516000033589,
+      "drive": "night_rain_1",
+      "forward_seconds": 0.13830444199993508,
+      "frame": 0,
+      "losses": {
+        "hm_loss_head_0": 0.2596535384654999,
+        "ignored": 0,
+        "loc_loss_head_0": 1.65738844871521,
+        "positive": 3,
+        "rcnn_loss": 0.29858720302581787,
+        "rcnn_loss_cls": 0.06738244742155075,
+        "rcnn_loss_corner": 0.06960722804069519,
+        "rcnn_loss_reg": 0.16159752011299133,
+        "roi_skip_empty": 0,
+        "roi_skip_unsupported": 0,
+        "rpn_loss": 1.9170420169830322
+      },
+      "suppression": {
+        "event_file_reads": 0,
+        "module_calls": {
+          "fusion": 1,
+          "gate": 1,
+          "img_backbone": 1,
+          "roi": 1,
+          "thermal_backbone": 1
+        },
+        "nonzero_counts": {
+          "event_after": 0,
+          "event_before": 0,
+          "radar_dense": 0,
+          "radar_sparse_0": 0,
+          "radar_sparse_1": 0,
+          "radar_sparse_2": 0,
+          "radar_sparse_3": 0,
+          "radar_sparse_4": 0
+        }
+      }
+    },
+    {
+      "backward_seconds": 0.006228311000086251,
+      "drive": "night_rain_2",
+      "forward_seconds": 0.14512019700032397,
+      "frame": 0,
+      "losses": {
+        "hm_loss_head_0": 0.3124310076236725,
+        "ignored": 0,
+        "loc_loss_head_0": 2.97845458984375,
+        "positive": 3,
+        "rcnn_loss": 0.4606863558292389,
+        "rcnn_loss_cls": 0.099348284304142,
+        "rcnn_loss_corner": 0.17667631804943085,
+        "rcnn_loss_reg": 0.18466177582740784,
+        "roi_skip_empty": 0,
+        "roi_skip_unsupported": 0,
+        "rpn_loss": 3.2908856868743896
+      },
+      "suppression": {
+        "event_file_reads": 0,
+        "module_calls": {
+          "fusion": 1,
+          "gate": 1,
+          "img_backbone": 1,
+          "roi": 1,
+          "thermal_backbone": 1
+        },
+        "nonzero_counts": {
+          "event_after": 0,
+          "event_before": 0,
+          "radar_dense": 0,
+          "radar_sparse_0": 0,
+          "radar_sparse_1": 0,
+          "radar_sparse_2": 0,
+          "radar_sparse_3": 0,
+          "radar_sparse_4": 0
+        }
+      }
+    },
+    {
+      "backward_seconds": 0.006366952999997011,
+      "drive": "dusk_clear_0",
+      "forward_seconds": 0.15308139400030996,
+      "frame": 90,
+      "losses": {
+        "hm_loss_head_0": 0.36867204308509827,
+        "ignored": 0,
+        "loc_loss_head_0": 4.56361722946167,
+        "positive": 3,
+        "rcnn_loss": 0.8214505910873413,
+        "rcnn_loss_cls": 0.12942394614219666,
+        "rcnn_loss_corner": 0.41867417097091675,
+        "rcnn_loss_reg": 0.2733524739742279,
+        "roi_skip_empty": 0,
+        "roi_skip_unsupported": 0,
+        "rpn_loss": 4.932289123535156
+      },
+      "suppression": {
+        "event_file_reads": 0,
+        "module_calls": {
+          "backbone2d_radar": 1,
+          "backbone3d_radar": 1,
+          "fusion": 1,
+          "gate": 1,
+          "img_backbone": 1,
+          "map_to_bev_radar": 1,
+          "roi": 1,
+          "thermal_backbone": 1,
+          "vfe_radar": 1
+        },
+        "nonzero_counts": {
+          "event_after": 0,
+          "event_before": 0,
+          "radar_dense": 1332815,
+          "radar_sparse_0": 7673,
+          "radar_sparse_1": 54987,
+          "radar_sparse_2": 81424,
+          "radar_sparse_3": 73015,
+          "radar_sparse_4": 21397
+        }
+      }
+    }
+  ],
+  "gradients": {
+    "lidar.dense_head.heads_list.0.center.0.0.bias": 0.031119439750909805,
+    "lidar.dense_head.heads_list.0.center.0.0.weight": 0.4736698865890503,
+    "lidar.dense_head.heads_list.0.center.1.bias": 2.107342389479072e-08,
+    "lidar.dense_head.heads_list.0.center.1.weight": 1.156287670135498,
+    "lidar.dense_head.heads_list.0.center_z.0.0.bias": 0.03636989742517471,
+    "lidar.dense_head.heads_list.0.center_z.0.0.weight": 0.5516164302825928,
+    "lidar.dense_head.heads_list.0.center_z.1.bias": 2.9802322387695312e-08,
+    "lidar.dense_head.heads_list.0.center_z.1.weight": 0.8604236841201782,
+    "lidar.dense_head.heads_list.0.dim.0.0.bias": 0.07678371667861938,
+    "lidar.dense_head.heads_list.0.dim.0.0.weight": 0.8620810508728027,
+    "lidar.dense_head.heads_list.0.dim.1.bias": 0.942808985710144,
+    "lidar.dense_head.heads_list.0.dim.1.weight": 3.6978938579559326,
+    "lidar.dense_head.heads_list.0.hm.0.0.bias": 0.08744239807128906,
+    "lidar.dense_head.heads_list.0.hm.0.0.weight": 0.7743447422981262,
+    "lidar.dense_head.heads_list.0.hm.1.bias": 0.08128652721643448,
+    "lidar.dense_head.heads_list.0.hm.1.weight": 0.8488332629203796,
+    "lidar.dense_head.heads_list.0.rot.0.0.bias": 0.08194833248853683,
+    "lidar.dense_head.heads_list.0.rot.0.0.weight": 1.092555046081543,
+    "lidar.dense_head.heads_list.0.rot.1.bias": 0.3333333432674408,
+    "lidar.dense_head.heads_list.0.rot.1.weight": 1.879150152206421,
+    "lidar.dense_head.shared_conv.0.bias": 0.0005372720188461244,
+    "lidar.dense_head.shared_conv.0.weight": 0.5761064887046814,
+    "lidar.roi_head.cls_layers.0.weight": 0.0706317126750946,
+    "lidar.roi_head.cls_layers.4.weight": 0.0402473621070385,
+    "lidar.roi_head.cls_layers.7.bias": 0.030769508332014084,
+    "lidar.roi_head.cls_layers.7.weight": 0.189153254032135,
+    "lidar.roi_head.reg_layers.0.weight": 0.14884163439273834,
+    "lidar.roi_head.reg_layers.4.weight": 0.25209808349609375,
+    "lidar.roi_head.reg_layers.7.bias": 2.5682098865509033,
+    "lidar.roi_head.reg_layers.7.weight": 2.960519790649414
+  },
+  "optimizer_seconds": 0.0054227219998210785,
+  "peak_allocated": 2774056448,
+  "peak_reserved": 4026531840
+}

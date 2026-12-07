@@ -763,3 +763,7 @@ The GPU memory preflight and scientific approval gates remain open.
 GPU preflight and initial checkpoint parity passed. The first dense-only
 exposure stopped at the inherited ROI-dependent event verification hook.
 No backward, weight updates, or restoration ran. See the preserved trace.
+
+## 2026-12-07 - A5 phase-aware retry completed
+
+Eight supervised updates and fresh checkpoint recovery passed. Fixed-frame localization changed in both directions. See the retry receipts.

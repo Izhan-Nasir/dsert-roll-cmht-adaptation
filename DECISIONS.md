@@ -534,3 +534,7 @@ and separate execution approval before the bounded GPU run.
 The approved supervision policies and 7,500 MiB memory threshold apply
 only to the bounded learning diagnostic. On the failed integrity check,
 stopped without a retry. Production background supervision remains open.
+
+## 2026-12-07 - A5 retry scope closed
+
+Keep the phase-aware A5 checker and preserve the original failed attempt. No further training or supervision-policy changes are authorized.

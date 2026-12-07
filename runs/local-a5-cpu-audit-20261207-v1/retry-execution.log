@@ -1,0 +1,31 @@
+2026-12-07 19:24:12,718   INFO  Loading DSERT dataset
+2026-12-07 19:24:12,770   INFO  Total skipped info 0
+2026-12-07 19:24:12,770   INFO  Total samples for DSERT dataset: 1368
+/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/functional.py:445: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  ../aten/src/ATen/native/TensorShape.cpp:2157.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/modules/backbone_3d/backbone3d_align.py:455: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  b = uniq_h // (Z*Y*X); rem = uniq_h % (Z*Y*X)
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/modules/backbone_3d/backbone3d_align.py:456: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  z = rem // (Y*X);       rem = rem % (Y*X)
+/home/khanh/dsert-build/detector-v2-source/detection/al3d_det/models/modules/backbone_3d/backbone3d_align.py:457: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  y = rem // X;           x = rem % X
+2026-12-07 19:24:24,405   INFO  Loading DSERT dataset
+2026-12-07 19:24:24,405   INFO  Loading DSERT dataset
+2026-12-07 19:24:24,469   INFO  Total skipped info 0
+2026-12-07 19:24:24,469   INFO  Total skipped info 0
+2026-12-07 19:24:24,469   INFO  Total samples for DSERT dataset: 1228
+2026-12-07 19:24:24,469   INFO  Total samples for DSERT dataset: 1228
+2026-12-07 19:24:24,629   INFO  Loading DSERT dataset
+2026-12-07 19:24:24,629   INFO  Loading DSERT dataset
+2026-12-07 19:24:24,629   INFO  Loading DSERT dataset
+2026-12-07 19:24:24,661   INFO  Total skipped info 0
+2026-12-07 19:24:24,661   INFO  Total skipped info 0
+2026-12-07 19:24:24,661   INFO  Total skipped info 0
+2026-12-07 19:24:24,661   INFO  Total samples for DSERT dataset: 647
+2026-12-07 19:24:24,661   INFO  Total samples for DSERT dataset: 647
+2026-12-07 19:24:24,661   INFO  Total samples for DSERT dataset: 647
+2026-12-07 19:24:51,402   INFO  Loading DSERT dataset
+2026-12-07 19:24:51,453   INFO  Total skipped info 0
+2026-12-07 19:24:51,453   INFO  Total samples for DSERT dataset: 1368
+/home/khanh/dsert-build/env/lib/python3.6/site-packages/torch/functional.py:445: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  ../aten/src/ATen/native/TensorShape.cpp:2157.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
