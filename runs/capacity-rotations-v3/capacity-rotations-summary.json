@@ -1,0 +1,111 @@
+{
+  "frame_count": 8996,
+  "drives": [
+    {
+      "vehicle_ap": 0.6922532320022583,
+      "frame_count": 647,
+      "predicted_boxes": 1941,
+      "gt_boxes": 520,
+      "method": "capacity",
+      "drive": "night_rain_2",
+      "frozen_vehicle_ap": 0.6501465439796448,
+      "recovery_points": 4.2106688022613525,
+      "diagnostics": {
+        "frozen": {
+          "proposal_hits": 406,
+          "proposal_recall": 0.7807692307692308,
+          "matched_vehicle_labels": 426,
+          "unmatched_score_ge_05": 61
+        },
+        "adapted": {
+          "proposal_hits": 417,
+          "proposal_recall": 0.801923076923077,
+          "matched_vehicle_labels": 417,
+          "unmatched_score_ge_05": 24
+        }
+      },
+      "heatmap_vehicle_ap": 0.655250608921051,
+      "capacity_minus_heatmap_points": 3.7002623081207275
+    },
+    {
+      "vehicle_ap": 0.6428252458572388,
+      "frame_count": 3377,
+      "predicted_boxes": 18782,
+      "gt_boxes": 1694,
+      "method": "capacity",
+      "drive": "dusk_clear_0",
+      "frozen_vehicle_ap": 0.6644017696380615,
+      "recovery_points": -2.1576523780822754,
+      "diagnostics": {
+        "frozen": {
+          "proposal_hits": 1296,
+          "proposal_recall": 0.7650531286894924,
+          "matched_vehicle_labels": 1332,
+          "unmatched_score_ge_05": 393
+        },
+        "adapted": {
+          "proposal_hits": 1264,
+          "proposal_recall": 0.7461629279811098,
+          "matched_vehicle_labels": 1296,
+          "unmatched_score_ge_05": 253
+        }
+      },
+      "heatmap_vehicle_ap": 0.6637470722198486,
+      "capacity_minus_heatmap_points": -2.0921826362609863
+    },
+    {
+      "vehicle_ap": 0.5635547041893005,
+      "frame_count": 3108,
+      "predicted_boxes": 14521,
+      "gt_boxes": 2892,
+      "method": "capacity",
+      "drive": "night_rain_0",
+      "frozen_vehicle_ap": 0.3694286644458771,
+      "recovery_points": 19.412603974342346,
+      "diagnostics": {
+        "frozen": {
+          "proposal_hits": 1944,
+          "proposal_recall": 0.6721991701244814,
+          "matched_vehicle_labels": 2074,
+          "unmatched_score_ge_05": 1967
+        },
+        "adapted": {
+          "proposal_hits": 2358,
+          "proposal_recall": 0.8153526970954357,
+          "matched_vehicle_labels": 2389,
+          "unmatched_score_ge_05": 1537
+        }
+      },
+      "heatmap_vehicle_ap": 0.3701958656311035,
+      "capacity_minus_heatmap_points": 19.335883855819702
+    },
+    {
+      "vehicle_ap": 0.7252744436264038,
+      "frame_count": 1864,
+      "predicted_boxes": 20718,
+      "gt_boxes": 1542,
+      "method": "capacity",
+      "drive": "night_rain_1",
+      "frozen_vehicle_ap": 0.6814017295837402,
+      "recovery_points": 4.387271404266357,
+      "diagnostics": {
+        "frozen": {
+          "proposal_hits": 1328,
+          "proposal_recall": 0.8612191958495461,
+          "matched_vehicle_labels": 1376,
+          "unmatched_score_ge_05": 685
+        },
+        "adapted": {
+          "proposal_hits": 1443,
+          "proposal_recall": 0.9357976653696498,
+          "matched_vehicle_labels": 1466,
+          "unmatched_score_ge_05": 744
+        }
+      },
+      "heatmap_vehicle_ap": 0.6845895051956177,
+      "capacity_minus_heatmap_points": 4.068493843078613
+    }
+  ],
+  "mean_recovery_points": 6.463222950696945,
+  "mean_capacity_minus_heatmap_points": 6.253114342689514
+}
