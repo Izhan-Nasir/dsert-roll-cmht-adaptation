@@ -1,5 +1,9 @@
 # Decisions and proposed study
 
+**Permanent fixed-architecture requirement.** All future adaptation fits use the existing DSERT-RoLL detector with the same study input handling as the frozen baseline. Preserve its modules, connections, forward computation, parameter names, shapes and total parameter count. Select existing checkpoint weights and biases for the optimizer. Verify the module and tensor inventories against the frozen model and audit the active tensors before each new recipe.
+
+**Historical A4 exception.** A4 changed the training model's parameterization. It registered a rank-four adapter on each of two ROI attention projections and one shared ROI convolution. Each adapter added two trainable factor tensors and computed an effective weight W + LR. This introduced six new tensors containing 3,072 scalar parameters in total. The effective weight shapes and initial predictions were preserved. A4 is outside the permanent rule and is retained only as a historical adapter experiment. A3 and the successful heatmap fit directly updated existing checkpoint tensors. [Implementation](scripts/cmht_adaptation.py)
+
 On 7 December 2026 Izhan approved the diagnostic-led recovery study. Use development-drive validation to choose between proposal-head adaptation and a more conservative refinement update. Preserve the published A3/A4 measurements as historical baselines. [Recovery implementation plan](RECOVERY_IMPLEMENTATION_PLAN.md)
 
 Izhan approved starting A3 and A4 after sealing the frozen predictions and point estimates. The CPU bootstrap can finish alongside adaptation. Training recipes and held-out drives remain fixed.
