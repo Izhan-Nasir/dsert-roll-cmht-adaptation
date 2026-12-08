@@ -6,7 +6,7 @@
 
 We measured how a released DSERT-RoLL multimodal 3D detector transfers to CMHT and whether updating a small part of the detector recovers Vehicle average precision (AP). We scored 352 frames from 22 DSERT-RoLL validation sequences and 8,996 eligible frames from four CMHT drives. The frozen detector lost 15.25–46.44 AP points across target drives relative to source evaluations with the same active sensor types. On the completed held-out drive, `night_rain_2`, partial fine-tuning (A3) scored 60.85% AP and rank-four adaptation (A4) scored 63.42%, compared with 65.01% before adaptation. A4 lost less AP than A3 on this fold. Both adaptation methods finished below the frozen baseline. The other six fits and bootstrap confidence intervals remain pending.
 
-In the subsequent proposal-head experiment, we updated 1,731 parameters and scored 1,671 reserved validation frames from the three development drives. Vehicle AP changed from 84.38% to 84.22% on dusk_clear_0, from 0.00% to 0.00% on night_rain_0, and from 47.70% to 48.13% on night_rain_1. Equal-drive mean AP increased by 0.09 points, meeting the prespecified selection rule. Across the three windows, high-confidence unmatched detections fell from 364 to 294, while top-100 proposal hits fell from 410 to 407 of 627 labels. The corresponding held-out heatmap evaluation is pending. [Development scores](../runs/recovery-heatmap-v3/development-ap.json)
+In the subsequent proposal-head experiment, we updated 1,731 parameters and scored 1,671 reserved validation frames from the three development drives. Vehicle AP changed from 84.38% to 84.22% on dusk_clear_0, from 0.00% to 0.00% on night_rain_0, and from 47.70% to 48.13% on night_rain_1. Equal-drive mean AP increased by 0.09 points, meeting the prespecified selection rule. Across the three windows, high-confidence unmatched detections fell from 364 to 294, while top-100 proposal hits fell from 410 to 407 of 627 labels. After refitting the locked recipe, held-out AP reached 65.53%, gaining 0.51 points over frozen. [Development scores](../runs/recovery-heatmap-v3/development-ap.json)
 
 ## 1. Research questions
 
@@ -69,12 +69,15 @@ All rows use the same 647 frames and 520 eligible Vehicle labels from `night_rai
 | Frozen | 0 | 65.01% | 0.00 points |
 | A3, partial fine-tuning | 73,728 | 60.85% | −4.17 points |
 | A4, rank-four adaptation | 3,072 | 63.42% | −1.59 points |
+| Proposal heatmap | 1,731 | 65.53% | +0.51 points |
 
 A4 scored 2.57 points higher than A3 with one twenty-fourth as many trainable parameters. Both methods reduced AP on this holdout under the tested schedule. The six fits for the other three holdouts remain pending, so the available results support no across-drive ranking of A3 and A4. [Adaptation results and parity checks](../runs/adapted-night-rain-2/summary.json)
 
+The heatmap update raised top-100 proposal coverage from 406 to 413 of 520 labels. Greedy one-to-one matches increased from 426 to 430, while unmatched detections scoring at least 0.50 fell from 61 to 42. The matched-source gap remaining is 17.86 AP points. The follow-up used a previously examined holdout and one seed. [Held-out heatmap result](../runs/heatmap-night-rain-2-v2/adapted-target-ap.json)
+
 ## 5. Uncertainty and limitations
 
-All values in this report are point estimates. The CPU bootstrap remains in progress. Its frozen analysis resamples whole source sequences and contiguous CMHT blocks. Dusk uses timestamps with 5-, 10- and 20-second blocks. The three night drives use 50-, 100- and 200-frame blocks because their extracted release lacks aligned frame timestamps. Paired intervals for adaptation recovery require the matched predictions from the remaining folds and a corresponding resampling analysis. Consequently, the present results do not establish statistical significance or variability across training seeds. [Uncertainty protocol](../DECISIONS.md) · [Frozen bootstrap](https://www.kaggle.com/code/izhannasir/dsert-cmht-frozen-bootstrap)
+All values in this report are point estimates. The frozen bootstrap has published a partial output. Its frozen analysis resamples whole source sequences and contiguous CMHT blocks. Dusk uses timestamps with 5-, 10- and 20-second blocks. The three night drives use 50-, 100- and 200-frame blocks because their extracted release lacks aligned frame timestamps. The saved heatmap and frozen predictions support a paired interval on this drive. The interval is pending. Consequently, the present results do not establish statistical significance or variability across training seeds. [Uncertainty protocol](../DECISIONS.md) · [Frozen bootstrap](https://www.kaggle.com/code/izhannasir/dsert-cmht-frozen-bootstrap)
 
 The study uses one detector checkpoint, a validation pilot on the source, four target drives, and one training seed. The sensor-matched comparisons still combine differences in sensor hardware, scenes, weather and labels. The wide variation among the three rainy night drives supports reporting drive-level scores. A fraction of lost performance recovered is omitted until the uncertainty around the denominator is available.
 
@@ -93,4 +96,4 @@ The detector source is pinned to `158d3e1dce94ce804405ffbc2291351231431541`. The
 
 ## Conclusion
 
-The frozen detector transferred with lower Vehicle AP on every CMHT drive, even relative to source runs with the same input modalities enabled. On the first held-out drive, A4 preserved more of the frozen performance than A3, but neither recovered the transfer loss. The remaining folds will show whether that ordering holds across drives.
+The frozen detector transferred with lower Vehicle AP on every CMHT drive, even relative to source runs with the same input modalities enabled. On the first held-out drive, A4 preserved more of the frozen performance than A3, but neither recovered the transfer loss. The proposal-head follow-up recovered 0.51 points on the same drive. Consistency across drives remains open.
